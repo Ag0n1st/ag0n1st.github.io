@@ -755,7 +755,8 @@
         "icon": "/images/endfield/operators/argent-flow/official-icon.webp",
         "portrait": "/images/endfield/operators/argent-flow/official-portrait.webp",
         "cover": "/images/endfield/operators/argent-flow/cover.webp",
-        "splash": "/images/endfield/operators/argent-flow/illustration.webp"
+        "splash": "/images/endfield/operators/argent-flow/illustration.webp",
+        "banner": "/images/endfield/operators/argent-flow/banner.webp"
       },
       "sourceQuality": "cross-checked-official-and-community",
       "availableFrom": "2026-11-05"
@@ -777,7 +778,8 @@
         "icon": "/images/endfield/operators/icons/1993.webp",
         "portrait": "/images/endfield/operators/kay/cover.webp",
         "cover": "/images/endfield/operators/kay/cover.webp",
-        "splash": "/images/endfield/operators/kay/illustration.webp"
+        "splash": "/images/endfield/operators/kay/illustration.webp",
+        "banner": "/images/endfield/operators/kay/banner.webp"
       },
       "sourceQuality": "skport-import",
       "availableFrom": "2026-11-25"

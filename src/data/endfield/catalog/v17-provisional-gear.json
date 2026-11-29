@@ -201,8 +201,8 @@
       "gearSet": null,
       "level": 70,
       "internalId": "item_equip_t4_parts_wuling02_edc_02",
-      "iconPath": null,
-      "cacheStatus": "pending",
+      "iconPath": "/images/endfield/gear/releases/v17/v17-rift-trekker-silver-blade.webp",
+      "cacheStatus": "community-icon-cached",
       "coverUrl": null,
       "sourcePage": "https://endfield.wiki.gg/wiki/Rift_Trekker_Silver_Blade",
       "officialNumericId": null,
@@ -240,7 +240,9 @@
         }
       ],
       "setNoteDe": "",
-      "setNoteEn": ""
+      "setNoteEn": "",
+      "iconSource": "https://endfield.wiki.gg/wiki/Special:Redirect/file/Rift_Trekker_Silver_Blade.png",
+      "iconSha256": "d2f13962c5e88a64ca241138e13926b750c53a9347017a5bd84c6cf32affa3ee"
     }
   ]
 }

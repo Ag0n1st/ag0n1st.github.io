@@ -1,0 +1,34 @@
+{
+  "snapshot": "2026-11-29",
+  "assets": [
+    {
+      "id": "v17-frontiers-hvy-steel-plate",
+      "status": "unavailable"
+    },
+    {
+      "id": "v17-frontiers-hvy-gauntlets",
+      "status": "unavailable"
+    },
+    {
+      "id": "v17-frontiers-composite-rha",
+      "status": "unavailable"
+    },
+    {
+      "id": "v17-rift-trekker-silver-blade",
+      "status": "cached",
+      "bytes": 7964
+    },
+    {
+      "id": "kay",
+      "status": "banner cached",
+      "distance": 0,
+      "bytes": 101632
+    },
+    {
+      "id": "argent-flow",
+      "status": "banner cached",
+      "distance": 0,
+      "bytes": 105112
+    }
+  ]
+}
