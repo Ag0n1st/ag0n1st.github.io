@@ -208,7 +208,7 @@ test("source-backed v1.6 import delta is complete when publication report exists
   assert.ok(existsSync("public"+x.image),"Missing cached official WebP "+x.id);
  }
  assert.equal(catalog.items.find(x=>x.id==="411").name,"Type 50 Yinglung Gloves");
- assert.equal(catalog.items.find(x=>x.id==="1381").name,"Type 50 Yinglung Gloves");
+ assert.equal(catalog.items.find(x=>x.id==="1381").name,"Type 50 Yinglung Hands PPE");
 });
 
 test("Personal Discord stats preserve every sample and derive stage averages from attempts/successes",()=>{
