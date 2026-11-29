@@ -28,7 +28,7 @@ test("current 35-identity roster, official 35-profile import report and source c
  assert.equal(report.catalogueOperators,35);
  assert.equal(report.newOptimizedWebPs,195);
  assert.equal(report.results.length,32);
- assert.equal(new Set(report.results.map(row=>row.slug)).size,30);
+ assert.equal(new Set(report.results.map(row=>row.slug)).size,32);
  assert.deepEqual(report.results.map(row=>row.slug).sort(),
   coverage.rows.filter(row=>row.skportCaptured&&!report.priorOfficialImports.includes(row.id)).map(row=>row.id).sort());
  assert.ok(report.results.every(row=>row.status==="imported"),"Only confirmed captures belong in the report");
