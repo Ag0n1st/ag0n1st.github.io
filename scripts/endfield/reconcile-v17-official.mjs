@@ -77,7 +77,7 @@ if(arg==="prepare"){
       const path=base+filename;
       const st=await stat("public"+path);
       if(st.size<100)throw Error("Official image missing "+path);
-      result.assets[key]={path,sourcePage:result.sourcePage,sourceRecord:root+"operators/"+slug+".json",
+      result.assets[key]={path,sourcePage:"https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId="+op.itemId,sourceRecord:root+"operators/"+slug+".json",
         sourceField:field,status:"cached",bytes:st.size};
     }
     if(!row)artwork.items.push(result);
