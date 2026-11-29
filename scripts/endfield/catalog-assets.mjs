@@ -60,7 +60,7 @@ async function visit(page,url){
   await page.waitForTimeout(3200);
 }
 async function loadCatalogue(){
-  const browser=await chromium.launch({channel:"chrome",headless:true,
+  const browser=await chromium.launch({headless:true,
     args:["--no-sandbox","--disable-dev-shm-usage"]});
   try{
     const context=await browser.newContext({locale:"en-US",viewport:{width:1280,height:900}});
