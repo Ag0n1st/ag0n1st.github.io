@@ -2532,7 +2532,17 @@
             "evaluation": "White Night Nova is an accessible Arts Intensity option. The Electrification that activates its buff will not benefit from that same buff."
           }
         ],
-        "generalNotes": "Weapon order follows source guide analysis and discussions of Datafield models. Performance percentages depend on the team, rotation and weapon rank and are omitted until the current character profile can be verified directly."
+        "generalNotes": "Datafield models Electric main DPS and Physical teams independently. Every percentage uses Lunar Calling R4 = 100% within that specific model, not as universal damage per second. Actual performance depends on rotation and weapon rank.",
+        "comparisons": [
+          {
+            "title": "Arts Main DPS · Datafield",
+            "comparisonConditions": "Public Datafield Argent Flow character-profile, Arts Main DPS tab, 29 November 2026. Lunar Calling R4 is 100% in this model. Teams, rotations and weapon ranks can change the results."
+          },
+          {
+            "title": "Physical Team · Datafield",
+            "comparisonConditions": "Public Datafield Argent Flow character-profile, Phys Team tab, 29 November 2026. Lunar Calling R4 = 100% in this separate model. Do not merge with the Arts Main DPS scenario."
+          }
+        ]
       },
       "equipment": {
         "builds": [
@@ -2655,10 +2665,25 @@
       "weapons": {
         "recommendations": [
           {
-            "evaluation": "Chimeric Justice is a temporary accessible Ultimate Gain Efficiency option. Kay values an available Ultimate more than marginal personal damage."
+            "evaluation": "Sweet Deal, Kay's signature weapon, supplies Ultimate Gain Efficiency and party-wide ATK and Arts damage buffs. Her most rounded choice."
+          },
+          {
+            "evaluation": "Raid Comet provides exceptionally high Ultimate Gain Efficiency, opening more practical rotations with Kay's expensive Ultimate."
+          },
+          {
+            "evaluation": "Blessing of Lustrous Carmine (Camille's signature) also offers Ultimate Gain Efficiency and a team ATK buff. A good option when already owned."
+          },
+          {
+            "evaluation": "Chimeric Justice is an accessible Ultimate Gain Efficiency fallback with much lower team buff value."
           }
         ],
-        "generalNotes": "Signature Sweet Deal and Protocol Pass Raid Comet are the primary choices, but their clickable v1.7 item IDs should only be added after the official SKPORT import. Sweet Deal brings substantial team buffs; Raid Comet offers particularly high Ultimate Gain Efficiency. Datafield weapon percentages depend on rotations and are omitted until the current character profile is verified."
+        "generalNotes": "Sweet Deal (official SKPort ID 1996) and Raid Comet (ID 1995) are already verified in the v1.7 weapon catalogue. Their full Wiki detail tables are still unavailable; only verified names/icons and supported editorial assessments are shown. Datafield comparisons apply only to the stated model.",
+        "comparisons": [
+          {
+            "title": "Kay Support · Datafield",
+            "comparisonConditions": "Public Datafield Kay character-profile Default model, 29 November 2026. Sweet Deal R4 = 100% within that model, not universal team DPS. Rotations, energy needs and weapon ranks affect real performance."
+          }
+        ]
       },
       "equipment": {
         "progression": [
