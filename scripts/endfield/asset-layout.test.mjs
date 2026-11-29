@@ -12,10 +12,10 @@ const categoryFolders={
  "Item Files":"materials",
  "Valuables Stash":"valuables"
 };
-const expected={"Operators":35,"Weapons":84,"Gear":catalog.source.snapshot==="2026-10-15"?258:276,"Item Files":340,"Valuables Stash":223};
+const expected=catalog.source.snapshot>="2026-11-29"?{"Operators":37,"Weapons":87,"Gear":276,"Item Files":404,"Valuables Stash":292}:{"Operators":35,"Weapons":84,"Gear":catalog.source.snapshot==="2026-10-15"?258:276,"Item Files":340,"Valuables Stash":223};
 const expectedTotal=Object.values(expected).reduce((a,b)=>a+b,0);
 const itemById=new Map(catalog.items.map(item=>[item.id,item]));
-test("all 940 official SKPORT IDs resolve to unique local WebPs in their categories",()=>{
+test("all official SKPORT IDs resolve to unique local WebPs in their categories",()=>{
  assert.equal(catalog.items.length,expectedTotal);
  assert.equal(itemById.size,expectedTotal);
  const counts=Object.fromEntries(Object.keys(expected).map(key=>[key,0]));
@@ -49,7 +49,7 @@ test("all 940 official SKPORT IDs resolve to unique local WebPs in their categor
  }
 });
 test("all weapon and gear detail records share the canonical icon path",()=>{
- assert.equal(details.weapons.length,84);
+ assert.equal(details.weapons.length,catalog.source.snapshot>="2026-11-29"?84:expected.Weapons); // 3 official v1.7 weapons have catalog icons but no verified public detail widgets yet
  assert.equal(details.gear.length,expected.Gear);
  for(const entry of [...details.weapons,...details.gear]){
    const target=itemById.get(entry.id);
@@ -58,7 +58,7 @@ test("all weapon and gear detail records share the canonical icon path",()=>{
  }
 });
 test("operator art and all 8 skill WebPs use separate per-operator folders",()=>{
- for(const slug of ["liino","typhoeus","si"]){
+ for(const slug of ["liino","typhoeus","si","argent-flow","kay"]){
    const base="public/images/endfield/operators/"+slug;
    for(const name of ["cover.webp","illustration.webp"]){
      const filepath=join(base,name);

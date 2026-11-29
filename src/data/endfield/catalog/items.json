@@ -3,18 +3,18 @@
   "source": {
     "provider": "SKPORT Wiki",
     "language": "en",
-    "snapshot": "2026-10-27"
+    "snapshot": "2026-11-29"
   },
   "categories": [
     {
       "name": "Operators",
       "officialId": "1",
-      "count": 35
+      "count": 37
     },
     {
       "name": "Weapons",
       "officialId": "2",
-      "count": 84
+      "count": 87
     },
     {
       "name": "Gear",
@@ -24,12 +24,12 @@
     {
       "name": "Item Files",
       "officialId": "6",
-      "count": 340
+      "count": 404
     },
     {
       "name": "Valuables Stash",
       "officialId": "16",
-      "count": 223
+      "count": 292
     }
   ],
   "items": [
@@ -9434,6 +9434,736 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261013/3864465401225/6acd8971be8f5e2663680e09_56331367.png"
     },
     {
+      "id": "1288",
+      "name": "4FT Qi Cultivation Scroll",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1288.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261026/6743194780021/6adf4d4ea03f3aa857d23711_13673ac9.png"
+    },
+    {
+      "id": "1289",
+      "name": "Warp Plasma-Coated Slide",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1289.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261017/7887973031859/6ad2e806be8f5e26636829f3_6ad0f152.png"
+    },
+    {
+      "id": "1290",
+      "name": "Pingtuber Leaf",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1290.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aed7e5ba03f3aa857d26d0f_6ad0f152.png"
+    },
+    {
+      "id": "1291",
+      "name": "Relishroom Spores",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1291.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af3eee7e81005d4616ec558_3eac6ad0.png"
+    },
+    {
+      "id": "1292",
+      "name": "Pingtuber",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1292.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aed5d98e81005d4616ead63_db193eac.png"
+    },
+    {
+      "id": "1293",
+      "name": "Pingtuber Cutting",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1293.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aed6888e81005d4616ead8e_3eac6ad0.png"
+    },
+    {
+      "id": "1294",
+      "name": "Milk",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1294.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6b0012f99700d9da8c958afa_db193eac.png"
+    },
+    {
+      "id": "1295",
+      "name": "Ballpea Pod",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1295.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af34aace81005d4616ec44a_13673ac9.png"
+    },
+    {
+      "id": "1296",
+      "name": "Ballpea Seeds",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1296.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af348f3e81005d4616ec443_6ad0f152.png"
+    },
+    {
+      "id": "1297",
+      "name": "Whitemelon Seeds",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1297.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af49646e81005d4616ec786_2f76db19.png"
+    },
+    {
+      "id": "1298",
+      "name": "Egg",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1298.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6affe30bd3613bd2af794626_56331367.png"
+    },
+    {
+      "id": "1299",
+      "name": "Oilseeds",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1299.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af4b245e81005d4616ec806_f1525633.png"
+    },
+    {
+      "id": "1300",
+      "name": "Meat",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1300.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261114/7887973031859/6af7375ae81005d4616ecf91_2f76db19.png"
+    },
+    {
+      "id": "1301",
+      "name": "Crunchcane Cutting",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1301.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aeddaf9e81005d4616eaf8a_db193eac.png"
+    },
+    {
+      "id": "1302",
+      "name": "Matoberry",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1302.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aedaaa3e81005d4616eae72_6ad0f152.png"
+    },
+    {
+      "id": "1303",
+      "name": "Matoberry Seeds",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1303.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aedb7cba03f3aa857d26ddf_56331367.png"
+    },
+    {
+      "id": "1304",
+      "name": "Cabbage Seeds",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1304.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aedc760e81005d4616eaefc_3eac6ad0.png"
+    },
+    {
+      "id": "1305",
+      "name": "Sourberry Seeds",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1305.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af4538ce81005d4616ec628_13673ac9.png"
+    },
+    {
+      "id": "1306",
+      "name": "Fin Fillet",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1306.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b00773edc974afcaf7d7ba1_f1525633.png"
+    },
+    {
+      "id": "1307",
+      "name": "Relishroom",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1307.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af3dae6e81005d4616ec537_2f76db19.png"
+    },
+    {
+      "id": "1308",
+      "name": "Ballpea",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1308.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af340c5e81005d4616ec426_db193eac.png"
+    },
+    {
+      "id": "1309",
+      "name": "Whitemelon",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1309.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af48d87a03f3aa857d286b9_db193eac.png"
+    },
+    {
+      "id": "1310",
+      "name": "Oilseed Bloom",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1310.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af4aec3a03f3aa857d28769_db193eac.png"
+    },
+    {
+      "id": "1311",
+      "name": "Crunchcane",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1311.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aedcf7ea03f3aa857d26e78_db193eac.png"
+    },
+    {
+      "id": "1312",
+      "name": "Cabbage",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1312.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aedc3ede81005d4616eaee6_13673ac9.png"
+    },
+    {
+      "id": "1313",
+      "name": "Sourberry",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1313.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af4501da03f3aa857d28579_2f76db19.png"
+    },
+    {
+      "id": "1314",
+      "name": "Relishroom [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1314.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af443b7e81005d4616ec5ff_db193eac.png"
+    },
+    {
+      "id": "1315",
+      "name": "Milk [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1315.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6b002426756e1d602b52c07e_13673ac9.png"
+    },
+    {
+      "id": "1316",
+      "name": "Egg [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1316.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6afffda46cfa861f4c675c6c_13673ac9.png"
+    },
+    {
+      "id": "1317",
+      "name": "Meat [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1317.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261116/7887973031859/6afa7694e81005d4616edb84_56331367.png"
+    },
+    {
+      "id": "1318",
+      "name": "Cabbage [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1318.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aedca46a03f3aa857d26e53_3eac6ad0.png"
+    },
+    {
+      "id": "1319",
+      "name": "Sourberry [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1319.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af45d15a03f3aa857d285af_2f76db19.png"
+    },
+    {
+      "id": "1320",
+      "name": "Fin Fillet [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1320.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b00798c1723e04628871f09_56331367.png"
+    },
+    {
+      "id": "1321",
+      "name": "Ink Droplet",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1321.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261022/6743194780021/6ada0c82a03f3aa857d220f0_56331367.png"
+    },
+    {
+      "id": "1322",
+      "name": "Calamity's Raindew",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1322.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261022/6743194780021/6ada0b0fbe8f5e26636849d2_13673ac9.png"
+    },
+    {
+      "id": "1323",
+      "name": "Edified Jade Orb",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1323.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261022/6743194780021/6ada07dca03f3aa857d220d6_db193eac.png"
+    },
+    {
+      "id": "1324",
+      "name": "Pingtuber Leaf Powder",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1324.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aed85d6a03f3aa857d26d2f_13673ac9.png"
+    },
+    {
+      "id": "1325",
+      "name": "Starch",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1325.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aed9f24a03f3aa857d26d79_2f76db19.png"
+    },
+    {
+      "id": "1326",
+      "name": "Ground Pepper",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1326.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af4bd28e81005d4616ec816_2f76db19.png"
+    },
+    {
+      "id": "1327",
+      "name": "Flour",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1327.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af4b76ca03f3aa857d2877e_2f76db19.png"
+    },
+    {
+      "id": "1328",
+      "name": "Ballpea Pod Powder",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1328.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af34bf7a03f3aa857d283a6_56331367.png"
+    },
+    {
+      "id": "1329",
+      "name": "Sugar",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1329.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aeddeb6a03f3aa857d26f00_2f76db19.png"
+    },
+    {
+      "id": "1330",
+      "name": "Seed Oil",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1330.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af4b350e81005d4616ec80b_f1525633.png"
+    },
+    {
+      "id": "1331",
+      "name": "Yummy Feed",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1331.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261106/7887973031859/6aed888be81005d4616eadfa_2f76db19.png"
+    },
+    {
+      "id": "1332",
+      "name": "Bumper-Speed",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1332.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b0080c31723e04628871f1a_db193eac.png"
+    },
+    {
+      "id": "1333",
+      "name": "Double-Yummy Feed",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1333.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af34ddae81005d4616ec460_6ad0f152.png"
+    },
+    {
+      "id": "1334",
+      "name": "Spice Mix 130",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1334.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261112/7887973031859/6af4c0e8a03f3aa857d28799_2f76db19.png"
+    },
+    {
+      "id": "1335",
+      "name": "Bumper-Supreme",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1335.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b0081d0756e1d602b52c0da_6ad0f152.png"
+    },
+    {
+      "id": "1336",
+      "name": "Wooden Sword",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1336.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261026/6743194780021/6adf5081be8f5e2663685fc5_13673ac9.png"
+    },
+    {
+      "id": "1337",
+      "name": "Yuanyuan Manor Jigsaw",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1337.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261026/6743194780021/6adf4fe2be8f5e2663685fc0_56331367.png"
+    },
+    {
+      "id": "1338",
+      "name": "5FT Qi Cultivation Scroll",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1338.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261026/6743194780021/6adf4e44be8f5e2663685fb0_db193eac.png"
+    },
+    {
+      "id": "1339",
+      "name": "6FT Qi Cultivation Scroll",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1339.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261026/6743194780021/6adf4ec2be8f5e2663685fb6_13673ac9.png"
+    },
+    {
+      "id": "1340",
+      "name": "Bowl of Tea",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1340.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b00757872fb45f2a79a66dd_13673ac9.png"
+    },
+    {
+      "id": "1341",
+      "name": "Bottled Milk",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1341.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6b0017901723e04628871e69_f1525633.png"
+    },
+    {
+      "id": "1342",
+      "name": "Corn Juice",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1342.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b00741831d8845a4d1fcf9b_13673ac9.png"
+    },
+    {
+      "id": "1343",
+      "name": "Bottled Canejuice",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1343.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261110/7887973031859/6af300d6a03f3aa857d2822a_f1525633.png"
+    },
+    {
+      "id": "1344",
+      "name": "Pear Blossom Tea",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1344.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b007117756e1d602b52c0c7_13673ac9.png"
+    },
+    {
+      "id": "1345",
+      "name": "Bottled Milk [A]",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1345.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6b0051e4e734be47397fb92a_6ad0f152.png"
+    },
+    {
+      "id": "1346",
+      "name": "Herbal Tisane",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1346.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261022/6743194780021/6ada0ee7be8f5e26636849eb_2f76db19.png"
+    },
+    {
+      "id": "1347",
+      "name": "Seeker's Kohl",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1347.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b006f19dc974afcaf7d7b9d_13673ac9.png"
+    },
+    {
+      "id": "1348",
+      "name": "Numbing Crispy Pupae",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1348.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261022/6743194780021/6ada0d8ca03f3aa857d220f7_f1525633.png"
+    },
+    {
+      "id": "1349",
+      "name": "Pre-Tide Lungjing",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1349.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261120/7887973031859/6b006dd06cfa861f4c675cba_3eac6ad0.png"
+    },
+    {
+      "id": "1350",
+      "name": "Bottled Duskberry Juice",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1350.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261111/7887973031859/6af472d5a03f3aa857d28624_3eac6ad0.png"
+    },
+    {
+      "id": "1351",
+      "name": "Vintage Grapedew",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/1351.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261117/7887973031859/6afbc66ba03f3aa857d29f33_13673ac9.png"
+    },
+    {
+      "id": "1352",
+      "name": "Arsenal Defense Crate α: Omnipresence",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1352.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/6743194780021/6adca6c9a03f3aa857d22bc6_3eac6ad0.png"
+    },
+    {
+      "id": "1353",
+      "name": "Advanced Progression Selection Crate II",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1353.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/6743194780021/6adca56da03f3aa857d22bc2_13673ac9.png"
+    },
+    {
+      "id": "1354",
+      "name": "Weapon Supply: Ink Scroll",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1354.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/6743194780021/6adca272a03f3aa857d22ba9_6ad0f152.png"
+    },
+    {
+      "id": "1355",
+      "name": "Arms OC: Seal of Jade",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1355.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/6743194780021/6adca196be8f5e2663685460_6ad0f152.png"
+    },
+    {
+      "id": "1356",
+      "name": "Mark and Fulfill",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1356.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261023/6743194780021/6adb6a5ea03f3aa857d22677_2f76db19.png"
+    },
+    {
+      "id": "1357",
+      "name": "Spirit's Restoration HH Permit",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1357.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261023/6743194780021/6adb6965be8f5e2663684f49_6ad0f152.png"
+    },
+    {
+      "id": "1358",
+      "name": "Si's Token",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1358.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261023/6743194780021/6adb68c3be8f5e2663684f44_56331367.png"
+    },
+    {
+      "id": "1359",
+      "name": "Nuli Cake",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1359.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261023/6743194780021/6adb6805be8f5e2663684f3c_56331367.png"
+    },
+    {
+      "id": "1360",
+      "name": "Spirit Money",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1360.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261023/6743194780021/6adb673cbe8f5e2663684f30_db193eac.png"
+    },
+    {
       "id": "1380",
       "name": "Type 50 Yinglung Beacon",
       "categories": [
@@ -9612,6 +10342,656 @@
       "iconPath": "/images/endfield/gear/1397.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/7040428526148/6adc7affa03f3aa857d22ad7_db193eac.png"
+    },
+    {
+      "id": "1398",
+      "name": "Advanced Progression Selection Crate I",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1398.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/6743194780021/6adca810a03f3aa857d22bca_6ad0f152.png"
+    },
+    {
+      "id": "1399",
+      "name": "Cosmic Voice Issue Cert",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1399.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261024/6743194780021/6adcb276be8f5e26636854d4_2f76db19.png"
+    },
+    {
+      "id": "1402",
+      "name": "Hand-Kneaded Noodle",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1402.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b01bebd6fb3548429fc42ea_13673ac9.png"
+    },
+    {
+      "id": "1403",
+      "name": "Mato & Egg",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1403.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b01c3c65ae5a9e59de46127_3eac6ad0.png"
+    },
+    {
+      "id": "1404",
+      "name": "Shredded Tuber & Pepper",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1404.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b01c4c323c40f97eca1b313_56331367.png"
+    },
+    {
+      "id": "1405",
+      "name": "Meat Baozi",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1405.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/7887973031859/6b01be213022ef387718531e_2f76db19.png"
+    },
+    {
+      "id": "1406",
+      "name": "Sticky Rice Cake",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1406.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b030f576cfa861f4c675f7f_3eac6ad0.png"
+    },
+    {
+      "id": "1407",
+      "name": "Yuanyuan Veggy Rice",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1407.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b0324c731d8845a4d1fd017_3eac6ad0.png"
+    },
+    {
+      "id": "1408",
+      "name": "Melon in Sauce",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1408.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b0325df69fef0331f52cf5f_f1525633.png"
+    },
+    {
+      "id": "1409",
+      "name": "Shroom Dumpling",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1409.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b031ce4f9442e245247372b_13673ac9.png"
+    },
+    {
+      "id": "1410",
+      "name": "Tonic Congee & Greens",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1410.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b03242b1723e0462887227b_db193eac.png"
+    },
+    {
+      "id": "1411",
+      "name": "Skilleted Fin",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1411.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b031951fd0e514a13496577_2f76db19.png"
+    },
+    {
+      "id": "1412",
+      "name": "Steamed Flan",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1412.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b032320dc974afcaf7d7cac_f1525633.png"
+    },
+    {
+      "id": "1413",
+      "name": "Meaty Pilaf",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1413.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02c5f40d8a9e118eb0c5f9_f1525633.png"
+    },
+    {
+      "id": "1414",
+      "name": "Tuber Fries",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1414.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b03218a1723e0462887227a_3eac6ad0.png"
+    },
+    {
+      "id": "1415",
+      "name": "Roasted Kebab",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1415.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02c8c472fb45f2a79a689f_56331367.png"
+    },
+    {
+      "id": "1416",
+      "name": "Beanpaste Tangyuan",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1416.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b0310549ad6db5d47f6200b_db193eac.png"
+    },
+    {
+      "id": "1417",
+      "name": "Pea-Topped Noodles",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1417.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b031c16e734be47397fbac1_6ad0f152.png"
+    },
+    {
+      "id": "1418",
+      "name": "Sourberry Pudding",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1418.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b0313ac6ba378e41a7787d8_56331367.png"
+    },
+    {
+      "id": "1419",
+      "name": "Fin & Pickled Greens",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1419.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02acab6cfa861f4c675f08_6ad0f152.png"
+    },
+    {
+      "id": "1420",
+      "name": "Sweetbeans on Snow",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1420.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b0322014d0e0baecdc13f8d_13673ac9.png"
+    },
+    {
+      "id": "1421",
+      "name": "Fin Dumpling",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1421.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b0265926fb3548429fc4300_2f76db19.png"
+    },
+    {
+      "id": "1422",
+      "name": "Fin-Savory Shreds",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1422.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b0315dfa7c7f2d4588c21ee_13673ac9.png"
+    },
+    {
+      "id": "1423",
+      "name": "Salted Cheese Crackers",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1423.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b031b9676a9eca98c175902_13673ac9.png"
+    },
+    {
+      "id": "1424",
+      "name": "\"Spoon Swimmer\"",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1424.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261117/7887973031859/6afb506ee81005d4616ededf_56331367.png"
+    },
+    {
+      "id": "1425",
+      "name": "\"Snowshroom & Lotus\" Soup",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1425.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b030e51756e1d602b52c36e_2f76db19.png"
+    },
+    {
+      "id": "1426",
+      "name": "Eight Treasure Rice",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1426.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02a0ae83ff50b336f97668_6ad0f152.png"
+    },
+    {
+      "id": "1427",
+      "name": "Pearly Fruit Punch",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1427.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02a1dea543c0634dd73246_f1525633.png"
+    },
+    {
+      "id": "1428",
+      "name": "Cream of Shroom",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1428.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b031a706cfa861f4c675f8d_56331367.png"
+    },
+    {
+      "id": "1429",
+      "name": "Berry Fruity Toss",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1429.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02b109a7c7f2d4588c21d6_56331367.png"
+    },
+    {
+      "id": "1430",
+      "name": "Boundary Lung Roll",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1430.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02a8083022ef387718533e_13673ac9.png"
+    },
+    {
+      "id": "1431",
+      "name": "Melon & Meatball Soup",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1431.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261117/7887973031859/6afbcaf5e81005d4616edfc9_56331367.png"
+    },
+    {
+      "id": "1432",
+      "name": "White Fin Broth",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1432.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b029fc5062368f7403d1a6e_f1525633.png"
+    },
+    {
+      "id": "1433",
+      "name": "Immortal Galore of Fortune",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1433.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b026c9fe734be47397fba53_3eac6ad0.png"
+    },
+    {
+      "id": "1434",
+      "name": "Tofu Bouquet Soup",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1434.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261117/7887973031859/6afbc8e9e81005d4616edfc3_2f76db19.png"
+    },
+    {
+      "id": "1435",
+      "name": "Sweet & Sour Fingot",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1435.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02793672fb45f2a79a6865_3eac6ad0.png"
+    },
+    {
+      "id": "1436",
+      "name": "Redbloom Cheesecake",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1436.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02a53b6cfa861f4c675f02_2f76db19.png"
+    },
+    {
+      "id": "1437",
+      "name": "Clay Jar Meat",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1437.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02b1a380a84a9a5d460bd8_56331367.png"
+    },
+    {
+      "id": "1438",
+      "name": "Chaoshou & Numbing Sauce",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1438.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02c78b9700d9da8c958b68_2f76db19.png"
+    },
+    {
+      "id": "1439",
+      "name": "Roll of Fin-Supreme",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1439.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b026b3d6fb3548429fc4303_3eac6ad0.png"
+    },
+    {
+      "id": "1440",
+      "name": "Fin-Mato Soup",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1440.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02880a72fb45f2a79a686d_f1525633.png"
+    },
+    {
+      "id": "1441",
+      "name": "Berry-Sweet Sip",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1441.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02a6271723e046288721d6_db193eac.png"
+    },
+    {
+      "id": "1442",
+      "name": "Hot & Sour Soup",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1442.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261123/7887973031859/6b0312a8756e1d602b52c376_56331367.png"
+    },
+    {
+      "id": "1443",
+      "name": "Goldfloss Chiffon",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1443.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02cb306ba378e41a7787c8_6ad0f152.png"
+    },
+    {
+      "id": "1444",
+      "name": "Snow-Veiled Mooncake",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1444.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b03115e7914c13b05613e9d_3eac6ad0.png"
+    },
+    {
+      "id": "1445",
+      "name": "Mala Xiang Guo",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1445.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261122/7887973031859/6b02c9d11723e04628872209_db193eac.png"
+    },
+    {
+      "id": "1446",
+      "name": "Arena Points",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1446.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261030/7040428526148/6ae455fabe8f5e266368719c_56331367.png"
+    },
+    {
+      "id": "1556",
+      "name": "Arms OC: Tender Sprig",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1556.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af0580ae81005d4616eb9f4_2f76db19.png"
+    },
+    {
+      "id": "1557",
+      "name": "Bundle of Herbs",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1557.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af05980a03f3aa857d27958_2f76db19.png"
+    },
+    {
+      "id": "1558",
+      "name": "Soaked Lottery Ticket",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1558.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af05f9fa03f3aa857d2797e_6ad0f152.png"
+    },
+    {
+      "id": "1559",
+      "name": "Pine Soot Ink Stick",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1559.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06065a03f3aa857d27985_db193eac.png"
+    },
+    {
+      "id": "1560",
+      "name": "Arsenal Defense Crate α: Star River",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1560.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06141a03f3aa857d2798a_db193eac.png"
+    },
+    {
+      "id": "1561",
+      "name": "Arms OC: Moongleam",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1561.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af0620ca03f3aa857d2798b_f1525633.png"
+    },
+    {
+      "id": "1562",
+      "name": "The Stars Are With Me HH Permit",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1562.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06329a03f3aa857d2798d_56331367.png"
+    },
+    {
+      "id": "1563",
+      "name": "Beast Pen Repair Tools",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1563.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06423a03f3aa857d27991_f1525633.png"
+    },
+    {
+      "id": "1564",
+      "name": "Branch From Ye Minghe",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1564.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af064aee81005d4616eba33_f1525633.png"
+    },
+    {
+      "id": "1565",
+      "name": "Sturdy Planks",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1565.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af064ffa03f3aa857d27993_f1525633.png"
+    },
+    {
+      "id": "1566",
+      "name": "Spicy Bait",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1566.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06549a03f3aa857d27995_13673ac9.png"
+    },
+    {
+      "id": "1567",
+      "name": "Argent Flow's Token",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1567.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06691a03f3aa857d2799c_13673ac9.png"
+    },
+    {
+      "id": "1568",
+      "name": "Vitrified Indigo",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/1568.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06727a03f3aa857d2799e_db193eac.png"
+    },
+    {
+      "id": "1993",
+      "name": "Kay",
+      "categories": [
+        "Operators"
+      ],
+      "iconPath": "/images/endfield/operators/icons/1993.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261125/5377252742477/6b0667d5a03f3aa857d2b20a_56331367.png"
+    },
+    {
+      "id": "1994",
+      "name": "Mimino",
+      "categories": [
+        "Operators"
+      ],
+      "iconPath": "/images/endfield/operators/icons/1994.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261121/6743194780021/6b01ab77a03f3aa857d2a71b_2f76db19.png"
+    },
+    {
+      "id": "1995",
+      "name": "Raid Comet",
+      "categories": [
+        "Weapons"
+      ],
+      "iconPath": "/images/endfield/weapons/1995.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261125/7887973031859/6b068d01e81005d4616ef41c_db193eac.png"
+    },
+    {
+      "id": "1996",
+      "name": "Sweet Deal",
+      "categories": [
+        "Weapons"
+      ],
+      "iconPath": "/images/endfield/weapons/1996.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261125/7887973031859/6b068cb9a03f3aa857d2b36e_3eac6ad0.png"
+    },
+    {
+      "id": "1997",
+      "name": "Star of Tomorrow",
+      "categories": [
+        "Weapons"
+      ],
+      "iconPath": "/images/endfield/weapons/1997.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261125/7887973031859/6b068d16e81005d4616ef41f_6ad0f152.png"
     }
   ]
 }

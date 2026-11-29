@@ -19,6 +19,8 @@ export const EN_PAGES=Object.freeze({
   "/endfield/checkliste/":"/en/endfield/checklist/",
   "/endfield/endfieldle/":"/en/endfield/endfieldle/",
   "/endfield/countdown/":"/en/endfield/countdown/",
+  "/endfield/operatoren/minghe/":"/en/endfield/operators/argent-flow/",
+  "/endfield/operatoren/kay/":"/en/endfield/operators/kay/",
   "/endfield/operatoren/si/":"/en/endfield/operators/si/",
   "/endfield/operatoren/typhoeus/":"/en/endfield/operators/typhoeus/",
   "/endfield/operatoren/liino/":"/en/endfield/operators/liino/"

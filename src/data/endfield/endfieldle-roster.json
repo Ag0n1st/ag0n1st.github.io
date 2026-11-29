@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "auditedAt": "2026-10-24",
+  "auditedAt": "2026-11-29",
   "sources": {
     "official": "https://endfield.gryphline.com/en-us/operator",
     "skport": "https://wiki.skport.com/endfield/catalog?mainTypeId=1",
@@ -10,7 +10,7 @@
     "purrchena": "https://endfield.wiki.gg/wiki/Purrchena",
     "argentRelease": "https://enfieldbuild.com/characters/argent-flow"
   },
-  "notes": "Release versions v1.0–v1.6 supplied and approved by the site owner; they are not inferred from SKPORT. Official anonymous SKPORT item/info profile pairs and locally cached cover, illustration and skill art are now available for 33/34 unique operators (Liino, Typhoeus, Si and 30 additional captured profiles); only unreleased Argent Flow remains without a public SKPORT detail capture until the planned 2026-11-05 release. Endministrator P4/P5 are undisclosed in the official source; Arcane has distinct WILL skill variants and icons. The sourceQuality property is a historical provenance label for the separately curated seven-column Endfieldle trivia, NOT an indicator of current SKPORT profile or artwork coverage: the 30 later official imports did not automatically overwrite already reviewed trivia fields. Endministrator M/F count as one solution with variable gender. Existing local Gryphline icons, portraits and banners are separate from the SKPORT artwork references. Future source updates must not alter published daily solutions or owner-approved release versions.",
+  "notes": "Release versions are owner-approved curated Endfieldle metadata. On 29 Nov 2026 the public SKPORT catalogue contained 37 operator records. Complete public SKPORT item/info data with 12-rank skills, potentials, promotions and local WebP artwork is cached for 35/36 locally eligible roster identities, including newly released Argent Flow (1279) and Kay (1993). Mimino (1994, Physical Supporter, free 5-star) is announced for 16 Dec 2026: only the official catalogue icon/identity is available; her public Combat Skills widgets are not yet complete. Do not invent her combat data or release her to daily solutions before availableFrom. Endministrator P4/P5 remain undisclosed. Arcane's WILL skill variants have independent official icons. sourceQuality describes the historical provenance of seven-column trivia, not complete SKPORT profile status.",
   "operators": [
     {
       "id": "endministrator",
@@ -753,10 +753,54 @@
       "releaseVersion": "v1.6",
       "assets": {
         "icon": "/images/endfield/operators/argent-flow/official-icon.webp",
-        "portrait": "/images/endfield/operators/argent-flow/official-portrait.webp"
+        "portrait": "/images/endfield/operators/argent-flow/official-portrait.webp",
+        "cover": "/images/endfield/operators/argent-flow/cover.webp",
+        "splash": "/images/endfield/operators/argent-flow/illustration.webp"
       },
       "sourceQuality": "cross-checked-official-and-community",
       "availableFrom": "2026-11-05"
+    },
+    {
+      "id": "kay",
+      "itemId": "1993",
+      "name": "Kay",
+      "rarity": 6,
+      "gender": "Female",
+      "race": "Perro",
+      "faction": "Rhodes Island",
+      "factionCode": "rhodes",
+      "element": "Nature",
+      "class": "Vanguard",
+      "weaponType": "Polearm",
+      "releaseVersion": "v1.7",
+      "assets": {
+        "icon": "/images/endfield/operators/icons/1993.webp",
+        "portrait": "/images/endfield/operators/kay/cover.webp",
+        "cover": "/images/endfield/operators/kay/cover.webp",
+        "splash": "/images/endfield/operators/kay/illustration.webp"
+      },
+      "sourceQuality": "skport-import",
+      "availableFrom": "2026-11-25"
+    },
+    {
+      "id": "mimino",
+      "itemId": "1994",
+      "name": "Mimino",
+      "rarity": 5,
+      "gender": "Female",
+      "race": "Undisclosed",
+      "faction": "United Workers' Syndicates of Talos II",
+      "factionCode": "uwst",
+      "element": "Physical",
+      "class": "Supporter",
+      "weaponType": "Handcannon",
+      "releaseVersion": "v1.7",
+      "assets": {
+        "icon": "/images/endfield/operators/icons/1994.webp",
+        "portrait": "/images/endfield/operators/icons/1994.webp"
+      },
+      "sourceQuality": "skport-catalogue-only",
+      "availableFrom": "2026-12-16"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceType": "official-GRYPHLINE-public-assets",
-  "verifiedAt": "2026-10-17",
-  "notes": "The official card image and detail icon are different assets; Endministrator has two separately keyed variants.",
+  "verifiedAt": "2026-11-29",
+  "notes": "The official card image and detail icon are different assets; Endministrator has two separately keyed variants. Argent Flow and Kay full public SKPORT item/info and six bounded local WebP assets added 29 November 2026; upcoming Mimino remains catalogue-only.",
   "items": [
     {
       "operator": "Si",
@@ -107,6 +107,54 @@
           ],
           "sha256": "fe59adc9e676baba13b6f8943e82bcce24518dcb71b3ccbd3329b667811b56a8",
           "bytes": 9738
+        },
+        "skport-cover": {
+          "path": "/images/endfield/operators/argent-flow/cover.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "operator.coverUrl",
+          "status": "cached",
+          "bytes": 48132
+        },
+        "skport-illustration": {
+          "path": "/images/endfield/operators/argent-flow/illustration.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "operator.illustrationUrl",
+          "status": "cached",
+          "bytes": 279248
+        },
+        "skport-skill-basic": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-basic.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.basic.iconUrl",
+          "status": "cached",
+          "bytes": 4042
+        },
+        "skport-skill-battle": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-battle.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.battle.iconUrl",
+          "status": "cached",
+          "bytes": 6604
+        },
+        "skport-skill-combo": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-combo.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.combo.iconUrl",
+          "status": "cached",
+          "bytes": 6166
+        },
+        "skport-skill-ultimate": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-ultimate.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.ultimate.iconUrl",
+          "status": "cached",
+          "bytes": 2024
         }
       }
     },
@@ -2507,6 +2555,62 @@
           "sourceField": "skills.ultimate.iconUrl",
           "status": "cached",
           "bytes": 1444
+        }
+      }
+    },
+    {
+      "operator": "Kay",
+      "slug": "kay",
+      "siteKey": "kay",
+      "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+      "assets": {
+        "skport-cover": {
+          "path": "/images/endfield/operators/kay/cover.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+          "sourceRecord": "src/data/endfield/operators/kay.json",
+          "sourceField": "operator.coverUrl",
+          "status": "cached",
+          "bytes": 45650
+        },
+        "skport-illustration": {
+          "path": "/images/endfield/operators/kay/illustration.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+          "sourceRecord": "src/data/endfield/operators/kay.json",
+          "sourceField": "operator.illustrationUrl",
+          "status": "cached",
+          "bytes": 254558
+        },
+        "skport-skill-basic": {
+          "path": "/images/endfield/operators/kay/skills/skill-basic.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+          "sourceRecord": "src/data/endfield/operators/kay.json",
+          "sourceField": "skills.basic.iconUrl",
+          "status": "cached",
+          "bytes": 6170
+        },
+        "skport-skill-battle": {
+          "path": "/images/endfield/operators/kay/skills/skill-battle.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+          "sourceRecord": "src/data/endfield/operators/kay.json",
+          "sourceField": "skills.battle.iconUrl",
+          "status": "cached",
+          "bytes": 8602
+        },
+        "skport-skill-combo": {
+          "path": "/images/endfield/operators/kay/skills/skill-combo.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+          "sourceRecord": "src/data/endfield/operators/kay.json",
+          "sourceField": "skills.combo.iconUrl",
+          "status": "cached",
+          "bytes": 6152
+        },
+        "skport-skill-ultimate": {
+          "path": "/images/endfield/operators/kay/skills/skill-ultimate.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+          "sourceRecord": "src/data/endfield/operators/kay.json",
+          "sourceField": "skills.ultimate.iconUrl",
+          "status": "cached",
+          "bytes": 2264
         }
       }
     }

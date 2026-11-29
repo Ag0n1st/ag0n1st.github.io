@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "provider": "SKPORT Wiki",
+  "snapshot": "2026-11-29",
+  "sourceMethod": "anonymous public item/info",
+  "originalFullImports": 33,
+  "confirmedNew": [
+    {
+      "slug": "argent-flow",
+      "id": "1279",
+      "status": "imported",
+      "skillRanks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "talents": 5,
+      "potentials": 5,
+      "promotions": 7,
+      "assets": [
+        "cover.webp",
+        "illustration.webp",
+        "skills/skill-basic.webp",
+        "skills/skill-battle.webp",
+        "skills/skill-combo.webp",
+        "skills/skill-ultimate.webp"
+      ]
+    },
+    {
+      "slug": "kay",
+      "id": "1993",
+      "status": "imported",
+      "skillRanks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "talents": 5,
+      "potentials": 5,
+      "promotions": 7,
+      "assets": [
+        "cover.webp",
+        "illustration.webp",
+        "skills/skill-basic.webp",
+        "skills/skill-battle.webp",
+        "skills/skill-combo.webp",
+        "skills/skill-ultimate.webp"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "slug": "mimino",
+      "id": "1994",
+      "reason": "SKPORT-Daten ungültig: Widget Combat Skills nicht eindeutig vorhanden"
+    }
+  ]
+}

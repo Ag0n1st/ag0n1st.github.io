@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 2,
+  "source": {
+    "provider": "SKPORT Wiki",
+    "itemId": "1993",
+    "language": "en",
+    "snapshot": "2026-11-29"
+  },
+  "operator": "kay",
+  "profile": {
+    "Codename": "Kay",
+    "Gender": "Female",
+    "Faction": "Rhodes Island",
+    "Birthday": "February 25",
+    "Element": "Nature",
+    "Race": "Perro",
+    "Chinese CV": "吱毛",
+    "English CV": "Christina Assaf-Costello",
+    "Japanese CV": "瀬戸麻沙美",
+    "Korean CV": "미소"
+  },
+  "attributes": {
+    "levels": [
+      "LV.1",
+      "LV.20",
+      "LV.40",
+      "LV.60",
+      "LV.80",
+      "LV.90"
+    ],
+    "metrics": [
+      {
+        "name": "Strength (Main)",
+        "values": [
+          "22",
+          "54",
+          "87",
+          "121",
+          "155",
+          "171"
+        ]
+      },
+      {
+        "name": "Agility (Secondary)",
+        "values": [
+          "14",
+          "37",
+          "61",
+          "85",
+          "109",
+          "121"
+        ]
+      },
+      {
+        "name": "Intellect",
+        "values": [
+          "9",
+          "26",
+          "44",
+          "62",
+          "80",
+          "89"
+        ]
+      },
+      {
+        "name": "Will",
+        "values": [
+          "11",
+          "29",
+          "48",
+          "67",
+          "86",
+          "96"
+        ]
+      },
+      {
+        "name": "Base ATK",
+        "values": [
+          "30",
+          "91",
+          "156",
+          "221",
+          "285",
+          "318"
+        ]
+      },
+      {
+        "name": "Base HP",
+        "values": [
+          "500",
+          "1566",
+          "2689",
+          "3811",
+          "4934",
+          "5495"
+        ]
+      }
+    ],
+    "levelCosts": [
+      {
+        "level": "LV.1",
+        "items": []
+      },
+      {
+        "level": "LV.20",
+        "items": [
+          {
+            "id": "100",
+            "count": 5
+          },
+          {
+            "id": "101",
+            "count": 2
+          },
+          {
+            "id": "102",
+            "count": 2
+          },
+          {
+            "id": "642",
+            "count": 820
+          }
+        ]
+      },
+      {
+        "level": "LV.40",
+        "items": [
+          {
+            "id": "100",
+            "count": 3
+          },
+          {
+            "id": "101",
+            "count": 8
+          },
+          {
+            "id": "102",
+            "count": 24
+          },
+          {
+            "id": "642",
+            "count": 12540
+          }
+        ]
+      },
+      {
+        "level": "LV.60",
+        "items": [
+          {
+            "id": "100",
+            "count": 4
+          },
+          {
+            "id": "101",
+            "count": 5
+          },
+          {
+            "id": "102",
+            "count": 47
+          },
+          {
+            "id": "642",
+            "count": 23900
+          }
+        ]
+      },
+      {
+        "level": "LV.80",
+        "items": [
+          {
+            "id": "105",
+            "count": 6
+          },
+          {
+            "id": "106",
+            "count": 46
+          },
+          {
+            "id": "642",
+            "count": 109180
+          }
+        ]
+      },
+      {
+        "level": "LV.90",
+        "items": [
+          {
+            "id": "106",
+            "count": 58
+          },
+          {
+            "id": "642",
+            "count": 238980
+          }
+        ]
+      }
+    ],
+    "mainAttribute": "Strength",
+    "secondaryAttribute": "Agility"
+  },
+  "talents": [
+    {
+      "id": "forged",
+      "name": "Forged",
+      "category": "attribute",
+      "levels": [
+        {
+          "name": "Forged 1",
+          "effect": "Operator Strength +10",
+          "requirements": [
+            "20% trust with the Operator",
+            "Promote to E1 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "109",
+              "count": 5
+            },
+            {
+              "id": "642",
+              "count": 1000
+            }
+          ]
+        },
+        {
+          "name": "Forged 2",
+          "effect": "Operator Strength +15",
+          "requirements": [
+            "50% trust with the Operator",
+            "Promote to E2 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "109",
+              "count": 10
+            },
+            {
+              "id": "642",
+              "count": 1800
+            }
+          ]
+        },
+        {
+          "name": "Forged 3",
+          "effect": "Operator Strength +15",
+          "requirements": [
+            "100% trust with the Operator",
+            "Promote to E3 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "110",
+              "count": 10
+            },
+            {
+              "id": "642",
+              "count": 6000
+            }
+          ]
+        },
+        {
+          "name": "Forged 4",
+          "effect": "Operator Strength +20",
+          "requirements": [
+            "100% trust with the Operator",
+            "Promote to E4 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "110",
+              "count": 20
+            },
+            {
+              "id": "642",
+              "count": 12000
+            }
+          ]
+        }
+      ],
+      "supplementalTables": [
+        [
+          [
+            "Trust",
+            "Raise your operators' trust to unlock more skills and profile data. Operators with higher trust also interact with you differently aboard Dijiang.\nYou can raise operator trust with gifts or by assigning them to the Dijiang Control Nexus."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bottomless-arsenal",
+      "name": "Bottomless Arsenal",
+      "category": "combat",
+      "levels": [
+        {
+          "name": "Bottomless Arsenal 1",
+          "effect": "Kay starts with 3 Weapons. When the battle ends, Kay salvages all thrown Weapons.\nSalvaging a Weapon grants Kay 1 stack of Hot Edgy Naives.",
+          "requirements": [
+            "Unlocked by default"
+          ],
+          "cost": []
+        },
+        {
+          "name": "Bottomless Arsenal 2",
+          "effect": "Kay starts with 3 Weapons. When the battle ends, Kay salvages all thrown Weapons.\nSalvaging a Weapon grants Kay 1 stack of Hot Edgy Naives and grants the entire team Arts DMG Dealt +1%, with Nature DMG Dealt getting another +1%. Duration: 15s. Max stacks for this effect: 3.",
+          "requirements": [
+            "Promote to E1 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "109",
+              "count": 12
+            },
+            {
+              "id": "642",
+              "count": 2400
+            }
+          ]
+        },
+        {
+          "name": "Bottomless Arsenal 3",
+          "effect": "Kay starts with 3 Weapons. When the battle ends, Kay salvages all thrown Weapons.\nSalvaging a Weapon grants Kay 1 stack of Hot Edgy Naives and grants the entire team Arts DMG Dealt +1.5%, with Nature DMG Dealt getting another +1.5%. Duration: 15s. Max stacks for this effect: 3.",
+          "requirements": [
+            "Promote to E2 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "110",
+              "count": 18
+            },
+            {
+              "id": "642",
+              "count": 16000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "have-a-waffle",
+      "name": "Have a Waffle!",
+      "category": "combat",
+      "levels": [
+        {
+          "name": "Have a Waffle! 1",
+          "effect": "When an enemy is Staggered or triggers a Stagger Node, it drops 1 Picnic Waffle. Effect only triggers once every 30s.\nPicnic Waffle has the same effects as Picnic Snack.",
+          "requirements": [
+            "Promote to E2 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "109",
+              "count": 48
+            },
+            {
+              "id": "642",
+              "count": 10000
+            }
+          ]
+        },
+        {
+          "name": "Have a Waffle! 2",
+          "effect": "When an enemy is Staggered or triggers a Stagger Node, it drops 1 Picnic Waffle. Effect only triggers once every 20s.\nPicnic Waffle has the same effects as Picnic Snack.",
+          "requirements": [
+            "Promote to E3 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "110",
+              "count": 18
+            },
+            {
+              "id": "642",
+              "count": 16000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truly-wild-smithing",
+      "name": "Truly Wild Smithing",
+      "category": "ship",
+      "levels": [
+        {
+          "name": "Truly Wild Smithing β γ",
+          "effect": "Assign to Manufacturing Cabin to grant weapon EXP material production efficiency +20%",
+          "requirements": [
+            "Promote to E1 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "109",
+              "count": 6
+            },
+            {
+              "id": "642",
+              "count": 1600
+            }
+          ]
+        },
+        {
+          "name": "Truly Wild Smithing γ",
+          "effect": "Assign to Manufacturing Cabin to grant weapon EXP material production efficiency +30%",
+          "requirements": [
+            "Promote to E3 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "110",
+              "count": 12
+            },
+            {
+              "id": "642",
+              "count": 8000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honey-waffle-break",
+      "name": "Honey Waffle Break",
+      "category": "ship",
+      "levels": [
+        {
+          "name": "Honey Waffle Break β",
+          "effect": "Assign to Manufacturing Cabin to slow Mood Drop of all operators in it by 14%",
+          "requirements": [
+            "Promote to E2 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "109",
+              "count": 12
+            },
+            {
+              "id": "642",
+              "count": 3000
+            }
+          ]
+        },
+        {
+          "name": "Honey Waffle Break γ",
+          "effect": "Assign to Manufacturing Cabin to slow Mood Drop of all operators in it by 18%",
+          "requirements": [
+            "Promote to E4 to unlock"
+          ],
+          "cost": [
+            {
+              "id": "110",
+              "count": 20
+            },
+            {
+              "id": "642",
+              "count": 20000
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "promotions": [
+    {
+      "name": "Promotion I",
+      "effect": "Activate this to raise operator level cap to 40",
+      "requirement": "Operator Lv.20",
+      "cost": [
+        {
+          "id": "107",
+          "count": 8
+        },
+        {
+          "id": "128",
+          "count": 3
+        },
+        {
+          "id": "642",
+          "count": 1600
+        }
+      ]
+    },
+    {
+      "name": "Outfitting I",
+      "effect": "Activate this to let the operator equip blue quality gear",
+      "requirement": "Promote to E1 to unlock",
+      "cost": [
+        {
+          "id": "642",
+          "count": 1600
+        }
+      ]
+    },
+    {
+      "name": "Promotion II",
+      "effect": "Activate this to raise operator level cap to 60",
+      "requirement": "Operator Lv.40",
+      "cost": [
+        {
+          "id": "107",
+          "count": 25
+        },
+        {
+          "id": "133",
+          "count": 5
+        },
+        {
+          "id": "642",
+          "count": 6500
+        }
+      ]
+    },
+    {
+      "name": "Outfitting II",
+      "effect": "Activate this to let the operator equip purple quality gear",
+      "requirement": "Promote to E2 to unlock",
+      "cost": [
+        {
+          "id": "642",
+          "count": 6500
+        }
+      ]
+    },
+    {
+      "name": "Promotion III",
+      "effect": "Activate this to raise operator level cap to 80",
+      "requirement": "Operator Lv.60",
+      "cost": [
+        {
+          "id": "108",
+          "count": 24
+        },
+        {
+          "id": "137",
+          "count": 5
+        },
+        {
+          "id": "642",
+          "count": 18000
+        }
+      ]
+    },
+    {
+      "name": "Outfitting III",
+      "effect": "Activate this to let the operator equip gold quality gear",
+      "requirement": "Promote to E3 to unlock",
+      "cost": [
+        {
+          "id": "642",
+          "count": 18000
+        }
+      ]
+    },
+    {
+      "name": "Promotion IV",
+      "effect": "Activate this to raise operator level cap to 90",
+      "requirement": "Operator Lv.80",
+      "cost": [
+        {
+          "id": "108",
+          "count": 36
+        },
+        {
+          "id": "111",
+          "count": 20
+        },
+        {
+          "id": "134",
+          "count": 8
+        },
+        {
+          "id": "642",
+          "count": 100000
+        }
+      ]
+    }
+  ],
+  "potentials": [
+    {
+      "level": 1,
+      "name": "Wildness Ignited",
+      "effect": "When entering battle, Kay gains 1 stack of Hot Edgy Naives.\nTalent Bottomless Arsenal improved: Each Weapon salvage gives the entire team an additional Arts DMG Dealt +2.0%, with additional Nature DMG Dealt getting another +2.0%, for an additional duration of +10s."
+    },
+    {
+      "level": 2,
+      "name": "Expert Roamer",
+      "effect": "Strength +20, Nature DMG Dealt +10%."
+    },
+    {
+      "level": 3,
+      "name": "Picnic Prep",
+      "effect": "Battle skill \"Really Heavy Bash\" enhanced: Bonus DMG Multiplier per Hot Edgy Naives stack is increased to 1.2 times the original. Ultimate \"Really Sweet Combi-Bonker!\" improved: DMG Multiplier is increased to 1.2 times the original."
+    },
+    {
+      "level": 4,
+      "name": "\"Bonkie I Made\"",
+      "effect": "Ultimate \"Really Sweet Combi-Bonker!\" improved: Ultimate Energy cost -15%."
+    },
+    {
+      "level": 5,
+      "name": "\"Kwikker Smash\"",
+      "effect": "Combo skill \"Really Kwik Smash\" improved: Length of cooldown -1s. DMG Multiplier is increased to 1.2 times the original. SP Recovery is increased to 1.3 times the original."
+    }
+  ],
+  "materials": {
+    "100": {
+      "name": "Elementary Combat Record"
+    },
+    "101": {
+      "name": "Intermediate Combat Record"
+    },
+    "102": {
+      "name": "Advanced Combat Record"
+    },
+    "103": {
+      "name": "Triphasic Nanoflake"
+    },
+    "105": {
+      "name": "Elementary Cognitive Carrier"
+    },
+    "106": {
+      "name": "Advanced Cognitive Carrier"
+    },
+    "107": {
+      "name": "Protodisk"
+    },
+    "108": {
+      "name": "Protoset"
+    },
+    "109": {
+      "name": "Protoprism"
+    },
+    "110": {
+      "name": "Protohedron"
+    },
+    "111": {
+      "name": "Metadiastima Photoemission Tube"
+    },
+    "114": {
+      "name": "Mark of Perseverance"
+    },
+    "128": {
+      "name": "Pink Bolete"
+    },
+    "131": {
+      "name": "Blighted Jadeleaf"
+    },
+    "133": {
+      "name": "Red Bolete"
+    },
+    "134": {
+      "name": "Bloodcap"
+    },
+    "137": {
+      "name": "Ruby Bolete"
+    },
+    "141": {
+      "name": "Kalkodendra"
+    },
+    "146": {
+      "name": "Vitrodendra"
+    },
+    "147": {
+      "name": "Chrysodendra"
+    },
+    "642": {
+      "name": "T-Creds"
+    },
+    "1289": {
+      "name": "Warp Plasma-Coated Slide"
+    }
+  },
+  "potentialSupplementalTables": [
+    [
+      [
+        "Operator Snapshot",
+        "",
+        ""
+      ],
+      [
+        "Name\nIllustrator: LM7\nYou always know the exact flavor to satisfy her curiosities.",
+        "Name\nIllustrator: 八雲Crack\n\"Stop that dumbo serious look! Stop being so cereal!\"",
+        "Name\nIllustrator: 수줍(Sjoop)\n\"Shh. I hid a huge stash of yummies here. You're the only one who knows of this place. Please keep it a secret for me!\""
+      ]
+    ]
+  ]
+}

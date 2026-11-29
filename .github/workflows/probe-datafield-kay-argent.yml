@@ -1,0 +1,47 @@
+name: Read public Datafield Kay and Argent Flow character profiles
+on:
+  push:
+    branches: [feat/endfield-skport-v17-kay-argent-guides-20261129]
+    paths:
+      - ".github/workflows/probe-datafield-kay-argent.yml"
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install read-only Playwright browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Export Datafield character-profile values (never assume missing numbers)
+        shell: bash
+        run: |
+          set +e
+          python scripts/endfield/datafield_rendered_export.py kay --output /tmp/datafield-kay.json
+          echo "KAY_EXIT=$?"
+          python scripts/endfield/datafield_rendered_export.py argent-flow --output /tmp/datafield-argent-flow.json
+          echo "ARGENT_EXIT=$?"
+          node - <<'NODE'
+          const fs=require('node:fs');
+          for(const name of ['kay','argent-flow']){
+           const file='/tmp/datafield-'+name+'.json';
+           if(!fs.existsSync(file)){console.log('DATAFIELD_UNAVAILABLE',name);continue}
+           const j=JSON.parse(fs.readFileSync(file,'utf8'));
+           const scenarios=(j.weaponScenarios||[]).map(s=>({
+             name:s.scenario,reference:s.referenceWeapons,weapons:s.weapons.filter(w=>w.reportedPercent!==null)
+           }));
+           console.log('DATAFIELD_PROFILE',JSON.stringify({
+             name,status:j.status||'read',url:j.url,
+             potentialPercentageBaseline:j.potentialPercentageBaseline,
+             potentials:j.potentials,scenarios,
+             diagnostic:j.status?j.diagnostic:null
+           }));
+          }
+          NODE
+          exit 0

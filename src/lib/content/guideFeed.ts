@@ -49,9 +49,9 @@ export async function getGuideFeed(options:{limit?:number;game?:string}={}):Prom
     return {
       id:"operator-"+data.operator,game:"endfield",name:display,
       category:listing.category,
-      titleDe:display+" Guide",titleEn:display+" Guide",
+      titleDe:(data.operator==="argent-flow"?"Silberfluss":display)+" Guide",titleEn:display+" Guide",
       summaryDe:listing.summaryDe,summaryEn:listing.summaryEn,
-      hrefDe:`/endfield/operatoren/${data.operator}/`,
+      hrefDe:`/endfield/operatoren/${data.operator==="argent-flow"?"minghe":data.operator}/`,
       hrefEn:`/en/endfield/operators/${data.operator}/`,
       listedAt:listing.listedAt,releaseDate:listing.releaseDate,
       preview:data.status==="preview"
