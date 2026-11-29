@@ -46,13 +46,16 @@ export async function getGuideFeed(options:{limit?:number;game?:string}={}):Prom
   const fromGuides:GuideFeedItem[]=guides.map(({data})=>{
     const listing=data.listing!;
     const display=data.displayName??data.operator;
+    const publicSlug=data.operator==="argent-flow"?"minghe":data.operator;
+    const displayDe=data.operator==="argent-flow"?"Silberfluss":display;
+    const displayEn=data.operator==="argent-flow"?"Argent Flow":display;
     return {
-      id:"operator-"+data.operator,game:"endfield",name:display,
+      id:"operator-"+data.operator,game:"endfield",name:displayDe,
       category:listing.category,
-      titleDe:display+" Guide",titleEn:display+" Guide",
+      titleDe:displayDe+" Guide",titleEn:displayEn+" Guide",
       summaryDe:listing.summaryDe,summaryEn:listing.summaryEn,
-      hrefDe:`/endfield/operatoren/${data.operator}/`,
-      hrefEn:`/en/endfield/operators/${data.operator}/`,
+      hrefDe:`/endfield/operatoren/${publicSlug}/`,
+      hrefEn:`/en/endfield/operators/${publicSlug}/`,
       listedAt:listing.listedAt,releaseDate:listing.releaseDate,
       preview:data.status==="preview"
     };
