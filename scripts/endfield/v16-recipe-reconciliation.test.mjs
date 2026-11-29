@@ -54,7 +54,7 @@ test("all 18 v1.6 recipes are independently backed by official structured SKPORT
  assert.equal(known.get("1067").name,"Pyrrolite Component");
  assert.equal(known.get("528").name,"Xiranite Component");
  assert.equal(known.get("411").name,"Type 50 Yinglung Gloves");
- assert.equal(known.get("1381").name,"Type 50 Yinglung Gloves");
+ assert.equal(known.get("1381").name,"Type 50 Yinglung Hands PPE");
  assert.notEqual(known.get("411").id,known.get("1381").id);
 });
 
