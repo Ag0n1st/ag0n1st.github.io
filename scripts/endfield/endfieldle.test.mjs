@@ -11,26 +11,26 @@ const artwork=JSON.parse(read("src/data/endfield/catalog/operator-official-artwo
 test("exactly seven approved Endfieldle trivia categories, no rarity or traits",()=>{
  assert.deepEqual(FIELDS,["gender","race","faction","element","class","weaponType","releaseVersion"]);
 });
-test("full 34-operator named roster matches official source identities and local images",()=>{
+test("full 35-operator named roster matches official source identities and local images",()=>{
  const approvedIds=new Set(items.items.filter(x=>x.categories.includes("Operators")).map(x=>x.id));
- assert.equal(roster.operators.length,34);
- assert.equal(artwork.items.length,35);
+ assert.equal(roster.operators.length,35);
+ assert.equal(artwork.items.length,36);
  assert.equal(roster.operators.filter(x=>x.name==="Endministrator").length,1);
- assert.deepEqual(roster.operators.filter(x=>x.sourceQuality==="skport-import").map(x=>x.id).sort(),["liino","si","typhoeus"]);
+ assert.deepEqual(roster.operators.filter(x=>x.sourceQuality==="skport-import").map(x=>x.id).sort(),["argent-flow","kay","liino","si","typhoeus"]);
  for(const row of roster.operators){
   assert.ok(approvedIds.has(row.itemId),row.name+" missing official catalog identity");
   for(const field of ["icon","portrait"])assert.ok(existsSync("public"+row.assets[field]),row.name+" missing "+field);
   if(row.assets.banner)assert.ok(existsSync("public"+row.assets.banner),row.name+" missing banner");
  }
  assert.equal(roster.operators.filter(x=>x.assets.banner).length,33);
- assert.equal(roster.operators.filter(x=>x.assets.splash).length,33);
- assert.deepEqual(roster.operators.filter(x=>x.assets.splash).map(x=>x.id).sort(),roster.operators.filter(x=>x.id!=="argent-flow").map(x=>x.id).sort());
+ assert.equal(roster.operators.filter(x=>x.assets.splash).length,35);
+ assert.deepEqual(roster.operators.filter(x=>x.assets.splash).map(x=>x.id).sort(),roster.operators.map(x=>x.id).sort());
  for(const row of roster.operators)if(row.assets.splash){
    assert.ok(existsSync("public"+row.assets.splash),row.id+" missing SKPORT illustration");
    assert.ok(existsSync("public"+row.assets.cover),row.id+" missing SKPORT cover");
  }
 });
-test("every owner-approved release version for all 34 operators is present",()=>{
+test("every owner-approved release version for all 35 operators is present",()=>{
  const groups={
  "v1.0":"Endministrator;Laevatain;Yvonne;Gilberta;Ember;Last Rite;Lifeng;Pogranichnik;Ardelia;Perlica;Arclight;Avywenna;Da Pan;Chen Qianyu;Wulfgard;Xaihi;Snowshine;Alesh;Akekuri;Catcher;Estella;Fluorite;Antal",
  "v1.1":"Tangtang;Rossi",
@@ -38,7 +38,8 @@ test("every owner-approved release version for all 34 operators is present",()=>
  "v1.3":"Mi Fu;Camille",
  "v1.4":"Arcane;Liino",
  "v1.5":"Typhoeus;Purrchena",
- "v1.6":"Si;Argent Flow"
+ "v1.6":"Si;Argent Flow",
+ "v1.7":"Kay"
  };
  for(const [v,names] of Object.entries(groups))assert.deepEqual(roster.operators.filter(x=>x.releaseVersion===v).map(x=>x.name).sort(),names.split(";").sort());
 });
