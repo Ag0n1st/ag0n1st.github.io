@@ -50,7 +50,7 @@ test("official full-import coverage counts independently verified original pairs
  assert.equal(c.communityCombatNames,30);assert.equal(c.communityBaseSkills,29);
  assert.deepEqual(c.missingSkport,["mimino"]);
  assert.equal(c.rows.filter(x=>x.hasIcon&&x.hasPortrait).length,36);
- assert.equal(c.rows.filter(x=>x.hasBanner).length,33);
+ assert.equal(c.rows.filter(x=>x.hasBanner).length,35);
  assert.equal(c.rows.filter(x=>x.hasSplash).length,c.skportCaptured);
  for(const slug of ["si","typhoeus","liino","argent-flow","kay"])
   assert.ok(c.rows.find(x=>x.id===slug)?.skportFull);
