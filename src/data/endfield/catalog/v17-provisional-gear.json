@@ -190,59 +190,6 @@
       ],
       "setNoteDe": "3 Teile: Combo-Abklingzeit −15 %, nach FP-Rückgewinnung durch eine Fertigkeit Team-SDN +16 %. Dauer noch abzugleichen.",
       "setNoteEn": "3 pieces: Combo cooldown −15%; recovering SP with a skill grants team DMG +16%. Duration pending verification."
-    },
-    {
-      "id": "v17-rift-trekker-silver-blade",
-      "name": "Rift Trekker Silver Blade",
-      "categories": [
-        "Gear"
-      ],
-      "slot": "Kit",
-      "gearSet": null,
-      "level": 70,
-      "internalId": "item_equip_t4_parts_wuling02_edc_02",
-      "iconPath": "/images/endfield/gear/releases/v17/v17-rift-trekker-silver-blade.webp",
-      "cacheStatus": "community-icon-cached",
-      "coverUrl": null,
-      "sourcePage": "https://endfield.wiki.gg/wiki/Rift_Trekker_Silver_Blade",
-      "officialNumericId": null,
-      "identityStatus": "official-numeric-id-unverified",
-      "rows": [
-        {
-          "en": "Defense",
-          "de": "Verteidigung",
-          "values": [
-            "+21",
-            "—",
-            "—",
-            "—"
-          ]
-        },
-        {
-          "en": "Agility",
-          "de": "Beweglichkeit",
-          "values": [
-            "+43",
-            "+47",
-            "+51",
-            "+55"
-          ]
-        },
-        {
-          "en": "Ultimate Gain Efficiency",
-          "de": "Ultimate-Energiegewinn",
-          "values": [
-            "+25.7%",
-            "+28.3%",
-            "+30.9%",
-            "+33.4%"
-          ]
-        }
-      ],
-      "setNoteDe": "",
-      "setNoteEn": "",
-      "iconSource": "https://endfield.wiki.gg/wiki/Special:Redirect/file/Rift_Trekker_Silver_Blade.png",
-      "iconSha256": "d2f13962c5e88a64ca241138e13926b750c53a9347017a5bd84c6cf32affa3ee"
     }
   ]
 }
