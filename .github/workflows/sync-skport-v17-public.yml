@@ -1,0 +1,45 @@
+name: Refresh public SKPORT v1.7 operator and item data
+on:
+  push:
+    branches: [feat/endfield-skport-v17-kay-argent-guides-20261129]
+    paths:
+      - ".github/workflows/sync-skport-v17-public.yml"
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install temporary browser and bounded WebP encoder
+        run: |
+          npm ci
+          npm install --no-save --package-lock=false playwright sharp
+          npx playwright install --with-deps chromium
+      - name: Fetch public official SKPORT catalogue, new Item Files and v1.7 equipment
+        run: node scripts/endfield/sync-skport-v17-public.mjs
+      - name: Import newly discoverable official Argent Flow and Kay operator details
+        run: node scripts/endfield/import-public-skport-all.mjs
+      - name: Enforce Endfield 100 MB asset budget
+        run: node scripts/endfield/check-budget.mjs
+      - name: Commit only normalised public SKPORT data and capped assets to feature branch
+        shell: bash
+        run: |
+          git add src/data/endfield/catalog/ src/data/endfield/operators/ src/data/endfield/endfieldle-roster.json src/data/endfield/terminology.json
+          git add public/images/endfield/operators/ public/images/endfield/weapons/ public/images/endfield/gear/ public/images/endfield/materials/ public/images/endfield/valuables/
+          if git diff --cached --quiet; then
+            echo "No verified public changes"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import verified SKPORT v1.7 public operators and item catalogue"
+          git fetch origin feat/endfield-skport-v17-kay-argent-guides-20261129
+          git rebase origin/feat/endfield-skport-v17-kay-argent-guides-20261129
+          git push origin HEAD:feat/endfield-skport-v17-kay-argent-guides-20261129
