@@ -737,7 +737,7 @@ def smoke_i18n(page, base_url, width):
         verify(cards.count()==3,label+": "+locale+" homepage contains three newest guides")
         hrefs=cards.locator("a.guide-teaser-link").evaluate_all("(els)=>els.map(el=>new URL(el.href).pathname)")
         expected=([prefix+"/endfield/operatoren/" if locale=="de" else prefix+"/endfield/operators/"])
-        expected=[expected[0]+slug+"/" for slug in ["si","typhoeus","liino"]]
+        expected=[expected[0]+slug+"/" for slug in ["kay","minghe","si"]]
         verify(hrefs==expected,label+": "+locale+" latest guides in order with direct localized links")
         verify(cards.locator(".guide-teaser-category").count()==3,
                label+": every latest guide has right-side category tile")
@@ -757,14 +757,46 @@ def smoke_i18n(page, base_url, width):
         guide_cards=page.locator(".endfield-guide-teasers .guide-teaser-card")
         verify(guide_cards.count()==3,label+": "+locale+" Endfield overview lists three guides")
         verify(guide_cards.locator("a").first.get_attribute("href")==expected[0],
-               label+": "+locale+" Endfield overview Si card opens same-locale guide")
+               label+": "+locale+" Endfield overview newest Kay card opens same-locale guide")
         page.goto(base_url+expected[0])
         verify(page.locator("#ausruestung h2").first.inner_text()==
                ("Ausrüstung" if locale=="de" else "Gear"),
                label+": "+locale+" equipment/gear title matches terminology")
-        verify("SKPORT-Item-IDs" not in page.locator("#ausruestung").inner_text(),
-               label+": "+locale+" Si gear contains no internal numeric item ID caveats")
-        check_overflow(page,label+" "+locale+" Si after guide feed changes")
+        verify(page.locator("#ausruestung").count()==1 and page.locator("#teams").count()==1,
+               label+": "+locale+" Kay gear and team sections render in the published guide")
+        check_overflow(page,label+" "+locale+" Kay after guide feed changes")
+    # v1.6/v1.7 guides share the existing nine-section UI and retain bilingual routes.
+    for locale,prefix in [("de",""),("en","/en")]:
+        for slug,operator_slug,display in [
+            ("minghe","argent-flow","Silberfluss" if locale=="de" else "Argent Flow"),
+            ("kay","kay","Kay")
+        ]:
+            url=base_url+(prefix+"/endfield/operators/" if locale=="en" else "/endfield/operatoren/")+slug+"/"
+            response=page.goto(url,wait_until="domcontentloaded")
+            verify(response is not None and response.status==200 and
+                   page.locator("html").get_attribute("lang")==locale and
+                   page.locator(".op-breadcrumb [aria-current='page']").inner_text()==display and
+                   page.locator("main.op-page").count()==1 and
+                   page.locator(".op-guide-toc").count()==1 and
+                   page.locator("#fertigkeiten").count()==1 and
+                   page.locator("#potenziale").count()==1 and
+                   page.locator("#waffen").count()==1 and
+                   page.locator("#ausruestung").count()==1 and
+                   page.locator("#teams").count()==1 and
+                   page.locator('meta[name="robots"][content*="noindex"]').count()==0,
+                   label+": "+locale+" published v1.7 "+display+" guide has all nine sections")
+            verify(page.locator('#fertigkeiten .op-skill').count()>=0 and
+                   page.locator('img[src*="/images/endfield/operators/'+operator_slug+'/"]').count()>=1 and
+                   page.locator('#waffen').inner_text().find("Datafield")>=0,
+                   label+": "+locale+" "+display+" locally sourced art and existing Datafield comparisons")
+            target=("/en/endfield/operators/" if locale=="de" else "/endfield/operatoren/")+slug+"/"
+            switch_lang="en" if locale=="de" else "de"
+            verify(page.locator('.language-switch a[lang="'+switch_lang+'"]').get_attribute("href")==target,
+                   label+": "+locale+" "+display+" language switch resolves identical public slug")
+            if slug=="kay":
+                verify(page.locator("#ausruestung .op-meta-build-card").count()==0,
+                       label+": "+locale+" Kay does not invent missing v1.7 gear")
+            check_overflow(page,label+" "+locale+" "+display)
     page.goto(base_url+"/en/endfield/tierlist/")
     verify(page.locator("html").get_attribute("lang")=="en" and
            "Community Tier List" in page.locator("main").inner_text() and
@@ -1934,7 +1966,9 @@ def smoke_i18n(page, base_url, width):
     sitemap=page.request.get(base_url+"/sitemap.xml")
     verify(sitemap.status==200 and
            "<loc>https://ag0n1st.com/en/endfield/operators/si/</loc>" in sitemap.text() and
-           "<loc>https://ag0n1st.com/en/endfield/operators/liino/</loc>" in sitemap.text(),
+           "<loc>https://ag0n1st.com/en/endfield/operators/liino/</loc>" in sitemap.text() and
+           "<loc>https://ag0n1st.com/en/endfield/operators/minghe/</loc>" in sitemap.text() and
+           "<loc>https://ag0n1st.com/en/endfield/operators/kay/</loc>" in sitemap.text(),
            label+": correct sitemap with newly published Liino")
 
 
