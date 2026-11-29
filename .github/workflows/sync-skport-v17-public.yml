@@ -24,8 +24,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Fetch public official SKPORT catalogue, new Item Files and v1.7 equipment
         run: node scripts/endfield/sync-skport-v17-public.mjs
-      - name: Import newly discoverable official Argent Flow and Kay operator details
-        run: node scripts/endfield/import-public-skport-all.mjs
+      - name: Import official Argent Flow, Kay and any public upcoming Mimino profile
+        run: node scripts/endfield/import-public-skport-all.mjs --include-announced
       - name: Enforce Endfield 100 MB asset budget
         run: node scripts/endfield/check-budget.mjs
       - name: Commit only normalised public SKPORT data and capped assets to feature branch
