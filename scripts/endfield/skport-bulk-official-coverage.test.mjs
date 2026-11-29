@@ -6,12 +6,12 @@ import manifest from "../../src/data/endfield/catalog/operator-official-artwork.
 import report from "../../src/data/endfield/catalog/operator-public-import-report.json" with {type:"json"};
 
 const json=path=>JSON.parse(readFileSync(path,"utf8"));
-const fresh=roster.operators.filter(x=>x.id!=="argent-flow");
+const fresh=roster.operators;
 const source=slug=>"src/data/endfield/operators/"+slug;
 const asset=path=>"public"+path;
-test("33 SKPORT item/info capture pairs, preserving release gate on Argent Flow",()=>{
- assert.equal(roster.operators.length,34);
- assert.equal(fresh.length,33);
+test("35 real SKPORT item/info pairs including Argent Flow and Kay",()=>{
+ assert.equal(roster.operators.length,35);
+ assert.equal(fresh.length,35);
  for(const op of fresh){
   const main=json(source(op.id)+".json"),extra=json(source(op.id)+".extra.json");
   assert.equal(main.source.provider,"SKPORT Wiki",op.id);
@@ -29,7 +29,8 @@ test("33 SKPORT item/info capture pairs, preserving release gate on Argent Flow"
     assert.ok(extra.potentials.every(x=>x.name&&x.effect?.trim()),op.id);
  }
  assert.equal(roster.operators.find(x=>x.id==="argent-flow").availableFrom,"2026-11-05");
- assert.ok(!existsSync(source("argent-flow")+".json"));
+ assert.ok(existsSync(source("argent-flow")+".json"));
+ assert.ok(existsSync(source("kay")+".json"));
 });
 test("Endministrator undisclosed potentials are not inferred; Arcane preserves both official spell arrays",()=>{
  const endmin=json(source("endministrator")+".extra.json");
@@ -40,7 +41,7 @@ test("Endministrator undisclosed potentials are not inferred; Arcane preserves b
  assert.deepEqual(arcane.skillVariants.will.map(x=>x.slot),["battle","combo","ultimate"]);
  assert.ok(arcane.skillVariants.will.every(x=>x.upgradeCosts.length===12));
 });
-test("33 real public SKPORT illustrations and covers registered in the same official art manifest",()=>{
+test("35 real public SKPORT illustrations and covers registered in the same official art manifest",()=>{
  let refs=0;
  for(const op of fresh){
   const official=manifest.items.find(x=>x.slug===op.id)||(op.id==="endministrator"
@@ -65,7 +66,7 @@ test("33 real public SKPORT illustrations and covers registered in the same offi
     refs++;
   }
  }
- assert.equal(refs,198);
+ assert.equal(refs,210);
  const arcane=manifest.items.find(x=>x.slug==="arcane");
  for(const slot of ["battle","combo","ultimate"]){
   const record=arcane.assets["skport-skill-"+slot+"-will"];
@@ -78,17 +79,17 @@ test("33 real public SKPORT illustrations and covers registered in the same offi
 });
 test("consolidated public import report is complete, additive and independently reproducible",()=>{
  assert.equal(report.provider,"SKPORT Wiki");
- assert.equal(report.catalogueOperators,34);
+ assert.equal(report.catalogueOperators,35);
  assert.deepEqual(report.priorOfficialImports.sort(),["liino","si","typhoeus"]);
- assert.equal(report.newOfficialCaptures,30);
- assert.equal(report.currentOfficialCaptures,33);
- assert.equal(report.results.length,30);
- assert.equal(new Set(report.results.map(x=>x.slug)).size,30);
- assert.equal(report.results.flatMap(x=>x.images).filter(x=>x.status==="saved").length,180);
- assert.deepEqual(report.runHistory.map(x=>[x.imported,x.attempted]),[[27,30],[3,3],[0,0]]);
- assert.equal(report.newOptimizedWebPs,183);
+ assert.equal(report.newOfficialCaptures,32);
+ assert.equal(report.currentOfficialCaptures,35);
+ assert.equal(report.results.length,32);
+ assert.equal(new Set(report.results.map(x=>x.slug)).size,32);
+ assert.equal(report.results.flatMap(x=>x.images).filter(x=>x.status==="saved").length,192);
+ assert.deepEqual(report.runHistory.map(x=>[x.imported,x.attempted]),[[27,30],[3,3],[0,0],[2,2]]);
+ assert.equal(report.newOptimizedWebPs,195);
  assert.equal(report.additionalOfficialVariantAssets.length,3);
- assert.deepEqual(report.unreleasedNotImported.map(x=>x.slug),["argent-flow"]);
+ assert.deepEqual(report.unreleasedNotImported,[]);
  assert.deepEqual(report.sourceLimitations.map(x=>x.slug),["endministrator"]);
  for(const x of report.results)assert.ok(!report.priorOfficialImports.includes(x.slug));
 });
