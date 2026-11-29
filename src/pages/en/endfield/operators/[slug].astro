@@ -11,7 +11,7 @@ export async function getStaticPaths() {
   const entries=await getCollection("operator-guides",({data})=>
     data.status==="published" || data.status==="preview");
   return entries.map(entry=>({
-    params:{slug:entry.data.operator},props:{entry}
+    params:{slug:entry.data.operator==="argent-flow"?"minghe":entry.data.operator},props:{entry}
   }));
 }
 interface Props {entry:CollectionEntry<"operator-guides">}
