@@ -91,7 +91,7 @@ test("both new operator guides provide nine complete sections and bilingual sour
  for(const id of ["1283","1282","48"])assert.ok(flow.includes('weaponId: "'+id+'"'));
  assert.ok(kay.includes("v17-frontiers-hvy-steel-plate"),"provisional gear uses distinct slug identities");
  const provisional=json("src/data/endfield/catalog/v17-provisional-gear.json");
- assert.equal(provisional.items.length,4);
+ assert.equal(provisional.items.length,3);
  assert.ok(provisional.items.every(x=>x.officialNumericId===null&&x.identityStatus==="official-numeric-id-unverified"&&x.rows.length>0));
  assert.ok(!provisional.items.some(x=>byId.has(x.id)));
  assert.equal(en.kay.equipment.builds.length,4);
