@@ -107,6 +107,54 @@
           ],
           "sha256": "fe59adc9e676baba13b6f8943e82bcce24518dcb71b3ccbd3329b667811b56a8",
           "bytes": 9738
+        },
+        "skport-cover": {
+          "path": "/images/endfield/operators/argent-flow/cover.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "operator.coverUrl",
+          "status": "cached",
+          "bytes": 48132
+        },
+        "skport-illustration": {
+          "path": "/images/endfield/operators/argent-flow/illustration.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "operator.illustrationUrl",
+          "status": "cached",
+          "bytes": 279248
+        },
+        "skport-skill-basic": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-basic.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.basic.iconUrl",
+          "status": "cached",
+          "bytes": 4042
+        },
+        "skport-skill-battle": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-battle.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.battle.iconUrl",
+          "status": "cached",
+          "bytes": 6604
+        },
+        "skport-skill-combo": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-combo.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.combo.iconUrl",
+          "status": "cached",
+          "bytes": 6166
+        },
+        "skport-skill-ultimate": {
+          "path": "/images/endfield/operators/argent-flow/skills/skill-ultimate.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1279",
+          "sourceRecord": "src/data/endfield/operators/argent-flow.json",
+          "sourceField": "skills.ultimate.iconUrl",
+          "status": "cached",
+          "bytes": 2024
         }
       }
     },
