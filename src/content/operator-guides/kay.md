@@ -84,20 +84,56 @@ skills:
   shipTalents: []
 weapons:
   recommendations:
+    - weaponId: "1996"
+      category: bis
+      evaluation: >-
+        Sweet Deal ist Kays Signature-Waffe und bietet
+        Ultimate-Energiegewinn sowie Team-Buffs auf Angriff und
+        verursachten Arts-Schaden. Die beste allgemeine Wahl.
+    - weaponId: "1995"
+      category: bp
+      evaluation: >-
+        Raid Comet liefert sehr hohen Ultimate-Energiegewinn
+        und erleichtert dadurch Rotationen mit Kays teurer
+        Ultimate. Besonders praktikabel ohne viele Zusatzeinsätze.
+    - weaponId: "1032"
+      category: alternative
+      evaluation: >-
+        Blessing of Lustrous Carmine (Camilles Signature) bringt
+        ebenfalls Ultimate-Energiegewinn und Team-Angriffsbonus.
+        Eine gute Alternative, wenn sie bereits vorhanden ist.
     - weaponId: "93"
       category: f2p
       evaluation: >-
-        Chimeric Justice ist eine Übergangslösung mit
-        Ultimate-Energiegewinn. Kay profitiert von verfügbaren
-        Ultimates stärker als von geringfügig erhöhtem Eigenschaden.
-  comparisons: []
+        Chimeric Justice ist eine einfachere Übergangslösung mit
+        Ultimate-Energiegewinn, aber deutlich weniger Team-Buffs.
+  comparisons:
+    - id: kay-support
+      title: "Kay Support · Datafield"
+      sourcePageType: character-profile
+      sourceNote: "Datafield"
+      snapshotDate: "2026-11-29"
+      referenceWeaponId: "1996"
+      referenceRank: 4
+      comparisonConditions: >-
+        Öffentliches Datafield-Charakterprofil Kay, Standard-Szenario,
+        Stand 29.11.2026. Sweet Deal R4 = 100 % innerhalb dieses
+        Modells; nicht als allgemeine Team-DPS interpretieren.
+        Rotation, Energiebedarf und Waffenrang beeinflussen die Praxis.
+      entries:
+        - {weaponId: "1996", rank: 9, performancePercent: 108.8}
+        - {weaponId: "1996", rank: 4, performancePercent: 100}
+        - {weaponId: "1032", rank: 9, performancePercent: 98.8}
+        - {weaponId: "1995", rank: 9, performancePercent: 94}
+        - {weaponId: "1032", rank: 4, performancePercent: 93.8}
+        - {weaponId: "1995", rank: 4, performancePercent: 92}
+        - {weaponId: "93", rank: 9, performancePercent: 88}
   generalNotes: >-
-    Signature Sweet Deal und Protocol-Pass-Waffe Raid Comet sind die
-    primären Optionen; ihre offiziellen v1.7-IDs werden erst nach dem
-    bestätigten SKPORT-Import in die klickbaren Waffen-Cards übernommen.
-    Sweet Deal liefert wichtige Team-Buffs, Raid Comet besonders viel
-    Ultimate-Energiegewinn. Datafield-Waffenprozente sind rotationsabhängig
-    und werden bis zum belastbaren Profilabgleich nicht numerisch ausgegeben.
+    Sweet Deal (SKPort-ID 1996) und Raid Comet (ID 1995)
+    sind offiziell im v1.7-Waffenkatalog eingetragen. Die
+    Wiki-Detailtabellen stehen jedoch noch aus; Waffennamen
+    und Icons sind bestätigt, fehlende Werte werden nicht
+    ergänzt. Datafield-Vergleiche gelten nur im ausgewiesenen Modell.
 equipment:
   builds: []
   progression:
