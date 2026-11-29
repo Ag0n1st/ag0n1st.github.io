@@ -1,5 +1,6 @@
 import officialItems from "../../data/endfield/catalog/items.json";
 import v16Gear from "../../data/endfield/catalog/v16-gear.json";
+import v17Gear from "../../data/endfield/catalog/v17-provisional-gear.json";
 import packageCatalog from "../../data/endfield/catalog/packages.json";
 
 export interface EndfieldCatalogItem {
@@ -23,6 +24,12 @@ for(const x of v16Gear.items){
   releaseItems.set(x.id,x);
 }
 
+for(const x of v17Gear.items){
+  if(!/^v17-[a-z0-9-]+$/.test(x.id)||releaseItems.has(x.id)||x.officialNumericId!==null||x.identityStatus!=="official-numeric-id-unverified")throw Error("Invalid provisional v1.7 gear identity");
+  if(x.iconPath&&!/^\/images\/endfield\/gear\/releases\/v17\/[a-z0-9-]+\.webp$/.test(x.iconPath))throw Error("Invalid provisional icon path");
+  releaseItems.set(x.id,x);
+}
+export function getProvisionalGear(id:string){return v17Gear.items.find(x=>x.id===id);}
 for(const row of officialItems.items){
   if(!/^\d+$/.test(row.id) || items.has(row.id))
     throw new Error("Invalid or duplicate SKPORT item ID: "+row.id);
