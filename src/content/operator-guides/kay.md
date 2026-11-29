@@ -14,14 +14,17 @@ guideVideo: {}
 overview:
   summary: "Kay ist eine limitierte 6★-Natur-Vanguard mit Stangenwaffe. Ihr Schwerpunkt liegt auf FP-Rückgewinnung, häufigen Natur-Explosionen und Ressourcen für das Team – nicht auf eigenem Schaden. Mit Typhoeus entsteht ein Kreislauf aus Natur-Explosionen, Zeichen und neuen Jagdpfeilen, der besonders lange Angriffsfenster ermöglicht."
   traits: ["Arts Burst", "SP Recovery", "Nature Infliction"]
-  strengths: ["6 Sekunden Combo-Cooldown auf M3; 12 FP pro Treffer und erzwungene Natur-Explosion.", "Hervorragende Synergie mit Typhoeus: mehr Zeichen, Jagdpfeile und FP.", "Natur-Anhaftung, erzwungene Verbrennung, Team-Schadensboni und heilende Snacks in einem Slot.", "Frontiers lässt sich durch die häufigen Combos zuverlässig aktiv halten."]
-  weaknesses: ["Drei Waffen als begrenzter Vorrat; manuelles Einsammeln kann Bewegung und Rotationen erschweren.", "150 Ultimate-Energie erfordern bewusstes Gear- und Combo-Timing.", "Außerhalb von Typhoeus oft weniger effektiv als spezialisierte Vanguard-Alternativen.", "Zusätzliche Natur-Anhaftung kann Kryo-, Hitze- und Korrosion-Rotationen stören."]
+  strengths: ["6 Sekunden Combo-Cooldown auf M3; 12 FP pro Treffer und erzwungene Natur-Explosion.", "Hervorragende Synergie mit Typhoeus: mehr Zeichen, Jagdpfeile und FP.", "Natur-Kumulierungen, erzwungene Verbrennung, Team-Schadensboni und heilende Snacks in einem Slot.", "Frontiers lässt sich durch die häufigen Combos zuverlässig aktiv halten."]
+  weaknesses: ["Drei Waffen als begrenzter Vorrat; manuelles Einsammeln kann Bewegung und Rotationen erschweren.", "150 Ultimate-Energie erfordern bewusstes Gear- und Combo-Timing.", "Außerhalb von Typhoeus oft weniger effektiv als spezialisierte Vanguard-Alternativen.", "Zusätzliche Natur-Kumulierungen kann Kryo-, Hitze- und Korrosion-Rotationen stören."]
   ratings:
-    difficulty: 4
-    flexibility: 2
+    difficulty: 1
+    flexibility: 1
+    accessibility: 1
+  accessibilityNote: "Die neuen Meta-Ausrüstungsteile setzen das neue Gebiet in Wuling voraus." 
+  featuredBuildId: "frontiers-energy"
   partners: ["typhoeus", "arcane", "gilberta", "liino"]
 operatorKit:
-  playstyle: "Kay startet jeden Kampf mit drei Waffen. Ihre Combo wirft eine Waffe und erzwingt eine Natur-Explosion. Auslöser sind Natur-Anhaftung oder der Schaden einer beliebigen Arts-Explosion – mindestens eine Waffe muss verfügbar sein. Beim Einsammeln erhält Kay einen Waffenstapel für die Kampffertigkeit und das Team einen separaten Schadensbuff.\n\nBeide Stapelzähler sind unabhängig: Der Buff hält je Stapel 15 s, die Waffenstapel bleiben bis zur Kampffertigkeit erhalten. Drei Rückholungen ergeben auf maximalem Talent 4,5 % Arts-Schaden plus weitere 4,5 % Natur-Schaden, also insgesamt 9 % für Natur-Schaden.\n\nDie Kampffertigkeit holt alle Waffen zurück, verbraucht die Stapel und erzwingt bei drei Stapeln Verbrennung. Auch vorher manuell eingesammelte Waffen zählen.\n\nDie Ultimate bringt Natur-Anhaftung und FP; Snacks und Waffeln sind zusätzliche FP- und Heilquellen, aber keine Waffen. Plane die Combos um ihren Cooldown, statt Natur-Anhaftung blind zu spammen."
+  playstyle: "Kay startet jeden Kampf mit drei Waffen. Ihre Combo wirft eine Waffe und erzwingt eine Natur-Explosion. Auslöser sind Natur-Kumulierungen oder der Schaden einer beliebigen Arts-Explosion – mindestens eine Waffe muss verfügbar sein. Beim Einsammeln erhält Kay einen Waffenstapel für die Kampffertigkeit und das Team einen separaten Schadensbuff.\n\nBeide Stapelzähler sind unabhängig: Der Buff hält je Stapel 15 s, die Waffenstapel bleiben bis zur Kampffertigkeit erhalten. Drei Rückholungen ergeben auf maximalem Talent 4,5 % Arts-Schaden plus weitere 4,5 % Natur-Schaden, also insgesamt 9 % für Natur-Schaden.\n\nDie Kampffertigkeit holt alle Waffen zurück, verbraucht die Stapel und erzwingt bei drei Stapeln Verbrennung. Auch vorher manuell eingesammelte Waffen zählen.\n\nDie Ultimate liefert Natur-Kumulierungen und FP; Snacks und Waffeln sind zusätzliche FP- und Heilquellen, aber keine Waffen. Plane die Combos um ihren Cooldown, statt Natur-Kumulierungen blind zu spammen."
 skills:
   priority:
     order: ["combo", "ultimate", "battle", "basic"]
@@ -33,9 +36,9 @@ skills:
       basic: "optional"
   active:
     basic: "Der Abschlussangriff erzeugt 20 FP und 17 Taumel. Die physische Angriffsfolge ist nicht Kays Schwerpunkt; nutze vorzugsweise die Feldzeit des Haupt-DPS."
-    battle: "Kostet 100 FP, sammelt alle geworfenen Waffen ein und bringt Natur-Anhaftung an. Pro verbrauchtem Hot-Edgy-Naives-Stapel steigt der Schadensmultiplikator um 100 Prozentpunkte. Bei drei Stapeln wird zusätzlich eine fünfsekündige Verbrennung erzwungen. Bereits manuell gesammelte Waffen zählen mit; frühzeitiger Einsatz verbraucht dennoch alle vorhandenen Stapel."
-    combo: "Auf M3: 6 s Abklingzeit, 12 FP, 5 Taumel und 5 Ultimate-Energie pro Treffer. Die Combo erzwingt eine Natur-Explosion, unabhängig von vorhandenen Natur-Anhaftungen. Nur mit mindestens einer verfügbaren Waffe auslösbar. Maximieren, weil FP-Rückgewinnung und Cooldown mit dem Level skalieren; der erzwungene Burst selbst nicht."
-    ultimate: "150 Energie. Der erste von drei Treffern bringt Natur-Anhaftung an, der letzte erzeugt 30 FP und 20 Taumel. Drei Picknick-Snacks liefern beim Aufheben je 10 FP und Heilung auf Basis der Beweglichkeit. Insgesamt sind damit bis zu 60 FP möglich. Snacks nicht auf Kosten des Burstfensters einsammeln; Typhoeus kann sie teilweise während ihrer Bewegung aufnehmen."
+    battle: "Kostet 100 FP, sammelt alle geworfenen Waffen ein und baut Natur-Kumulierungen auf. Pro verbrauchtem Hot-Edgy-Naives-Stapel steigt der Schadensmultiplikator um 100 Prozentpunkte. Bei drei Stapeln wird zusätzlich eine fünfsekündige Verbrennung erzwungen. Bereits manuell gesammelte Waffen zählen mit; frühzeitiger Einsatz verbraucht dennoch alle vorhandenen Stapel."
+    combo: "Auf M3: 6 s Abklingzeit, 12 FP, 5 Taumel und 5 Ultimate-Energie pro Treffer. Die Combo erzwingt eine Natur-Explosion, unabhängig von vorhandenen Natur-Kumulierungen. Nur mit mindestens einer verfügbaren Waffe auslösbar. Maximieren, weil FP-Rückgewinnung und Cooldown mit dem Level skalieren; der erzwungene Burst selbst nicht."
+    ultimate: "150 Energie. Der erste von drei Treffern bringt Natur-Kumulierungen auf, der letzte erzeugt 30 FP und 20 Taumel. Drei Picknick-Snacks liefern beim Aufheben je 10 FP und Heilung auf Basis der Beweglichkeit. Insgesamt sind damit bis zu 60 FP möglich. Snacks nicht auf Kosten des Burstfensters einsammeln; Typhoeus kann sie teilweise während ihrer Bewegung aufnehmen."
   combatTalents:
     - talentId: "bottomless-arsenal"
       evaluation: "Waffenstapel für die Kampffertigkeit und zeitlich begrenzte Team-Buffs getrennt betrachten. Sammle möglichst drei Waffen gleichzeitig kurz vor dem Burst, sofern die Rotation das erlaubt. Nach Kampfende werden alle Waffen automatisch zurückgeholt."
@@ -77,13 +80,45 @@ weapons:
         - {weaponId: "1032", rank: 4, performancePercent: 93.8}
         - {weaponId: "1995", rank: 4, performancePercent: 92}
         - {weaponId: "93", rank: 9, performancePercent: 88}
-  generalNotes: "Die Datafield-Waffenvergleiche sind ein datierter Modellstand, keine universelle Rangliste. Raid Comet kann trotz kleinerem Buff die praktisch bessere Wahl sein, wenn Sweet Deal eine zusätzliche Fertigkeit oder längere Rotation erzwingt. Offizielle Detailtabellen der neuen Waffen fehlen noch."
+  generalNotes: "Raid Comet kann trotz kleinerem Buff die praktisch bessere Wahl sein, wenn Sweet Deal eine zusätzliche Fertigkeit oder längere Rotation erzwingt. Offizielle Detailtabellen der neuen Waffen fehlen noch."
 equipment:
-  builds: []
+  builds:
+    - id: "frontiers-energy"
+      title: "Frontiers · Ultimate-Energie"
+      role: "support"
+      meta: true
+      metaTag: "balanced"
+      metaSummary: "Hohe Ultimate-Energieeffizienz bei aktivem Frontiers-Set."
+      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","1237"]
+      availableFromLevel: 70
+      evaluation: "Standardempfehlung für zuverlässige Ultimates und häufige Combos. Drei Frontiers-Teile plus Eternal Xiranite Heavy Slab."
+    - id: "frontiers-rift"
+      title: "Frontiers · Rift Trekker"
+      role: "support"
+      meta: true
+      metaTag: "balanced"
+      metaSummary: "Alternative mit Rift Trekker Silver Blade für zusätzliche Ultimate-Energie."
+      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","v17-rift-trekker-silver-blade"]
+      availableFromLevel: 70
+      evaluation: "Alternative aus den Transkripten. Der Silver Blade ersetzt das letzte Kit; die drei Frontiers-Teile bleiben erhalten."
+    - id: "frontiers-damage"
+      title: "Frontiers · Eigenschaden"
+      role: "support"
+      meta: false
+      items: ["310","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","1237"]
+      availableFromLevel: 70
+      evaluation: "Armor T1 statt Steel Plate, wenn die Ultimate bereits rechtzeitig bereit ist. Energiebedarf zuerst prüfen."
+    - id: "frontiers-double-rha"
+      title: "Frontiers · Doppel-RHA"
+      role: "support"
+      meta: false
+      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","v17-frontiers-composite-rha"]
+      availableFromLevel: 70
+      evaluation: "Weitere Option für mehr persönliche Attribute, insbesondere bei vorgefüllter Ultimate. Weniger Energieeffizienz als mit einem Energie-Kit."
   progression:
     - stage: "endgame"
       note: "Frontiers (3 Teile) für häufige Combos, dann so viel Ultimate-Energiegewinn wie die Rotation verlangt."
-  generalNotes: "Zielbuild: Frontiers HVY Steel Plate, HVY Gauntlets, Composite RHA und Eternal Xiranite Heavy Slab. Stärke und Beweglichkeit passen zu Kay; wichtiger als etwas Eigenschaden ist eine rechtzeitig verfügbare Ultimate. Als alternatives Kit kommt Frontiers Analyzer in Frage; bei ausreichender Energie kann Armor T1 die Steel Plate ersetzen. Die neuen v1.7-Teile sind im offiziellen Katalog noch nicht mit IDs vorhanden, daher keine Build-Card mit Ersatz-IDs.\n\nEnergieorientierung für typische Rotationen: bis zu 76,1 % aus Frontiers-Gear, zusammen mit Sweet Deal 104,9 % oder Raid Comet 122,5 % (mit einem anderen Kit 103,6 % bzw. 121,2 %). Bei sechs Battle- und sechs Combo-Skills kann Raid Comet den entscheidenden Breakpoint erreichen; mit sieben Combos oder einem zusätzlichen Battle-Skill kann Sweet Deal genügen. FP-Rückgewinnung und Teamrotation verändern die Schwellen. Priorisiere zuverlässige Energie vor kleinen persönlichen Schadensgewinnen."
+  generalNotes: "Zielbuild: Frontiers HVY Steel Plate, HVY Gauntlets, Composite RHA und Eternal Xiranite Heavy Slab. Stärke und Beweglichkeit passen zu Kay; wichtiger als etwas Eigenschaden ist eine rechtzeitig verfügbare Ultimate. Als alternatives Kit kommt Frontiers Analyzer in Frage; bei ausreichender Energie kann Armor T1 die Steel Plate ersetzen. Die neuen v1.7-Ausrüstungsteile sind vorläufig mit Community-Werten hinterlegt. Werte und Freischaltungen stehen bis zum offiziellen SKPORT-Abgleich unter Vorbehalt.\n\nEnergieorientierung für typische Rotationen: bis zu 76,1 % aus Frontiers-Gear, zusammen mit Sweet Deal 104,9 % oder Raid Comet 122,5 % (mit einem anderen Kit 103,6 % bzw. 121,2 %). Bei sechs Battle- und sechs Combo-Skills kann Raid Comet den entscheidenden Breakpoint erreichen; mit sieben Combos oder einem zusätzlichen Battle-Skill kann Sweet Deal genügen. FP-Rückgewinnung und Teamrotation verändern die Schwellen. Priorisiere zuverlässige Energie vor kleinen persönlichen Schadensgewinnen."
 potentials:
   entries:
     - level: 1
@@ -104,12 +139,12 @@ teams:
       title: "Typhoeus · Korrosion"
       role: "support"
       members: ["kay", "typhoeus", "arcane", "xaihi"]
-      evaluation: "Arcane dupliziert Anhaftungen und löst starke Korrosion aus; Xaihi liefert Kryo und Verstärkung. Kay erzeugt zusätzliche Zeichen, um Typhoeus' Jagdpfeile und FP-Verbrauch zu versorgen."
+      evaluation: "Arcane dupliziert Kumulierungen und löst starke Korrosion aus; Xaihi liefert Kryo und Verstärkung. Kay erzeugt zusätzliche Zeichen, um Typhoeus' Jagdpfeile und FP-Verbrauch zu versorgen."
     - id: "typhoeus-mono-nature"
       title: "Typhoeus · Natur & Verbrennung"
       role: "support"
       members: ["kay", "typhoeus", "gilberta", "liino"]
-      evaluation: "Gilberta hält Natur-Anhaftung bereit. Kays Kampffertigkeit mit drei Stapeln erzwingt Verbrennung und triggert Liinos und Gilbertas Combos. Eine konkurrenzfähige Variante ohne Arcane und Korrosion."
+      evaluation: "Gilberta hält Natur-Kumulierungen bereit. Kays Kampffertigkeit mit drei Stapeln erzwingt Verbrennung und triggert Liinos und Gilbertas Combos. Eine konkurrenzfähige Variante ohne Arcane und Korrosion."
   more:
     - id: "typhoeus-hybrid"
       title: "Typhoeus · Arcane & Liino"
@@ -125,7 +160,7 @@ teams:
       title: "Yvonne · situativ"
       role: "support"
       members: ["kay", "yvonne", "arcane", "xaihi"]
-      evaluation: "Yvonne kann Natur-Anhaftungen verbrauchen, bevorzugt aber Kryo und Korrosion für ihre stärksten Rotationen. Kay benötigt hier mehr Timing und manuelle Rückholungen; Raid Comet erleichtert die Energieversorgung."
+      evaluation: "Yvonne kann Natur-Kumulierungen verbrauchen, bevorzugt aber Kryo und Korrosion für ihre stärksten Rotationen. Kay benötigt hier mehr Timing und manuelle Rückholungen; Raid Comet erleichtert die Energieversorgung."
     - id: "arcane-dps"
       title: "Arcane · situativ"
       role: "support"
@@ -133,12 +168,12 @@ teams:
       evaluation: "Spielbar, aber Arcane ist stärker durch Cooldowns als FP begrenzt. Kay kann ihre Combos und Buffs beisteuern, ohne Korrosion selbst auszulösen; Link-Supports wie Akekuri sind oft die bessere Wahl."
 gameplay:
   pending: false
-  explanation: "Grundrotation: Natur-Anhaftung oder Arts-Burst kurz vor Ablauf von Kays Combo-Cooldown vorbereiten, Combo auslösen und Waffenbestand prüfen. Bei drei geworfenen Waffen entweder manuell eine zurückholen oder mit der Kampffertigkeit alle einsammeln. Wenn Verbrennung benötigt wird, die drei Hot-Edgy-Naives-Stapel nicht vorzeitig verbrauchen. Die zeitversetzte Explosion einer Natur-Anhaftung kann nach Ablauf des Cooldowns eine Combo auslösen. Kay vor Arcane in der Teamreihenfolge platzieren, wenn beide Combos gleichzeitig bereitstehen und Kay zuerst auslösen soll.\n\nIm Typhoeus/Korrosions-Team zuerst Typhoeus' Power Shots und Combo zum Zeichenverbrauch einsetzen, dann Kays Combo und Arcanes Natur-Anhaftung für neue Zeichen. Xaihis Kryo-Anhaftungen und Arcanes Duplikation für hochstufige Korrosion vorbereiten; danach drei Waffen einsammeln, Kay-Ultimate und Support-Buffs einsetzen, taumeln und Typhoeus' Burst spielen.\n\nIm Team mit Gilberta und Liino stattdessen Gilberta für Natur-Anhaftung nutzen, drei Waffen aufbauen und Kays Kampffertigkeit für Verbrennung und weitere Combos einsetzen.\n\nIn Yvonne-Teams Waffen eher manuell aufsammeln, damit Natur nicht versehentlich die Kryo- oder Korrosionsphase stört. Die Ultimate-Snacks nach Möglichkeit zwischen Burstfenstern einsammeln; keine Combo oder einen wichtigen Angriff für einen Snack opfern."
+  explanation: "Grundrotation: Natur-Kumulierungen oder Arts-Burst kurz vor Ablauf von Kays Combo-Cooldown vorbereiten, Combo auslösen und Waffenbestand prüfen. Bei drei geworfenen Waffen entweder manuell eine zurückholen oder mit der Kampffertigkeit alle einsammeln. Wenn Verbrennung benötigt wird, die drei Hot-Edgy-Naives-Stapel nicht vorzeitig verbrauchen. Die zeitversetzte Explosion von Natur-Kumulierungen kann nach Ablauf des Cooldowns eine Combo auslösen. Kay vor Arcane in der Teamreihenfolge platzieren, wenn beide Combos gleichzeitig bereitstehen und Kay zuerst auslösen soll.\n\nIm Typhoeus/Korrosions-Team zuerst Typhoeus' Power Shots und Combo zum Zeichenverbrauch einsetzen, dann Kays Combo und Arcanes Natur-Kumulierungen für neue Zeichen. Xaihis Kryo-Kumulierungen und Arcanes Duplikation für hochstufige Korrosion vorbereiten; danach drei Waffen einsammeln, Kay-Ultimate und Support-Buffs einsetzen, taumeln und Typhoeus' Burst spielen.\n\nIm Team mit Gilberta und Liino stattdessen Gilberta für Natur-Kumulierungen nutzen, drei Waffen aufbauen und Kays Kampffertigkeit für Verbrennung und weitere Combos einsetzen.\n\nIn Yvonne-Teams Waffen eher manuell aufsammeln, damit Natur nicht versehentlich die Kryo- oder Korrosionsphase stört. Die Ultimate-Snacks nach Möglichkeit zwischen Burstfenstern einsammeln; keine Combo oder einen wichtigen Angriff für einen Snack opfern."
   showcases: []
 conclusion:
   verdict: "Kay erfüllt ihre Vanguard-Rolle hervorragend, wenn ein Team ihre schnellen Combos und Natur-Explosionen verwerten kann. Typhoeus gewinnt vor allem Ressourcen, Komfort und längere Schadensfenster; das bedeutet nicht in jeder Rotation automatisch einen großen DPS-Zuwachs. Außerhalb dieses Teams ist Kay deutlich situativer und verlangt für vergleichbare Ergebnisse häufig mehr Aufwand."
   recommendation: "conditional"
   pullAdvice: "Mit Typhoeus eine gute Investition auf P0. Ohne Typhoeus eher optional; nicht allein für die FP-Rückgewinnung in einem beliebigen Team pullen."
   recommendedFor: ["Typhoeus-Spieler, die mehr Zeichen, Jagdpfeile und FP in ihren Rotationen benötigen.", "Natur-Teams mit häufigen Arts-Explosionen und bewusstem Combo-Timing."]
-  skipIf: ["Deine Haupt-DPS benötigen überwiegend Kryo-, Hitze- oder Elektro-Anhaftung und haben bessere Vanguard-Optionen.", "Du möchtest einen universellen Support ohne zusätzliche Sammelmechanik."]
+  skipIf: ["Deine Haupt-DPS benötigen überwiegend Kryo-, Hitze- oder Elektro-Kumulierungen und haben bessere Vanguard-Optionen.", "Du möchtest einen universellen Support ohne zusätzliche Sammelmechanik."]
 ---
