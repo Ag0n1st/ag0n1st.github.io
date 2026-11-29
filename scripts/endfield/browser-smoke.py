@@ -907,7 +907,7 @@ def smoke_i18n(page, base_url, width):
             else:
                 verify("Lunar Calling" in page.locator("#waffen").inner_text() and
                        "Complexed Industry" in page.locator("#waffen").inner_text() and
-                       page.locator('#ausruestung .op-meta-build').count()>=1,
+                       page.locator('#ausruestung .op-meta-build-card').count()>=1,
                        label+": "+lang+" Argent Flow verified v1.6 Pulser Labs builds and two Datafield models")
             check_overflow(page,label+" "+lang+" "+name+" complete guide")
         page.goto(base_url+prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/"))
