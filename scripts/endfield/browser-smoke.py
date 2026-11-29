@@ -737,7 +737,7 @@ def smoke_i18n(page, base_url, width):
         verify(cards.count()==3,label+": "+locale+" homepage contains three newest guides")
         hrefs=cards.locator("a.guide-teaser-link").evaluate_all("(els)=>els.map(el=>new URL(el.href).pathname)")
         expected=([prefix+"/endfield/operatoren/" if locale=="de" else prefix+"/endfield/operators/"])
-        expected=[expected[0]+slug+"/" for slug in ["si","typhoeus","liino"]]
+        expected=[expected[0]+slug+"/" for slug in (["kay","minghe","si"] if locale=="de" else ["kay","argent-flow","si"])]
         verify(hrefs==expected,label+": "+locale+" latest guides in order with direct localized links")
         verify(cards.locator(".guide-teaser-category").count()==3,
                label+": every latest guide has right-side category tile")
@@ -757,7 +757,7 @@ def smoke_i18n(page, base_url, width):
         guide_cards=page.locator(".endfield-guide-teasers .guide-teaser-card")
         verify(guide_cards.count()==3,label+": "+locale+" Endfield overview lists three guides")
         verify(guide_cards.locator("a").first.get_attribute("href")==expected[0],
-               label+": "+locale+" Endfield overview Si card opens same-locale guide")
+               label+": "+locale+" Endfield overview newest Kay card opens same-locale guide")
         page.goto(base_url+expected[0])
         verify(page.locator("#ausruestung h2").first.inner_text()==
                ("Ausrüstung" if locale=="de" else "Gear"),
@@ -883,6 +883,34 @@ def smoke_i18n(page, base_url, width):
         }""")
         verify(colors.get("electric",colors.get("electro"))=="rgb(255, 233, 133)" and heat_color=="rgb(255, 154, 159)",
                label+": "+lang+" Electro yellow and Heat red before hover")
+        verify(page.locator(".op-grid .op-card").count()==5 and
+               page.locator(".op-grid .op-card").nth(0).locator("h2").inner_text()=="Kay" and
+               page.locator(".op-grid .op-card").nth(1).locator("h2").inner_text()==("Silberfluss" if lang=="de" else "Argent Flow") and
+               page.locator(".op-grid .op-card").nth(1).get_attribute("href")==prefix+("/endfield/operatoren/minghe/" if lang=="de" else "/endfield/operators/argent-flow/"),
+               label+": "+lang+" newest Kay and Argent Flow guides have correct release order and localized slug")
+        for slug,name in [("kay","Kay"),("minghe" if lang=="de" else "argent-flow","Silberfluss" if lang=="de" else "Argent Flow")]:
+            url=prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/")+slug+"/"
+            response=page.goto(base_url+url)
+            verify(response.status==200 and
+                   page.locator('meta[name="robots"][content*="noindex"]').count()==0 and
+                   name in page.locator("main").inner_text() and
+                   all(page.locator("#"+key).count()==1 for key in
+                       ["uebersicht","operator-kit","fertigkeiten","waffen","ausruestung","potenziale","teams","gameplay","fazit"]) and
+                   page.locator("#waffen .op-cardlet").count()>=3,
+                   label+": "+lang+" "+name+" published nine-section guide is complete and indexable")
+            if slug=="kay":
+                verify("Sweet Deal" in page.locator("#waffen").inner_text() and
+                       "Raid Comet" in page.locator("#waffen").inner_text() and
+                       "Chimeric Justice" in page.locator("#waffen").inner_text() and
+                       page.locator('#waffen [data-endfield-item-id="1996"]').count()>=1,
+                       label+": "+lang+" Kay official v1.7 weapons and Datafield comparison")
+            else:
+                verify("Lunar Calling" in page.locator("#waffen").inner_text() and
+                       "Complexed Industry" in page.locator("#waffen").inner_text() and
+                       page.locator('#ausruestung .op-meta-build').count()>=1,
+                       label+": "+lang+" Argent Flow verified v1.6 Pulser Labs builds and two Datafield models")
+            check_overflow(page,label+" "+lang+" "+name+" complete guide")
+        page.goto(base_url+prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/"))
         check_overflow(page,label+" "+lang+" operator index")
         for slug in ("si","liino"):
             route=prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/")+slug+"/"
@@ -1934,7 +1962,11 @@ def smoke_i18n(page, base_url, width):
     sitemap=page.request.get(base_url+"/sitemap.xml")
     verify(sitemap.status==200 and
            "<loc>https://ag0n1st.com/en/endfield/operators/si/</loc>" in sitemap.text() and
-           "<loc>https://ag0n1st.com/en/endfield/operators/liino/</loc>" in sitemap.text(),
+           "<loc>https://ag0n1st.com/en/endfield/operators/liino/</loc>" in sitemap.text() and
+           "<loc>https://ag0n1st.com/en/endfield/operators/argent-flow/</loc>" in sitemap.text() and
+           "<loc>https://ag0n1st.com/en/endfield/operators/kay/</loc>" in sitemap.text() and
+           "<loc>https://ag0n1st.com/endfield/operatoren/minghe/</loc>" in sitemap.text() and
+           "<loc>https://ag0n1st.com/endfield/operatoren/kay/</loc>" in sitemap.text(),
            label+": correct sitemap with newly published Liino")
 
 
