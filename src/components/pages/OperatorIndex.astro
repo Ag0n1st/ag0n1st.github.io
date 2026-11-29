@@ -6,21 +6,21 @@ import EndfieldPlaceholder from "../../layouts/EndfieldPlaceholder.astro";
 import {gameTerm} from "../../lib/endfield/terminology";
 import "../../styles/operator-guides.css";
 
-// Published guides and explicitly enabled previews appear automatically.
-const entries=await getOperatorsByRelease();
-const operators = entries.map((entry,index) => ({
-  isNew: index===0,
-  name: entry.data.displayName ?? entry.data.operator.split("-").map(part => part[0].toUpperCase() + part.slice(1)).join(" "),
-  slug: entry.data.operator,
-  preview: entry.data.status === "preview",
-  game: getImportedOperator(entry.data.operator)?.operator,
-}));
-
-
 interface Props {lang?:"de"|"en"}
 const {lang="de"}=Astro.props;
 const isEn=lang==="en";
 const l=(de:string,en:string)=>isEn?en:de;
+// Published guides and explicitly enabled previews appear automatically.
+const entries=await getOperatorsByRelease();
+const operators = entries.map((entry,index) => ({
+  isNew: index===0,
+  name: entry.data.operator==="argent-flow"?l("Silberfluss","Argent Flow")
+    :entry.data.displayName ?? entry.data.operator.split("-").map(part => part[0].toUpperCase() + part.slice(1)).join(" "),
+  assetSlug:entry.data.operator,
+  slug:entry.data.operator==="argent-flow"?"minghe":entry.data.operator,
+  preview:entry.data.status==="preview",
+  game:getImportedOperator(entry.data.operator)?.operator,
+}));
 ---
 <EndfieldPlaceholder title={l("Operatoren","Operators")} kicker={l("ARKNIGHTS: ENDFIELD · OPERATOREN","ARKNIGHTS: ENDFIELD · OPERATORS")} active="operators" lang={lang} description={l("Operatoren und meine Charakter-Guides auf einen Blick.","Operators and my detailed character guides at a glance.")}>
   <main class="op-page section-wrap">
@@ -32,8 +32,8 @@ const l=(de:string,en:string)=>isEn?en:de;
         <a class="op-card" href={isEn?`/en/endfield/operators/${operator.slug}/`:`/endfield/operatoren/${operator.slug}/`} aria-label={isEn?`Open ${operator.name} guide in English`:`Guide für ${operator.name} öffnen`}>
           <div class="op-card-art">
             {operator.isNew && <span class="op-card-new" aria-label={l("Neuster Operator-Guide","Newest operator guide")}>NEW</span>}
-            {getOperatorImageUrl(operator.slug,"official-portrait") ?? getOperatorImageUrl(operator.slug,"cover",operator.game?.coverUrl)
-              ? <img class="op-card-cover" src={getOperatorImageUrl(operator.slug,"official-portrait") ?? getOperatorImageUrl(operator.slug,"cover",operator.game?.coverUrl)} loading="lazy" decoding="async" alt={l("Operator-Porträt: ","Operator portrait: ")+operator.name}/>
+            {getOperatorImageUrl(operator.assetSlug,"official-portrait") ?? getOperatorImageUrl(operator.assetSlug,"cover",operator.game?.coverUrl)
+              ? <img class="op-card-cover" src={getOperatorImageUrl(operator.assetSlug,"official-portrait") ?? getOperatorImageUrl(operator.assetSlug,"cover",operator.game?.coverUrl)} loading="lazy" decoding="async" alt={l("Operator-Porträt: ","Operator portrait: ")+operator.name}/>
               : <span class="op-image-placeholder">{l("[Operator-Grafik]","[Operator artwork]")}<br />{operator.name}</span>}
           </div>
           <div class="op-card-info">
