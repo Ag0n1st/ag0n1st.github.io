@@ -1,6 +1,4 @@
 ---
-# Vorläufige redaktionelle Zusammenfassung aus sechs Nutzertranskripten (Lin-0, IWinToLose, KyostinV).
-# Objektive SKPORT-Werte werden separat aus dem offiziellen Operatorimport eingeblendet.
 operator: argent-flow
 displayName: Argent Flow
 status: published
@@ -14,94 +12,48 @@ listing:
   visible: true
 guideVideo: {}
 overview:
-  summary: >-
-    Silberfluss (Ye Minghe, englisch Argent Flow) ist ein 6★-Elektro-Wächter
-    mit Schwert. Seine Elektrisierung verstärkt ausnahmsweise auch physischen
-    Schaden und erzeugt Zermürbungsstapel. Zerschmettern löst diese Stapel
-    für enormen Elektro-Flächenschaden aus. So funktioniert er sowohl als
-    eigener Burst-DPS als auch als Enabler für physische Crush-Teams.
+  summary: "Silberfluss (Ye Minghe, engl. Argent Flow) ist ein limitierter 6★-Elektro-Wächter mit Schwert. Er vereint enormen Elektro-Burst durch Zermürbung mit einem einzigartigen Verstärkungseffekt für physische Crush-Teams. Je nach Team spielt er als Haupt-DPS, sekundärer Burst-DPS oder physischer Enabler."
   traits: ["Electrification", "Crush"]
-  strengths:
-    - "Sehr hoher Elektro-Burst durch bis zu zwölf Zermürbungsstapel und anschließendes Zerschmettern."
-    - "Elektrisierung verstärkt auch physischen Schaden; der Team-Buff auf Arts Intensity hilft beiden Spielweisen."
-    - "Funktioniert als eigener Schadensverursacher, Sub DPS oder Enabler für physische Teams."
-    - "Viele Kombinationen mit Arcane, Antal, Gilberta, Liino sowie physischen Crush-Operatoren."
-  weaknesses:
-    - "Hoher Abstimmungsbedarf: Elektro-Kumulierungen, Combo-Cooldown, Ultimate und Crush müssen zusammenpassen."
-    - "Der zweite Kampffertigkeitsmodus hat eine lange Animation; ein vorzeitiger Abbruch kostet Schaden und Energie."
-    - "Einige physische Rotationen brauchen zusätzliche Ultimate-Energiegewinn-Ausrüstung."
-    - "Für den Maximalburst profitiert er deutlich von starken, teils limitierten Supportern."
+  strengths: ["Bis zu 3.960 % ANG als Elektro-Zermürbungsexplosion bei zwölf Stapeln auf maximalem Talent.", "Einzigartiger 1,2-facher Crush-Multiplikator und Elektrisierung für alle Schadensarten.", "45 Arts Intensity für das gesamte Team; starke Synergien mit physischen und Elektro-Teams.", "Starke zugängliche Teams mit Antal, Perlica, Arclight oder Endministrator."]
+  weaknesses: ["Hohe Burst-Abhängigkeit und anspruchsvolles Timing von Anhaftungen, Buffs und Crush.", "Lange physische Basisangriffe und lange Animation der verstärkten Kampffertigkeit.", "Eine schwächere Elektrisierung kann eine stärkere überschreiben; verfrühter Crush verbraucht alle Zermürbungsstapel.", "Frühe Ultimate-Einsätze in physischen Teams können zusätzliche Energie-Gear-Teile erfordern."]
   ratings:
     difficulty: 4
     flexibility: 5
-  featuredBuildId: electric-burst
-  partners: []
+  featuredBuildId: "electric-burst"
+  partners: ["arcane", "antal", "gilberta", "liino", "mi-fu", "chen-qianyu"]
 operatorKit:
-  playstyle: >-
-    Jeder von Silberfluss ausgelöste Elektrisierungseffekt erzeugt
-    Zermürbungsstapel entsprechend seiner Stufe (maximal zwölf).
-    Trifft Zerschmettern ein solches Ziel, verstärkt es den Crush und
-    detoniert alle Stapel als Elektro-Flächenschaden. Die Explosion skaliert
-    mit Silberfluss' eigenen Werten, selbst wenn ein Teammitglied den Crush
-    auslöst. Arts Intensity ist deshalb besonders wichtig: Sie verbessert
-    seinen Explosionsschaden zusätzlich und verstärkt gleichzeitig den
-    Elektrisierungseffekt. Seine Combo erzeugt Elektro-Kumulierung und
-    schaltet für kurze Zeit die verstärkte Kampffertigkeit frei, die
-    Elektrisierung direkt auslöst und vorhandene Elektro-Kumulierungen
-    verbraucht. Für Elektro-Burst Stapel und Buffs aufbauen, erst danach
-    die Ultimate zum Detonieren einsetzen. Im physischen Team
-    Elektrisierung und Schwächestapel rechtzeitig vor dem Crush des
-    Haupt-DPS vorbereiten. Silberfluss sollte meist nicht der aktive
-    Operator sein: Seine normalen Angriffe sind langsam und weniger
-    wertvoll als die Feldzeit eines geeigneten Carrys.
+  playstyle: "Silberfluss' Elektrisierung verstärkt alle Schadensarten, einschließlich physischer. Sie teilt sich den Schadensaufnahme-Multiplikator mit Breach; die beiden Boni addieren sich.\n\nJede von ihm ausgelöste Elektrisierung erzeugt Zermürbungsstapel entsprechend ihrer Stufe, maximal zwölf für 60 s. Sobald ein beliebiger Operator Crush-Schaden verursacht, wird dieser unabhängig von der Stapelzahl um den Faktor 1,2 verstärkt und alle Stapel detonieren. Auf maximalem Talent verursacht die Explosion 330 % ANG pro Stapel (3.960 % bei zwölf), 40 % davon an benachbarten Gegnern; dort kann sie weitere Zermürbung detonieren.\n\nDer Explosionsschaden verwendet immer Silberfluss' Werte, auch bei fremdem Crush. Er gilt weder als Skill- noch Reaktionsschaden: Link und Skill-DMG helfen nicht, Elektro-/Arts-Buffs und gegnerseitige Schadensverstärkung dagegen schon.\n\nSein zweites Talent erhöht den Explosionsschaden pro Punkt Arts Intensity zusätzlich um 0,6 % und gibt nach Bolt Rush 45 Arts Intensity für das gesamte Team für 20 s. Drei Elektro-Anhaftungen plus Bolt Rush ergeben eine Elektrisierung der Stufe 4; der Skill erzeugt beim Verbrauch auch einen Schwächestapel.\n\nAls Haupt-DPS sammelst du möglichst viele Stapel für den eigenen Ultimate-Crush, als Enabler legst du Zermürbung vor dem Crush des Team-Carrys an. Bereits ein Stapel genügt für den vollen Crush-Multiplikator."
 skills:
   priority:
-    order: [ultimate, battle, combo, basic]
+    order: ["ultimate", "battle", "combo", "basic"]
     comparisons: ["=", ">", ">"]
-    targetLevels: {ultimate: "M3", battle: "M3", combo: "M3", basic: "optional"}
+    targetLevels:
+      ultimate: "M3"
+      battle: "M3"
+      combo: "M3"
+      basic: "optional"
   active:
-    basic: >-
-      Lange physische Angriffssequenz mit solidem FP- und Taumelgewinn,
-      aber geringer Priorität für Elektro-Burst. Bevorzuge einen anderen
-      aktiven Operator.
-    battle: >-
-      Die normale Kampffertigkeit hebt Gegner an und schafft ein
-      Schwächefenster. Nach der Combo wird sie zu Bolt Rush: Sie
-      verbraucht Elektro-Kumulierungen für eine stärkere Elektrisierung
-      und damit mehr Zermürbungsstapel. Die verstärkte Version nicht
-      vor ihrem wichtigen zweiten Treffer abbrechen.
-    combo: >-
-      Triggert beim Aufbau von Schwäche, liefert Elektro-Kumulierung
-      und schaltet Bolt Rush frei. Der kurze Cooldown erlaubt bei
-      richtiger Reihenfolge einen wiederkehrenden Battle-/Combo-Zyklus.
-      Auf M3 hilft vor allem die kürzere Abklingzeit.
-    ultimate: >-
-      Zieht schwache Gegner zusammen, bringt Elektro-Kumulierung an
-      und endet mit einem Crush. In Elektro-Teams ist das der große
-      Detonationspunkt für vorher gesammelte Zermürbung; in physischen
-      Teams kann die Ultimate Schwäche für den nächsten Crush vorbereiten.
-  combatTalents: []
+    basic: "Physischer Abschlussangriff mit 25 FP und 23 Taumel. Die lange Angriffsfolge und späte Abbruchpunkte machen ihn zu einem schwachen aktiven Operator. Feldzeit lieber Arcane, Perlica, Mi Fu oder einem anderen geeigneten Carry geben."
+    battle: "Beide Varianten kosten 100 FP. Darkness Cowed hebt Gegner an und baut Schwäche auf. Nach seiner Combo wird sie für 20 s zu Bolt Rush: erzwungene Elektrisierung (Grundstufe 1 plus verbrauchte Elektro-Anhaftungen), ein Schwächestapel nur bei tatsächlichem Verbrauch. Dieser zusätzliche Stapel ist kein physischer Status und triggert z. B. keine Shieldguards. Der zweite Treffer trägt den Hauptschaden und Energiegewinn; nicht mit der Combo vorzeitig abbrechen. Der Team-Intensity-Buff sollte vor Breach oder Korrosion aktiv sein."
+    combo: "Stars Shifted reagiert auf neu aufgebaute Schwäche, bringt eine Elektro-Anhaftung an und schaltet Bolt Rush frei. Auf M3 beträgt der Cooldown 18 s; bei passendem Timing kann Bolt Rush die nächste Combo selbst auslösen. Deshalb lohnt M3 für den Rotationsfluss auch dann, wenn der Combo-Schaden nicht Priorität hat."
+    ultimate: "80 Energie. Die Charge gruppiert schwache Gegner und endet vorzeitig an Elites oder Bossen. Der anschließende Hieb bringt Elektro-Anhaftung an, der letzte Treffer löst Crush aus. Im Arts-Team detoniert er Zermürbung; im physischen Team kann er bei null Schwächestapeln stattdessen eine neue Schwäche aufbauen. Vier Natur-Anhaftungen vor dem Hieb können noch eine Elektrisierung der Stufe 4 und vier zusätzliche Zermürbungsstapel erzeugen."
+  combatTalents:
+    - talentId: "zenith-of-voltmancy"
+      evaluation: "Der Kern beider Rollen: voller 20-%-Crush-Verstärkungsfaktor schon bei einem Stapel; für eigenen Explosionsschaden hingegen möglichst viele Stapel sammeln. Die Explosion kann Gegnergruppen in einer Kettenreaktion treffen."
+    - talentId: "springvolt-galore"
+      evaluation: "Arts Intensity ist ein besonders wertvoller Wert, weil er Zermürbung über einen eigenen Multiplikator verstärkt und gleichzeitig Elektrisierung sowie weitere Teamreaktionen skaliert. Bolt Rush vor wichtigen Reaktionen einsetzen."
   shipTalents: []
 weapons:
   recommendations:
     - weaponId: "1283"
-      category: bis
-      evaluation: >-
-        Lunar Calling verbindet Arts Intensity, persönlichen Schaden und
-        einen Team-Angriffsbonus nach Elektrisierung. Für beide Rollen
-        die rundeste Wahl.
+      category: "bis"
+      evaluation: "Lunar Calling vereint ANG, Arts Intensity, Eigenschaden und einen Team-ANG-Buff nach Elektrisierung. Für Elektro-Burst und physische Enabler-Teams die rundeste Option."
     - weaponId: "1282"
-      category: bp
-      evaluation: >-
-        Complexed Industry ist besonders mit höheren Tuning-Rängen
-        eine starke Schadensalternative; der Buff nach der Combo
-        muss für das Burstfenster aktiv sein.
+      category: "bp"
+      evaluation: "Complexed Industry ist mit hohen Waffenrängen konkurrenzfähig. Der 15-s-Buff startet nach der Elektro-Anhaftung der Combo; stelle sicher, dass er bei der Zermürbungsdetonation noch aktiv ist. Kein Team-ANG-Buff."
     - weaponId: "48"
-      category: f2p
-      evaluation: >-
-        White Night Nova ist eine brauchbare Alternative mit Arts
-        Intensity. Die Buff-Aktivierung durch Elektrisierung kann
-        den allerersten Auslöser noch nicht selbst verstärken.
+      category: "f2p"
+      evaluation: "White Night Nova bietet sehr wertvolle Arts Intensity und Arts-Schaden. Der Bonus nach Elektrisierung gilt erst für folgende Auslösungen. Besonders bei hohem Rang stark; in physischen Teams kann er bei frühem Crush noch fehlen."
   comparisons:
     - id: arts-main-dps
       title: "Arts Main DPS · Datafield"
@@ -141,137 +93,130 @@ weapons:
         - {weaponId: "1282", rank: 9, performancePercent: 93.1}
         - {weaponId: "48", rank: 4, performancePercent: 91.9}
         - {weaponId: "1282", rank: 4, performancePercent: 81.5}
-  generalNotes: >-
-    Datafield berechnet zwei getrennte Szenarien (Arts Main DPS und
-    Phys Team). Alle Prozentwerte beziehen sich jeweils auf Lunar
-    Calling R4 = 100 %, nicht auf allgemeinen Schaden pro Sekunde.
-    Die Empfehlungen bleiben abhängig von Rotation und Waffenrang.
+  generalNotes: "Die Datafield-Modelle Arts Main DPS und Phys Team separat betrachten. Die Unterschiede sind in physischen Teams meist geringer, da ein größerer Teil des Schadens vom Crush-Carry stammt. Eminent Repute kann bei eigener Schwäche-Detonation situativ funktionieren, während es als Enabler an Wert verliert; ohne überprüfte aktuelle Vergleichszahlen kein zusätzliches Ranking."
 equipment:
   builds:
-    - id: electric-burst
+    - id: "electric-burst"
       title: "Pulser Labs · Elektro-Burst"
-      role: main-dps
+      role: "main-dps"
       meta: true
-      metaTag: max-dmg
-      metaSummary: "Drei Pulser-Labs-Teile und LYNX Slab für hohen Zermürbungs-Burst, wenn die Ultimate rechtzeitig bereitsteht."
+      metaTag: "max-dmg"
+      metaSummary: "Maximaler Zermürbungs-Burst mit Calibrator und LYNX Slab, wenn die Ultimate rechtzeitig bereit ist."
       items: ["1389", "1390", "338", "365"]
       availableFromLevel: 70
-      teamContext: "Elektro-Main-DPS mit ausreichend Ultimate-Energie aus der Rotation."
-      evaluation: >-
-        Light Armor, Light Gauntlets und Calibrator aktivieren Pulser Labs;
-        LYNX Slab ergänzt das Schadensprofil. Arts Intensity ist für
-        Zermürbung wichtiger als ein bloßer Attributvergleich einzelner
-        Ausrüstungsteile vermuten lässt.
-    - id: electric-energy
+      teamContext: "Arts Main DPS mit spätem Ultimate-Burst oder vorgefüllter Energie."
+      evaluation: "Pulser Labs Light Armor, Light Gauntlets und Calibrator aktivieren den Setbonus. Die Arts Intensity des Calibrators ist trotz nicht passender Attribute wertvoll; LYNX Slab ergänzt den Schaden."
+    - id: "electric-energy"
       title: "Pulser Labs · Ultimate-Energie"
-      role: hybrid
+      role: "hybrid"
       meta: true
-      metaTag: balanced
-      metaSummary: "Armor Slab statt Calibrator, wenn die Ultimate für den entscheidenden Crush sonst zu spät kommt."
+      metaTag: "balanced"
+      metaSummary: "Armor Slab statt Calibrator für Rotationen, denen ein Energieeffizienz-Teil fehlt."
       items: ["1389", "1390", "1388", "365"]
       availableFromLevel: 70
-      teamContext: "Spätes Elektro-Burstfenster oder anspruchsvollere Teamrotation mit weniger Combo-Auslösungen."
-      evaluation: >-
-        Die drei Pulser-Labs-Teile bleiben erhalten. Armor Slab bietet
-        zusätzlich Ultimate-Energiegewinn auf Kosten von persönlichem
-        Zermürbungsschaden. Nur wechseln, wenn der Energie-Breakpoint
-        in deiner Rotation tatsächlich gebraucht wird.
-    - id: physical-enabler
-      title: "Physischer Enabler · mehr Ultimate-Energie"
-      role: support
-      meta: false
+      teamContext: "Elektro- oder physische Rotation mit einem notwendigen Energie-Teil."
+      evaluation: "Armor Slab liefert Energiegewinn bei passenden Attributen. Der Verlust an Arts Intensity kostet Zermürbungsschaden, lohnt aber, wenn die Ultimate sonst zu spät verfügbar ist."
+    - id: "physical-enabler"
+      title: "Physischer Enabler · frühe Ultimate"
+      role: "support"
+      meta: true
+      metaTag: "balanced"
+      metaSummary: "Eternal Xiranite Light Armor und Armor Slab für frühe Ultimate-Einsätze."
       items: ["1134", "1390", "1388", "338"]
       availableFromLevel: 70
-      teamContext: "Frühe Ultimate für Schwächeaufbau und Zermürbung vor physischen Crush-Fenstern."
-      evaluation: >-
-        Eine mögliche Mischung aus Eternal Xiranite Light Armor und
-        drei Pulser-Labs-Teilen. Das Setup priorisiert frühe Ultimate-Nutzung;
-        exakte Breakpoints hängen von der Zahl der Battle- und Combo-Skills ab.
+      teamContext: "Physische Teams mit Ultimate vor dem Haupt-Crush."
+      evaluation: "Zwei Energieeffizienz-Teile bei weiterhin aktivem Pulser-Labs-Set. Wenn noch mehr Energie benötigt wird, kann ein Doppel-Armor-Slab-Setup sinnvoll sein."
+    - id: "physical-double-slab"
+      title: "Pulser Labs · doppelte Armor Slab"
+      role: "support"
+      meta: false
+      items: ["1389", "1390", "1388", "1388"]
+      availableFromLevel: 70
+      teamContext: "Sehr frühe Ultimate mit wenigen Battle- und Combo-Skills."
+      evaluation: "Zwei Armor Slabs für strengere Energie-Breakpoints. Nur einsetzen, wenn der Zeitgewinn den Verlust an Eigenschaden rechtfertigt."
   progression:
-    - stage: endgame
-      note: "Zuerst drei Pulser-Labs-Teile und Arts Intensity; bei fehlender Ultimate-Energie zum Armor Slab wechseln."
-  generalNotes: >-
-    80-Ultimate-Energie ist in längeren Elektro-Rotationen oft ohne
-    zusätzliche Energieeffizienz erreichbar. Bei frühen physischen
-    Ultimate-Einsätzen kann ein oder sogar ein zweites Energie-Teil
-    nötig sein. Konkrete Breakpoints immer an der eigenen Rotation prüfen.
+    - stage: "endgame"
+      note: "Pulser Labs priorisieren, dann Energiebedarf pro Rotation prüfen; Arts Intensity ist für die Zermürbung besonders wichtig."
+  generalNotes: "Hauptattribut Wille, Sekundärattribut Stärke. Pulser Labs ist aufgrund von Arts Intensity und Elektro-Schaden die bevorzugte Setbasis.\n\nAls Richtwert für typische Rotationen: acht Battle-/drei Combo-Skills können ohne Energie-Teil reichen; sieben bzw. sechs Battle-/drei Combo-Skills brauchen häufig ein Teil (Gilbertas 7 % Energiegewinn für Wächter können helfen). Bei sechs Battle-/zwei Combo-Skills zwei Energie-Teile einplanen; bei fünf Battle-/zwei Combo-Skills eher zwei Armor Slabs. P4 kann den Bedarf um ein Teil senken. Diese Breakpoints gelten nur für die jeweilige Rotation und verändern sich bei FP-Rückgewinnung, Team-Buffs und frühem Ultimate-Einsatz. Keine pauschalen Schadensprozente für Gear ohne das konkrete Datafield-Modell."
 potentials:
   entries:
     - level: 1
-      evaluation: "Verbessert den einzigartigen Crush-Multiplikator und den Flächenschaden der Zermürbung; vor allem für physische Crush-Teams interessant."
+      evaluation: "Crush-Multiplikator 1,2 → 1,4, Flächenschaden 40 → 50 %. Vor allem bei Crush-lastigen physischen Teams wertvoll; der Einzelziel-Explosionsmultiplikator selbst steigt nicht."
     - level: 2
-      evaluation: "Mehr Wille und Arts Intensity: trotz einfacher Werte für seine Zermürbung spürbar."
+      evaluation: "20 Wille und 16 Arts Intensity. Besonders Arts Intensity verbessert den Zermürbungsschaden und die Stärke der Elektrisierung."
     - level: 3
-      evaluation: "Elektro-Schadensbonus nach verbrauchten Kumulierungen; besonders in Elektro-Burst-Teams wertvoll, wenn die Stapel rechtzeitig bereitstehen."
+      evaluation: "6 % Elektro-Schaden pro durch Bolt Rush verbrauchter Elektro-Anhaftung, bis zu sechs Stapel für je 25 s. Für Main-DPS-Burst stark, aber die Stapel müssen beim Crush noch aktiv sein."
     - level: 4
-      evaluation: "Reduziert Ultimate-Energiekosten und kann Energieeffizienz-Teile ersetzen; abhängig von der Rotation."
+      evaluation: "15 % geringere Ultimate-Kosten (80 → 68). Hilft vor allem frühen physischen Ultimates oder engen Energie-Breakpoints; in langen Arts-Rotationen weniger entscheidend."
     - level: 5
-      evaluation: "Stärkstes vertikales Upgrade: größerer teamweiter Arts-Intensity-Buff und bessere Skalierung der Zermürbung."
+      evaluation: "Team-Intensity-Buff +15 (insgesamt 60) und 1,2-fache Intensity-Skalierung der Explosion (0,6 → 0,72 % pro Punkt). Stärkstes spätes Upgrade, aber für keine Rolle erforderlich."
 teams:
-  introduction: >-
-    Entscheide zuerst, ob Silberfluss selbst die Zermürbung detonieren
-    oder einen physischen Crush-Carry vorbereiten soll. Danach richten
-    sich die verbleibenden Support-Slots.
-  roles: [main-dps, support, hybrid]
+  introduction: "Drei Spielweisen: Zermürbungs-Main-DPS mit vielen Anhaftungen, sekundärer Burst-DPS neben Avywenna oder Rossi und physischer Enabler vor dem Crush eines Carrys. Arcane ist ein besonders starker Anhaftungs-Duplikator, Antal die zugänglichere Option mit Elektro-Verstärkung. In physischen Teams bilden Chen und Pogranichnik mit einem Crush-Carry die natürliche Basis."
+  roles: ["main-dps", "support", "hybrid"]
   meta:
-    - id: arcane-burst
-      title: "Elektro-Burst · Arcane"
-      role: main-dps
-      members: [argent-flow, arcane, antal, gilberta]
-      buildId: electric-burst
-      evaluation: "Arcane und Antal liefern zusätzliche Kumulierungen; Gilberta ergänzt Schwäche, Gruppierung und Ultimate-Unterstützung. Für maximalen Zermürbungsburst."
-    - id: liino-burst
-      title: "Elektro-Burst · Liino"
-      role: main-dps
-      members: [argent-flow, arcane, gilberta, liino]
-      buildId: electric-burst
-      evaluation: "Liinos Elektro-Verstärkung und Arcanes Corrosion verstärken das kurze Explosionsfenster. Elektrisierung nicht versehentlich vor dem Burst überschreiben."
-    - id: mifu-physical
+    - id: "arcane-burst"
+      title: "Elektro-Burst · Arcane & Antal"
+      role: "main-dps"
+      members: ["argent-flow", "arcane", "antal", "gilberta"]
+      buildId: "electric-burst"
+      evaluation: "Arcane und Antal duplizieren Anhaftungen für schnelle Zermürbung. Gilberta liefert Schwäche, Schadensverstärkung und Energiegewinn für Wächter. Vier Natur-Anhaftungen vor der Ultimate können die letzte Stufe-4-Elektrisierung ermöglichen."
+    - id: "liino-burst"
+      title: "Elektro-Burst · Liino & Gilberta"
+      role: "main-dps"
+      members: ["argent-flow", "arcane", "gilberta", "liino"]
+      buildId: "electric-burst"
+      evaluation: "Liinos Elektro-Verstärkung, Arcanes Korrosion und Gilbertas kurzer Debuff bündeln den Burst. Ohne Antal dauert der Stapelaufbau länger; Liinos Ultimate vor erneuter starker Elektrisierung einsetzen."
+    - id: "mifu-physical"
       title: "Physisch · Mi Fu"
-      role: support
-      members: [mi-fu, chen-qianyu, pogranichnik, argent-flow]
-      buildId: physical-enabler
-      evaluation: "Silberfluss bereitet Elektrisierung, Zermürbung und Schwäche für Mi Fus Crush vor; die Ultimate kann einen zusätzlichen Schwächestapel ermöglichen."
+      role: "support"
+      members: ["mi-fu", "chen-qianyu", "pogranichnik", "argent-flow"]
+      buildId: "physical-enabler"
+      evaluation: "Chen baut Schwäche, Pogranichnik Breach. Silberfluss verstärkt Mi Fus Crush und kann nach einem Crush mit seiner Ultimate eine neue Schwäche erzeugen. Zermürbung vor wichtigen Crushes erneuern."
   more:
-    - id: f2p-electric
-      title: "Ein limitierter Operator"
-      role: main-dps
-      members: [argent-flow, perlica, antal, arclight]
-      buildId: electric-energy
-      evaluation: "Gut zugängliche Alternative für Elektro-Kumulierungen, FP-Rückgewinnung und eine spätere Zermürbungs-Detonation."
-    - id: rossi-hybrid
+    - id: "f2p-electric"
+      title: "Elektro · ein limitierter Operator"
+      role: "main-dps"
+      members: ["argent-flow", "perlica", "antal", "arclight"]
+      buildId: "electric-energy"
+      evaluation: "Perlica aktiv spielen, Anhaftungen mit Antal duplizieren und Arclight für FP und zusätzliche Elektro-Anhaftungen nutzen. Schwächere Elektrisierung oder Arclights Verbrauch nicht direkt vor dem Burst auslösen."
+    - id: "antal-liino"
+      title: "Elektro · Arcane & Liino"
+      role: "main-dps"
+      members: ["argent-flow", "arcane", "antal", "liino"]
+      buildId: "electric-burst"
+      evaluation: "Antal und Arcane bauen Anhaftungen; Liino verstärkt Elektro. Erst Korrosion mit Arcane vorbereiten, Elektro-Anhaftungen anschließend für Natur-Aufbau freiräumen und die Ultimate zur Detonation nutzen."
+    - id: "endmin-physical"
+      title: "Physisch · Endministrator"
+      role: "support"
+      members: ["endministrator", "chen-qianyu", "pogranichnik", "argent-flow"]
+      buildId: "physical-enabler"
+      evaluation: "Gut zugängliche Crush-Variante. Endministrator detoniert Schwäche und Silberfluss ergänzt eigenen Elektro-Burst; Breach und Elektrisierung vor dem Haupt-Crush vorbereiten."
+    - id: "dapan-physical"
+      title: "Physisch · Da Pan"
+      role: "support"
+      members: ["da-pan", "chen-qianyu", "pogranichnik", "argent-flow"]
+      buildId: "physical-enabler"
+      evaluation: "Da Pan ist an seinen Combo-Crush gebunden. Silberfluss kann mit seiner Ultimate eine zweite Detonation ermöglichen, besonders in kurzen Kämpfen."
+    - id: "rossi-hybrid"
       title: "Rossi · Hybrid"
-      role: hybrid
-      members: [argent-flow, rossi, arcane, gilberta]
-      buildId: electric-energy
-      evaluation: "Rossi nutzt Silberfluss' Schwächeaufbau und Elektrisierung. Die beiden müssen ihre Kumulierung und ihr Burst-Timing abstimmen."
+      role: "hybrid"
+      members: ["argent-flow", "rossi", "arcane", "gilberta"]
+      buildId: "electric-energy"
+      evaluation: "Beide profitieren von Elektrisierung für alle Schadensarten. Plane konkurrierenden Anhaftungsverbrauch bewusst; nach Rossis Ultimate kann Hitze die nächste Rotation verändern."
+    - id: "avywenna-hybrid"
+      title: "Avywenna · Doppel-Burst"
+      role: "hybrid"
+      members: ["argent-flow", "avywenna", "arcane", "liino"]
+      buildId: "electric-burst"
+      evaluation: "Avywenna profitiert von Elektro-Anhaftung und Elektrisierung und verstärkt Elektro-Schaden. Beide haben einen späten Burst; häufig ist ein reines Silberfluss-Main-DPS-Team effizienter."
 gameplay:
   pending: false
-  explanation: >-
-    Im Elektro-Team zuerst Schwäche für die Combo auslösen. Sie
-    erzeugt Elektro-Kumulierung und schaltet Bolt Rush frei.
-    Mit weiteren Inflictions eine starke Elektrisierung und mehrere
-    Zermürbungsstapel aufbauen. Team-Buffs vor dem abschließenden
-    Ultimate-Crush aktivieren, damit die Explosion das Burstfenster trifft.
-    Für physische Teams Elektrisierung vor dem Crush des Haupt-DPS
-    anbringen und die Ultimate gegebenenfalls schon früher einsetzen.
-    Achte darauf, keine vorhandene starke Elektrisierung durch eine
-    schwächere zu ersetzen, und brich Bolt Rush nicht vor dem
-    zweiten Treffer ab.
+  explanation: "Elektro-Grundrotation: Schwäche mit Battle 1 oder einem Verbündeten aufbauen → Silberfluss-Combo für Elektro-Anhaftung → mit Arcane/Antal weitere Anhaftungen duplizieren → Bolt Rush mit drei Anhaftungen für Stufe-4-Elektrisierung und vier Zermürbungsstapel. Wiederholen. Eine einfache 4+4+4-Rotation kann zwölf Stapel erreichen; alternativ die letzten vier über Natur-Anhaftungen und den Elektro-Hieb der Ultimate ergänzen. Buffs und Korrosion für den finalen Crush bündeln. Mit Liino die erzwungene schwächere Elektrisierung ihrer Ultimate vor Silberfluss' erneuter Elektrisierung einsetzen. Im F2P-Team Perlica aktiv spielen, Antal für Duplikation und Arclight für FP nutzen.\n\nPhysische Grundrotation: Chen erzeugt Schwäche → Silberfluss-Combo und Chens Combo → Bolt Rush bei Elektro-Anhaftung → mit Chen auf vier Schwäche aufbauen → Pogranichnik für Breach → erneut Schwäche aufbauen und Crush des Carrys auslösen. Vor weiteren Crushes Zermürbung erneut anwenden; für eine neue Schwäche die Ultimate bei null Schwächestapeln landen lassen. In Mi-Fu-Rotationen kann das ihre Ultimate teilweise ersetzen.\n\nBolt Rush nicht vor dem zweiten Treffer abbrechen; Arts Intensity vor Breach oder Korrosion aktivieren. Nicht jede Rotation benötigt zwölf Stapel: Ein einzelner Stapel reicht für den vollen Crush-Bonus, während der eigene Burst von höheren Stapeln profitiert. Andere Operatoren aktiv spielen, um FP und Taumel effizienter aufzubauen."
   showcases: []
 conclusion:
-  verdict: >-
-    Silberfluss kombiniert hohe eigene Elektro-Explosionsspitzen mit
-    universell nutzbarer physischer Schadensverstärkung. Für Accounts
-    mit starken Elektro-Supportern oder einem physischen Crush-Carry
-    ist er flexibel und leistungsfähig; die richtige Rotation macht
-    deutlich mehr aus als bloß höhere Skill-Level.
-  recommendation: conditional
-  pullAdvice: "Lohnt sich besonders für Teams, die Zermürbung gezielt detonieren oder physisches Crush-Burstpotenzial ausbauen."
-  recommendedFor:
-    - "Spieler mit Arcane, Antal, Gilberta oder Liino für starke Elektro-Burstfenster."
-    - "Physische Teams um Mi Fu oder Endministrator, die Crush und zusätzliche Schadensverstärkung nutzen."
-  skipIf:
-    - "Du suchst einen unkomplizierten Feld-DPS ohne Timing- oder Kumulierungsvorbereitung."
-    - "Deine aktuellen Teams brauchen weder Elektro-Burst noch einen weiteren physischen Enabler."
+  verdict: "Silberfluss ist ein vielseitiger Burst-DPS und Enabler, der physischen Teams einen zusätzlichen Multiplikator und Elektro-Teams außergewöhnlich hohe Explosionsspitzen bietet. Er funktioniert mit zugänglichen Operatoren ebenso wie mit limitierten Supports. Entscheidend sind passende Anhaftungen, ein sauberer Crush und die richtige Reihenfolge der Buffs – nicht möglichst viele Potenziale."
+  recommendation: "recommended"
+  pullAdvice: "Eine starke P0-Option für Spieler, die Elektro-Burst oder physische Crush-Teams ausbauen möchten. Signature und Potenziale sind optional; verfügbare Waffen und Team-Synergien berücksichtigen."
+  recommendedFor: ["Spieler mit Arcane, Antal, Gilberta oder Liino für Elektro-Burst.", "Physische Teams um Mi Fu, Endministrator oder Da Pan.", "Spieler, die Rotationen und große Burstfenster optimieren möchten."]
+  skipIf: ["Du möchtest einen unkomplizierten konstanten Feld-DPS statt eines Burst-Operators.", "Du benötigst weder Elektro-Burst noch einen physischen Crush-Enabler."]
 ---
