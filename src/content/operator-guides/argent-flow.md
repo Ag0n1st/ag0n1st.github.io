@@ -102,13 +102,50 @@ weapons:
         White Night Nova ist eine brauchbare Alternative mit Arts
         Intensity. Die Buff-Aktivierung durch Elektrisierung kann
         den allerersten Auslöser noch nicht selbst verstärken.
-  comparisons: []
+  comparisons:
+    - id: arts-main-dps
+      title: "Arts Main DPS · Datafield"
+      sourcePageType: character-profile
+      sourceNote: "Datafield"
+      snapshotDate: "2026-11-29"
+      referenceWeaponId: "1283"
+      referenceRank: 4
+      comparisonConditions: >-
+        Öffentliches Datafield-Charakterprofil Argent Flow, Reiter
+        Arts Main DPS, Stand 29.11.2026. Lunar Calling R4 ist die
+        100-%-Referenz in diesem Modell. Andere Teamzusammensetzungen,
+        Rotationen und Waffentunings können die Reihenfolge verändern.
+      entries:
+        - {weaponId: "1283", rank: 9, performancePercent: 118.7}
+        - {weaponId: "1283", rank: 4, performancePercent: 100}
+        - {weaponId: "48", rank: 9, performancePercent: 96.6}
+        - {weaponId: "1282", rank: 9, performancePercent: 91.3}
+        - {weaponId: "48", rank: 4, performancePercent: 85.3}
+        - {weaponId: "1282", rank: 4, performancePercent: 81.5}
+    - id: physical-team
+      title: "Physisches Team · Datafield"
+      sourcePageType: character-profile
+      sourceNote: "Datafield"
+      snapshotDate: "2026-11-29"
+      referenceWeaponId: "1283"
+      referenceRank: 4
+      comparisonConditions: >-
+        Öffentliches Datafield-Charakterprofil Argent Flow, Reiter
+        Phys Team, Stand 29.11.2026. Lunar Calling R4 ist separat
+        mit 100 % normiert. Diese Ergebnisse nicht mit dem
+        Arts-Main-DPS-Modell vermischen.
+      entries:
+        - {weaponId: "1283", rank: 9, performancePercent: 108.8}
+        - {weaponId: "1283", rank: 4, performancePercent: 100}
+        - {weaponId: "48", rank: 9, performancePercent: 94.9}
+        - {weaponId: "1282", rank: 9, performancePercent: 93.1}
+        - {weaponId: "48", rank: 4, performancePercent: 91.9}
+        - {weaponId: "1282", rank: 4, performancePercent: 81.5}
   generalNotes: >-
-    Die Reihenfolge der Waffen orientiert sich an den Guide-Analysen und
-    Datafield-Modellbesprechungen. Belastbare Prozentwerte hängen von
-    Team, Rotationsziel und Waffenrang ab und werden bis zum direkten
-    Abgleich des Datafield-Charakterprofils nicht als feste DPS-Zahlen
-    ausgegeben.
+    Datafield berechnet zwei getrennte Szenarien (Arts Main DPS und
+    Phys Team). Alle Prozentwerte beziehen sich jeweils auf Lunar
+    Calling R4 = 100 %, nicht auf allgemeinen Schaden pro Sekunde.
+    Die Empfehlungen bleiben abhängig von Rotation und Waffenrang.
 equipment:
   builds:
     - id: electric-burst
