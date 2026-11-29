@@ -162,7 +162,7 @@ async function main(){
     attempted:targets.length,imported:results.filter(x=>x.status==="imported").length,
     results
   };
-  const reportPath="src/data/endfield/catalog/operator-public-import-report.json";
+  const reportPath=includeAnnounced?"src/data/endfield/catalog/v17-operator-refresh-last-run.json":"src/data/endfield/catalog/operator-public-import-report.json";
   await writeFile(resolve(reportPath),JSON.stringify(report,null,2)+"\n");
   console.log("SKPORT_BULK_RESULT",JSON.stringify({
     attempted:report.attempted,imported:report.imported,
