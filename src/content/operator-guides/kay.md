@@ -98,7 +98,7 @@ equipment:
       meta: true
       metaTag: "balanced"
       metaSummary: "Alternative mit Rift Trekker Silver Blade für zusätzliche Ultimate-Energie."
-      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","v17-rift-trekker-silver-blade"]
+      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","1384"]
       availableFromLevel: 70
       evaluation: "Alternative aus den Transkripten. Der Silver Blade ersetzt das letzte Kit; die drei Frontiers-Teile bleiben erhalten."
     - id: "frontiers-damage"
