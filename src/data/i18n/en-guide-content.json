@@ -2491,6 +2491,241 @@
       "guideVideo": {
         "title": "Si – ausführlicher Videoguide in Vorbereitung"
       }
+    },
+    "argent-flow": {
+      "operator": "argent-flow",
+      "overview": {
+        "summary": "Argent Flow (Ye Minghe) is a 6★ Electric Sword Guard. Unlike ordinary Electrification, his version also increases Physical damage taken and builds Sunderization stacks. Crush detonates those stacks for enormous area Electric damage. He can lead his own burst teams or enable Physical Crush carries.",
+        "strengths": [
+          "Explosive Electric damage by detonating up to twelve Sunderization stacks with Crush.",
+          "His Electrification also amplifies Physical damage, while team-wide Arts Intensity supports both roles.",
+          "Works as a burst carry, secondary damage dealer, or Physical enabler.",
+          "Strong synergies with Arcane, Antal, Gilberta, Liino and Physical Crush specialists."
+        ],
+        "weaknesses": [
+          "Needs careful alignment of Electric Inflictions, Combo cooldown, Ultimate and Crush.",
+          "His enhanced Battle Skill has a long animation; cancelling early sacrifices damage and Ultimate energy.",
+          "Some Physical rotations require extra Ultimate Gain Efficiency gear.",
+          "His highest damage setups benefit greatly from premium supports."
+        ]
+      },
+      "operatorKit": {
+        "playstyle": "Every Electrification applied by Argent Flow adds Sunderization stacks equal to its level, up to twelve. Crush boosts the triggering hit and detonates those stacks in a large Electric explosion. The damage scales with Argent Flow's stats even if an ally performs the Crush. Arts Intensity is extremely valuable because it improves both the detonation and Electrification. His Combo Skill applies Electric Infliction and unlocks his enhanced Battle Skill, which consumes existing Electric Inflictions and applies Electrification directly. In Electric teams, build stacks, align buffs and use his Ultimate for the finishing Crush. On Physical teams, prepare Electrification and Vulnerability before the main carry's Crush. Keep Argent Flow off field most of the time: his slow Physical Basics offer less value than another operator's field time."
+      },
+      "skills": {
+        "active": {
+          "basic": "A lengthy Physical attack string with reasonable SP and stagger, but low priority for Electric damage. Use a more efficient on-field operator.",
+          "battle": "The normal Battle Skill lifts targets and opens a Vulnerability window. After his Combo Skill, Bolt Rush consumes Electric Inflictions for stronger Electrification and more Sunderization stacks. Do not cancel the empowered animation before its second important hit.",
+          "combo": "Triggers when Vulnerability is applied, adds Electric Infliction and unlocks Bolt Rush. Proper timing makes Battle and Combo Skills feed into one another. Mastery helps mainly through its shorter cooldown.",
+          "ultimate": "Pulls weak enemies together, applies an Electric Infliction and ends with Crush. In Electric teams it detonates built-up Sunderization; in Physical teams it can instead set up Vulnerability for the next Crush."
+        }
+      },
+      "weapons": {
+        "recommendations": [
+          {
+            "evaluation": "Lunar Calling combines Arts Intensity, personal damage and a party-wide ATK bonus after Electrification. His most rounded choice in either role."
+          },
+          {
+            "evaluation": "Complexed Industry remains competitive with higher tuning ranks. Align its post-Combo buff with the burst window."
+          },
+          {
+            "evaluation": "White Night Nova is an accessible Arts Intensity option. The Electrification that activates its buff will not benefit from that same buff."
+          }
+        ],
+        "generalNotes": "Weapon order follows source guide analysis and discussions of Datafield models. Performance percentages depend on the team, rotation and weapon rank and are omitted until the current character profile can be verified directly."
+      },
+      "equipment": {
+        "builds": [
+          {
+            "title": "Pulser Labs · Electric Burst",
+            "metaSummary": "Three Pulser Labs pieces plus LYNX Slab maximise Sunderization burst when Ultimate energy is available in time.",
+            "teamContext": "Electric main DPS with sufficient Ultimate energy from the rotation.",
+            "evaluation": "Light Armor, Light Gauntlets and Calibrator activate Pulser Labs, with LYNX Slab as an off-piece. Arts Intensity contributes much more to Sunderization than raw matching gear attributes might suggest."
+          },
+          {
+            "title": "Pulser Labs · Ultimate Efficiency",
+            "metaSummary": "Swap Calibrator for Armor Slab when Ultimate would otherwise miss the decisive Crush window.",
+            "teamContext": "A later Electric burst or a tight team rotation with fewer Combo triggers.",
+            "evaluation": "Retains the three-piece Pulser Labs set. Armor Slab gives more Ultimate Gain Efficiency at the cost of some personal Sunderization damage. Only switch if your rotation actually needs the energy breakpoint."
+          },
+          {
+            "title": "Physical Enabler · Earlier Ultimate",
+            "teamContext": "An early Ultimate is needed for Vulnerability and Sunderization before Physical Crush windows.",
+            "evaluation": "One possible combination is Eternal Xiranite Light Armor with three Pulser Labs pieces. It prioritises early Ultimate use; exact energy breakpoints depend on the number of Battle and Combo Skills."
+          }
+        ],
+        "progression": [
+          {
+            "note": "Prioritise three Pulser Labs pieces and Arts Intensity, switching to Armor Slab if Ultimate energy is insufficient."
+          }
+        ],
+        "generalNotes": "An 80-Energy Ultimate often requires no extra gain efficiency in longer Electric rotations. Physical setups that use Ultimate early may need one or even two efficiency pieces. Check the actual rotation before changing gear."
+      },
+      "potentials": {
+        "entries": [
+          {
+            "evaluation": "Improves Sunderization's unique Crush multiplier and splash damage; especially useful for Physical Crush teams."
+          },
+          {
+            "evaluation": "Additional Will and Arts Intensity: deceptively effective for his detonation scaling."
+          },
+          {
+            "evaluation": "Electric damage bonus after consuming Inflictions, powerful for Electric burst when stacks can be maintained."
+          },
+          {
+            "evaluation": "Reduced Ultimate energy cost may replace an efficiency piece, depending on rotation."
+          },
+          {
+            "evaluation": "His strongest high-investment upgrade: better team-wide Arts Intensity and Sunderization scaling."
+          }
+        ]
+      },
+      "teams": {
+        "introduction": "First decide whether Argent Flow detonates his own Sunderization or prepares a Physical carry's Crush. That determines the remaining support slots.",
+        "meta": [
+          {
+            "title": "Electric Burst · Arcane",
+            "evaluation": "Arcane and Antal supply Inflictions, while Gilberta brings Vulnerability and Ultimate support. Built around a large Sunderization detonation."
+          },
+          {
+            "title": "Electric Burst · Liino",
+            "evaluation": "Liino's Electric Amp and Arcane's Corrosion reinforce a short explosion window. Avoid overwriting high-level Electrification just before the burst."
+          },
+          {
+            "title": "Physical · Mi Fu",
+            "evaluation": "Argent Flow prepares Electrification, Sunderization and Vulnerability for Mi Fu's Crush. His Ultimate can contribute a further Vulnerability stack."
+          }
+        ],
+        "more": [
+          {
+            "title": "One Limited Operator",
+            "evaluation": "An accessible lineup for Electric Inflictions, SP recovery and a late Sunderization detonation."
+          },
+          {
+            "title": "Rossi · Hybrid",
+            "evaluation": "Rossi makes use of Argent Flow's Vulnerability and Electrification; both carries must coordinate their Inflictions and burst timing."
+          }
+        ]
+      },
+      "gameplay": {
+        "explanation": "In Electric teams, open with a Vulnerability application to trigger Argent Flow's Combo Skill. This adds Electric Infliction and unlocks Bolt Rush. Build high-level Electrification and multiple Sunderization stacks before aligning team buffs for the final Ultimate Crush. In Physical teams, apply Electrification before your carry's Crush and consider using Ultimate earlier. Avoid overwriting strong Electrification with a weaker application, and do not cancel Bolt Rush before its second hit."
+      },
+      "conclusion": {
+        "verdict": "Argent Flow pairs exceptional Electric explosion damage with team-wide utility for Physical damage. He is a flexible and strong choice for teams with Electric supports or a dedicated Crush carry, but rotation quality matters more than blindly upgrading skills.",
+        "pullAdvice": "Most valuable when a team can deliberately detonate Sunderization or make use of extra Physical Crush amplification.",
+        "recommendedFor": [
+          "Accounts with Arcane, Antal, Gilberta or Liino for substantial Electric burst windows.",
+          "Physical teams built around Mi Fu or Endministrator that can exploit Crush and extra damage amplification."
+        ],
+        "skipIf": [
+          "You want an uncomplicated on-field damage dealer without Infliction or timing management.",
+          "Your current teams need neither Electric burst nor another Physical enabler."
+        ]
+      },
+      "guideVideo": {}
+    },
+    "kay": {
+      "operator": "kay",
+      "overview": {
+        "summary": "Kay is a 6★ Nature Polearm Vanguard. She throws up to three weapons, retrieves them and uses an exceptionally quick Combo Skill to generate SP and force Nature Bursts. This is especially powerful alongside Typhoeus, whose Signs benefit from those extra Bursts. Kay also brings small damage buffs, Nature Inflictions and healing through collectible picnic snacks.",
+        "strengths": [
+          "Very short Combo cooldown with repeatable SP recovery and forced Nature Bursts.",
+          "Excellent Typhoeus synergy: more Bursts mean more Signs and Hunting Arrows.",
+          "Minor Arts/Nature damage buffs, healing and additional SP from picnic pickups.",
+          "Can force Combustion with three salvaged weapons and enable other team Combos."
+        ],
+        "weaknesses": [
+          "Her three weapons must be collected manually or recovered through Battle Skill.",
+          "Outside Typhoeus teams, other supports are often stronger and simpler to use.",
+          "Her Ultimate has a high energy cost, making efficiency and Combo count important.",
+          "Extra Nature Inflictions can disrupt desired Cryo, Heat or Corrosion timing."
+        ]
+      },
+      "operatorKit": {
+        "playstyle": "Kay starts with three weapons available. Each Combo Skill throws one onto the field, generates SP and forces a Nature Burst. The Combo triggers from a Nature Infliction or Arts Burst as long as at least one weapon remains. After three throws, retrieve weapons by walking over them or by using her Battle Skill. Salvaging grants short team-wide Arts/Nature damage buffs and stacks that empower her Battle Skill. Spending all three stacks also forces Combustion. Her Ultimate applies Nature Infliction, grants SP and drops healing snacks, which can be collected while moving. Prioritise consistent Combo triggers and ideally use Battle Skill with multiple weapons deployed. Typhoeus benefits the most because every extra Nature Burst accelerates her Signs and Hunting Arrow generation."
+      },
+      "skills": {
+        "active": {
+          "basic": "Fast Physical attacks recover some SP on the Final Strike. A support Kay does not need to prioritise Basic upgrades; keep your main carry on field.",
+          "battle": "Recovers all thrown weapons, applies Nature Infliction and spends salvaged weapon stacks for more damage. With three stacks it also forces Combustion. Avoid consuming the stacks before the third weapon throw without a reason.",
+          "combo": "Her core ability: Nature Infliction or Arts Burst triggers a thrown weapon, SP recovery and another Nature Burst. Its short cooldown makes her a resource engine for Typhoeus.",
+          "ultimate": "Deals repeated Nature hits, applies Nature Infliction and generates SP. Three picnic snacks grant further healing and SP when collected. Its high energy cost may require significant Ultimate Gain Efficiency."
+        }
+      },
+      "weapons": {
+        "recommendations": [
+          {
+            "evaluation": "Chimeric Justice is a temporary accessible Ultimate Gain Efficiency option. Kay values an available Ultimate more than marginal personal damage."
+          }
+        ],
+        "generalNotes": "Signature Sweet Deal and Protocol Pass Raid Comet are the primary choices, but their clickable v1.7 item IDs should only be added after the official SKPORT import. Sweet Deal brings substantial team buffs; Raid Comet offers particularly high Ultimate Gain Efficiency. Datafield weapon percentages depend on rotations and are omitted until the current character profile is verified."
+      },
+      "equipment": {
+        "progression": [
+          {
+            "note": "Frontiers is the target set for frequent Combos and SP support; the new v1.7 items have not all been verified in the official catalogue yet."
+          }
+        ],
+        "generalNotes": "Kay is intended to use Frontiers gear with appropriate Strength, Agility and enough Ultimate Gain Efficiency. New v1.7 pieces (HVY Steel Plate, HVY Gauntlets and Composite RHA) will only become full build cards when their official SKPORT IDs are verified. No speculative four-piece set is listed in the meantime. Her Ultimate costs 150 Energy, so the high-efficiency Protocol Pass weapon may fit demanding rotations better than her signature."
+      },
+      "potentials": {
+        "entries": [
+          {
+            "evaluation": "Improves the short Arts/Nature damage buffs and extends their duration. Useful especially with Typhoeus."
+          },
+          {
+            "evaluation": "Additional Strength and Nature damage have little impact on Kay's team value as a resource support."
+          },
+          {
+            "evaluation": "More Battle Skill and Ultimate damage, rarely a good reason to pull extra copies."
+          },
+          {
+            "evaluation": "Reduces the expensive Ultimate's energy cost and can open shorter rotations or less demanding gear setups."
+          },
+          {
+            "evaluation": "Shorter Combo cooldown and more SP per Combo, a powerful but expensive comfort upgrade for frequent Nature Bursts."
+          }
+        ]
+      },
+      "teams": {
+        "introduction": "Kay is not a traditional main carry. Her best home is alongside Typhoeus, where Nature Bursts and quick Combos immediately translate into extra Signs and Hunting Arrows.",
+        "meta": [
+          {
+            "title": "Typhoeus · Corrosion",
+            "evaluation": "Kay forces Nature Bursts, Arcane duplicates Inflictions and Xaihi prepares the Corrosion burst. Align Combo order to prevent Sign overcapping."
+          },
+          {
+            "title": "Typhoeus · Nature",
+            "evaluation": "More Nature Infliction and controlled Combustion from Kay's three retrieved weapons can support Gilberta and Liino."
+          }
+        ],
+        "more": [
+          {
+            "title": "Typhoeus · Arcane & Liino",
+            "evaluation": "An alternative featuring Arcane's Infliction duplication and Liino's Nature amplification. Frequent Combos keep SP flowing for Typhoeus."
+          },
+          {
+            "title": "Yvonne · Situational",
+            "evaluation": "Kay can provide SP, but her Nature Inflictions may disrupt Cryo setups; Yvonne generally has better-fitting options."
+          }
+        ]
+      },
+      "gameplay": {
+        "explanation": "Apply Nature Inflictions or Arts Bursts regularly to make the most of Kay's short Combo cooldown. After three Combo throws, her weapons are lying on the ground: collect them with Battle Skill so Kay can use Combo again. Returning all three is particularly valuable for Combustion and three buff stacks. Ultimate provides Nature Infliction and extra SP; its snacks and the talent waffle add healing and SP between rotations. With Typhoeus, time Kay's Combo between teammates' Nature Bursts to avoid wasting Signs."
+      },
+      "conclusion": {
+        "verdict": "Kay is an effective comfort and resource option for Typhoeus. She generates plentiful Nature Bursts and SP, but requires attention to weapon retrieval. As a general Vanguard she can work, though outside Nature teams more established supports are usually better fits.",
+        "pullAdvice": "Most appealing to Typhoeus players seeking more Nature Bursts, Signs and SP.",
+        "recommendedFor": [
+          "Typhoeus teams that convert regular Nature Bursts into reliable Sign generation.",
+          "Players who enjoy planning Combo and SP resources alongside Kay's weapon mechanic."
+        ],
+        "skipIf": [
+          "Your main teams do not use Nature Infliction or benefit significantly from extra Arts Bursts.",
+          "You would rather use a general-purpose support that does not need weapon pickup management."
+        ]
+      },
+      "guideVideo": {}
     }
   }
 }
