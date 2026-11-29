@@ -19,8 +19,8 @@ test("editor terminology is complete and each entry stays bilingual",()=>{
      assert.ok(typeof row.en==="string"&&row.en&&typeof row.de==="string"&&row.de);
 });
 
-test("all 35 current catalog operator names have owner-editable slots; only imported skills are filled",()=>{
- assert.equal(Object.keys(dict.operatorSkills).length,35);
+test("all 36 distinct operator terminology profiles have owner-editable slots; only imported skills are filled",()=>{
+ assert.equal(Object.keys(dict.operatorSkills).length,36);
  const catalog=JSON.parse(read("src/data/endfield/catalog/items.json"));
  for(const slug of Object.keys(dict.operatorSkills)){
    assert.ok(dict.operatorSkills[slug].operator);
