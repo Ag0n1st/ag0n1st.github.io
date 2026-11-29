@@ -3,103 +3,15 @@
   "provider": "SKPORT Wiki",
   "snapshot": "2026-11-29",
   "captureMethod": "anonymous public browser /web/v1/wiki/item/info responses",
-  "fullImportsBefore": 33,
-  "attempted": 2,
-  "imported": 2,
+  "fullImportsBefore": 35,
+  "attempted": 1,
+  "imported": 0,
   "results": [
     {
-      "slug": "argent-flow",
-      "id": "1279",
-      "status": "imported",
-      "skillRanks": [
-        12,
-        12,
-        12,
-        12
-      ],
-      "talents": 5,
-      "potentials": 5,
-      "promotions": 7,
-      "materialNames": 22,
-      "images": [
-        {
-          "type": "cover.webp",
-          "status": "saved",
-          "bytes": 48132
-        },
-        {
-          "type": "illustration.webp",
-          "status": "saved",
-          "bytes": 279248
-        },
-        {
-          "type": "skills/skill-basic.webp",
-          "status": "saved",
-          "bytes": 4042
-        },
-        {
-          "type": "skills/skill-battle.webp",
-          "status": "saved",
-          "bytes": 6604
-        },
-        {
-          "type": "skills/skill-combo.webp",
-          "status": "saved",
-          "bytes": 6166
-        },
-        {
-          "type": "skills/skill-ultimate.webp",
-          "status": "saved",
-          "bytes": 2024
-        }
-      ]
-    },
-    {
-      "slug": "kay",
-      "id": "1993",
-      "status": "imported",
-      "skillRanks": [
-        12,
-        12,
-        12,
-        12
-      ],
-      "talents": 5,
-      "potentials": 5,
-      "promotions": 7,
-      "materialNames": 22,
-      "images": [
-        {
-          "type": "cover.webp",
-          "status": "saved",
-          "bytes": 45650
-        },
-        {
-          "type": "illustration.webp",
-          "status": "saved",
-          "bytes": 254558
-        },
-        {
-          "type": "skills/skill-basic.webp",
-          "status": "saved",
-          "bytes": 6170
-        },
-        {
-          "type": "skills/skill-battle.webp",
-          "status": "saved",
-          "bytes": 8602
-        },
-        {
-          "type": "skills/skill-combo.webp",
-          "status": "saved",
-          "bytes": 6152
-        },
-        {
-          "type": "skills/skill-ultimate.webp",
-          "status": "saved",
-          "bytes": 2264
-        }
-      ]
+      "slug": "mimino",
+      "id": "1994",
+      "status": "validation-or-asset-error",
+      "reason": "SKPORT-Daten ungültig: Widget Combat Skills nicht eindeutig vorhanden"
     }
   ]
 }

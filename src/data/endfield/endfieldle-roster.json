@@ -779,6 +779,28 @@
       },
       "sourceQuality": "skport-import",
       "availableFrom": "2026-11-25"
+    },
+    {
+      "id": "mimino",
+      "itemId": "1994",
+      "name": "Mimino",
+      "rarity": 5,
+      "gender": "Female",
+      "race": "Feline",
+      "faction": "United Workers' Syndicates of Talos II",
+      "factionCode": "uwst",
+      "element": "Physical",
+      "class": "Supporter",
+      "weaponType": "Handcannon",
+      "releaseVersion": "v1.7",
+      "assets": {
+        "icon": "/images/endfield/operators/icons/1994.webp",
+        "portrait": "/images/endfield/operators/mimino/cover.webp",
+        "cover": "/images/endfield/operators/mimino/cover.webp",
+        "splash": "/images/endfield/operators/mimino/illustration.webp"
+      },
+      "sourceQuality": "skport-import",
+      "availableFrom": "2026-12-16"
     }
   ]
 }
