@@ -101,7 +101,8 @@ test("18 official v1.6 Gear records power all pre-release item hover menus while
   assert.equal(legacy.identityStatus,"official-numeric-id-unverified");
  }
  assert.equal(manifest.aliases["type-50-yinglung-gloves-v16"],"1381");
- assert.equal(item.get("411").name,item.get("1381").name);
+ assert.equal(item.get("411").name,"Type 50 Yinglung Gloves");
+  assert.equal(item.get("1381").name,"Type 50 Yinglung Hands PPE");
  assert.equal(Object.hasOwn(manifest.aliases,"type-50-yinglung-gauntlets"),false);
  const lookup=read("src/lib/endfield/equipmentDetails.ts");
  assert.match(lookup,/gearIndex\.get\(id\)/,"Build-Finder must keep its original data semantics");
