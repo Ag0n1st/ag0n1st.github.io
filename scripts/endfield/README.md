@@ -370,3 +370,8 @@ Die 940 offiziellen Item-IDs bleiben unverändert. `src/data/endfield/catalog/it
 **Speicher und Git:** 938 Katalog-WebPs und 8 Skill-WebPs wurden weder heruntergeladen noch konvertiert, sondern byte-identisch verschoben. Der Git-Blob-SHA-Vergleich gegen den ursprünglichen `main`-Stand ergab **0 Abweichungen**. Bei weiterhin **950 Bildern und 16.537.472 Bytes Bilddaten** entstehen in der Git-Historie nur die zusätzlichen Commit-/Tree-Metadaten, keine neuen unterschiedlichen Bildobjekte. Die 100-MB-Endfield-Grenze bleibt aktiv.
 
 **Zukünftige Importe:** `scripts/endfield/catalog-assets.mjs` speichert neue SKPORT-Cover direkt im jeweiligen Kategorieziel; `sync-assets.mjs` nutzt für Operator-Skills die Ordner `operators/<slug>/skills/`. `scripts/endfield/asset-layout.test.mjs` prüft über `npm run test:endfield` sämtliche Bildpfade und die gemeinsamen Waffen-/Ausrüstungsreferenzen.
+
+
+## November 2026 – v1.7-Fortschreibung
+
+[Offizieller Importstand und Quellenabgrenzung](../../docs/endfield-operator-import-status.md): Der öffentliche SKPORT-Katalog wurde am 29.11.2026 mit 1096 Items, darunter 87 Waffen, 276 Gear und 404 Item Files, neu importiert. Argent Flow (1279) und Kay (1993) haben beide vollständige Originalprofile; Mimino (1994) ist zunächst nur im öffentlichen Katalog erfasst, solange ihr vollständiges Profil nicht frei verfügbar ist. Der veraltete Stand „33/34, Argent Flow fehlt“ am Anfang dieser Datei ist ausdrücklich eine historische Zeitmarke vom 24.10.2026. Das bisherige Importskript bleibt als nachvollziehbare, öffentliche, anonyme Quelle gültig; das neue Hilfsskript `reconcile-v17-official.mjs` und einmalige GitHub Action `endfield-v17-refresh-once.yml` wurden auf dem Featurebranch benutzt.
