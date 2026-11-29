@@ -7,7 +7,8 @@ No recipe or official ID is inferred from artwork.
 import hashlib, io, json
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
+from html.parser import HTMLParser
 from PIL import Image
 REG=Path("src/data/endfield/catalog/v17-provisional-gear.json")
 MAN=Path("src/data/endfield/catalog/operator-artwork-sources.json")
@@ -33,6 +34,37 @@ def fetch(name):
                 return im.convert("RGBA"),url
         except Exception as e: print("FETCH_FAILED",name,str(e)[:120])
     return None,None
+class GearImages(HTMLParser):
+    def __init__(self,name):
+        super().__init__();self.name=name.lower();self.urls=[]
+    def handle_starttag(self,tag,attrs):
+        if tag!="img":return
+        a=dict(attrs);label=(a.get("alt") or "").lower()
+        if self.name not in label:return
+        for k in ("src","data-src","srcset","data-srcset"):
+            for value in (a.get(k) or "").split(","):
+                url=value.strip().split(" ")[0]
+                if url and not url.startswith("data:"):self.urls.append(url)
+def fallback_icon(name):
+    for page in ("https://www.prydwen.gg/arknights-endfield/characters/kay","https://www.prydwen.gg/arknights-endfield/gear","https://mobalytics.gg/arknights-endfield/characters/kay-build-guide"):
+        try:
+            with urlopen(Request(page,headers={"User-Agent":"Mozilla/5.0"}),timeout=20) as response:
+                html=response.read(8_000_000).decode("utf8","replace")
+            parser=GearImages(name);parser.feed(html)
+            for candidate in parser.urls:
+                url=urljoin(page,candidate)
+                if not url.startswith("https://"):continue
+                try:
+                    with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0","Referer":page}),timeout=15) as response:
+                        if not response.headers.get("content-type","").startswith("image/"):continue
+                        raw=response.read(5_000_001)
+                    if not 100<len(raw)<=5_000_000:continue
+                    im=Image.open(io.BytesIO(raw))
+                    if im.width*im.height>4_000_000 or not .65<im.width/im.height<1.5:continue
+                    im.load();return im.convert("RGBA"),url
+                except Exception as e:print("FALLBACK_IMAGE",str(e)[:100])
+        except Exception as e: print("FALLBACK_PAGE",page,str(e)[:100])
+    return None,None
 def save(im,path,limit,quality):
     im.thumbnail(limit,Image.Resampling.LANCZOS)
     buf=io.BytesIO(); im.save(buf,format="WEBP",quality=quality,method=5)
@@ -47,7 +79,10 @@ def fingerprint(im):
 def write(path,data):path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
 data=json.loads(REG.read_text()); report=[]
 for row in data["items"]:
+    if row.get("iconPath") and Path("public"+row["iconPath"]).exists():
+        report.append({"id":row["id"],"status":"cached","bytes":Path("public"+row["iconPath"]).stat().st_size});continue
     im,url=fetch(row["name"])
+    if im is None:im,url=fallback_icon(row["name"])
     if im is None: report.append({"id":row["id"],"status":"unavailable"});continue
     path=Path("public/images/endfield/gear/releases/v17")/(row["id"]+".webp")
     raw=save(im,path,(240,240),80)
@@ -57,6 +92,9 @@ for row in data["items"]:
 write(REG,data)
 manifest=json.loads(MAN.read_text());roster=json.loads(ROSTER.read_text())
 for slug,(name,expected,upload_sha) in hashes.items():
+    existing=next((x for x in manifest["items"] if x.get("slug")==slug and x.get("perceptualDistance") is not None),None)
+    if existing and Path("public"+existing["path"]).exists():
+        report.append({"id":slug,"status":"banner cached","distance":existing["perceptualDistance"],"bytes":existing["bytes"]});continue
     im,url=fetch(name+" Banner")
     if im is None:report.append({"id":slug,"status":"banner unavailable"});continue
     diff=sum(a!=b for a,b in zip(fingerprint(im),expected))
