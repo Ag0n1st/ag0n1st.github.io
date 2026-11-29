@@ -8,8 +8,8 @@ const routes=[
 const escapeXml=(x:string)=>x.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;").replace(/'/g,"&apos;");
 export async function GET(){
  const guides=await getCollection("operator-guides",({data})=>data.status==="published");
- const published=new Set(guides.map(x=>x.data.operator));
- for(const guide of guides)routes.push(`/endfield/operatoren/${guide.data.operator}/`);
+ const published=new Set(guides.map(x=>x.data.operator==="argent-flow"?"minghe":x.data.operator));
+ for(const guide of guides)routes.push(`/endfield/operatoren/${guide.data.operator==="argent-flow"?"minghe":guide.data.operator}/`);
  // Preview guides deliberately excluded from the sitemap, in BOTH languages.
  const posts=await getCollection("posts",({data})=>!data.draft);
  for(const post of posts)routes.push("/posts/"+post.id.replace(/\.md$/i,"")+"/");
