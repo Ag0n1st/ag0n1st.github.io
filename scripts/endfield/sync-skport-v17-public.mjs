@@ -112,6 +112,22 @@ try{
  }
  const kay=observed.find(g=>g.name==="Operators")?.items.find(x=>x.name==="Kay");
  if(!kay)throw Error("Kay not present in the official SKPORT Operators catalogue");
+ const mimino=observed.find(g=>g.name==="Operators")?.items.find(x=>x.name==="Mimino");
+ if(!mimino)throw Error("Mimino not present in the official SKPORT Operators catalogue");
+ const previousMimino=roster.operators.find(x=>x.id==="mimino");
+ if(previousMimino && previousMimino.itemId!==mimino.id)throw Error("Conflicting Mimino identity");
+ if(!previousMimino)roster.operators.push({
+  id:"mimino",itemId:mimino.id,name:"Mimino",rarity:5,gender:"Female",race:"Feline",
+  faction:"United Workers' Syndicates of Talos II",factionCode:"uwst",element:"Physical",
+  class:"Supporter",weaponType:"Handcannon",releaseVersion:"v1.7",
+  assets:{
+   icon:"/images/endfield/operators/icons/"+mimino.id+".webp",
+   portrait:"/images/endfield/operators/mimino/cover.webp",
+   cover:"/images/endfield/operators/mimino/cover.webp",
+   splash:"/images/endfield/operators/mimino/illustration.webp"
+  },
+  sourceQuality:"skport-import",availableFrom:"2026-12-16"
+ });
  const previousKay=roster.operators.find(x=>x.id==="kay");
  if(previousKay && previousKay.itemId!==kay.id)throw Error("Conflicting Kay identity");
  if(!previousKay)roster.operators.push({
@@ -176,7 +192,7 @@ try{
  const report={schemaVersion:1,provider:"SKPORT Wiki",snapshot:day,
   officialCategoryTotals:Object.fromEntries(observed.map(x=>[x.name,x.items.length])),
   added:missing.map(x=>({id:x.item.id,name:x.item.name,category:x.group,status:x.item.cacheStatus})),
-  kayId:kay.id,addedEquipment:parsed.map(x=>({id:x.id,name:x.name,kind:x.kind})),
+  kayId:kay.id,miminoId:mimino.id,addedEquipment:parsed.map(x=>({id:x.id,name:x.name,kind:x.kind})),
   equipmentNotYetPublished:notReady,images,
   note:"Only public catalogue/info data; all earlier material, operator and gear snapshots preserved."};
  for(const [file,value] of [[catalogueFile,old],[detailsFile,details],[terminologyFile,terms],[rosterFile,roster],[reportFile,report]])
