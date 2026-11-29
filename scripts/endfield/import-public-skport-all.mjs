@@ -103,7 +103,8 @@ async function captureFor(page,op,cache){
 }
 async function main(){
   const {chromium}=await import("playwright");
-  const existing=roster.operators.filter(op=>!op.availableFrom||op.availableFrom<=day);
+  const includeAnnounced=process.argv.includes('--include-announced');
+  const existing=roster.operators.filter(op=>includeAnnounced||!op.availableFrom||op.availableFrom<=day);
   const targets=[];
   for(const op of existing){
     if(await exists(baseDir+"/"+op.id+".json"))continue;
@@ -166,7 +167,10 @@ async function main(){
   console.log("SKPORT_BULK_RESULT",JSON.stringify({
     attempted:report.attempted,imported:report.imported,
     missing:results.filter(x=>x.status!=="imported").map(x=>({id:x.id,slug:x.slug,status:x.status,reason:x.reason}))}));
-  if(!report.imported)process.exitCode=2;
+  if(!report.imported&&targets.some(op=>!op.availableFrom||op.availableFrom<=day))
+    process.exitCode=2; // Missing public details for already-released operators is a hard error.
+  // Upcoming operator details are optional until official publication.
+
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)
   main().catch(e=>{console.error("SKPORT_BULK_ERROR",msg(e));process.exitCode=2});
