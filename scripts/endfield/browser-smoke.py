@@ -845,9 +845,11 @@ def smoke_i18n(page, base_url, width):
         verify(page.locator("html").get_attribute("lang")==lang and
                page.locator("[data-version-countdown] .countdown-digit").count()==6,
                label+": "+lang+" six-digit current-version countdown uses the shared layout")
-        verify(page.locator("[data-countdown-ended][hidden]").count()==1 and
+        countdown_expired=page.evaluate(
+            "() => Date.now()>=Date.parse(document.querySelector('[data-version-countdown]').dataset.endsAt)")
+        verify(page.locator("[data-countdown-ended]").is_visible()==countdown_expired and
                ("Protokoll-Pass" if lang=="de" else "Protocol Pass") in page.locator(".countdown-source").inner_text(),
-               label+": "+lang+" has a non-expired Protocol Pass comparison")
+               label+": "+lang+" Protocol Pass comparison respects the actual event end date")
         check_overflow(page,label+" "+lang+" countdown")
         # Adjacent span elements have no text-node whitespace in the Astro DOM.
         # Read each rendered label line separately instead of concatenating
