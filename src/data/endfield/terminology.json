@@ -6021,6 +6021,371 @@
       "en": "Lunar Calling",
       "de": "Lunar Calling"
     },
+    "1288": {
+      "category": "Item Files",
+      "en": "4FT Qi Cultivation Scroll",
+      "de": "4FT Qi Cultivation Scroll"
+    },
+    "1289": {
+      "category": "Item Files",
+      "en": "Warp Plasma-Coated Slide",
+      "de": "Warp Plasma-Coated Slide"
+    },
+    "1290": {
+      "category": "Item Files",
+      "en": "Pingtuber Leaf",
+      "de": "Pingtuber Leaf"
+    },
+    "1291": {
+      "category": "Item Files",
+      "en": "Relishroom Spores",
+      "de": "Relishroom Spores"
+    },
+    "1292": {
+      "category": "Item Files",
+      "en": "Pingtuber",
+      "de": "Pingtuber"
+    },
+    "1293": {
+      "category": "Item Files",
+      "en": "Pingtuber Cutting",
+      "de": "Pingtuber Cutting"
+    },
+    "1294": {
+      "category": "Item Files",
+      "en": "Milk",
+      "de": "Milk"
+    },
+    "1295": {
+      "category": "Item Files",
+      "en": "Ballpea Pod",
+      "de": "Ballpea Pod"
+    },
+    "1296": {
+      "category": "Item Files",
+      "en": "Ballpea Seeds",
+      "de": "Ballpea Seeds"
+    },
+    "1297": {
+      "category": "Item Files",
+      "en": "Whitemelon Seeds",
+      "de": "Whitemelon Seeds"
+    },
+    "1298": {
+      "category": "Item Files",
+      "en": "Egg",
+      "de": "Egg"
+    },
+    "1299": {
+      "category": "Item Files",
+      "en": "Oilseeds",
+      "de": "Oilseeds"
+    },
+    "1300": {
+      "category": "Item Files",
+      "en": "Meat",
+      "de": "Meat"
+    },
+    "1301": {
+      "category": "Item Files",
+      "en": "Crunchcane Cutting",
+      "de": "Crunchcane Cutting"
+    },
+    "1302": {
+      "category": "Item Files",
+      "en": "Matoberry",
+      "de": "Matoberry"
+    },
+    "1303": {
+      "category": "Item Files",
+      "en": "Matoberry Seeds",
+      "de": "Matoberry Seeds"
+    },
+    "1304": {
+      "category": "Item Files",
+      "en": "Cabbage Seeds",
+      "de": "Cabbage Seeds"
+    },
+    "1305": {
+      "category": "Item Files",
+      "en": "Sourberry Seeds",
+      "de": "Sourberry Seeds"
+    },
+    "1306": {
+      "category": "Item Files",
+      "en": "Fin Fillet",
+      "de": "Fin Fillet"
+    },
+    "1307": {
+      "category": "Item Files",
+      "en": "Relishroom",
+      "de": "Relishroom"
+    },
+    "1308": {
+      "category": "Item Files",
+      "en": "Ballpea",
+      "de": "Ballpea"
+    },
+    "1309": {
+      "category": "Item Files",
+      "en": "Whitemelon",
+      "de": "Whitemelon"
+    },
+    "1310": {
+      "category": "Item Files",
+      "en": "Oilseed Bloom",
+      "de": "Oilseed Bloom"
+    },
+    "1311": {
+      "category": "Item Files",
+      "en": "Crunchcane",
+      "de": "Crunchcane"
+    },
+    "1312": {
+      "category": "Item Files",
+      "en": "Cabbage",
+      "de": "Cabbage"
+    },
+    "1313": {
+      "category": "Item Files",
+      "en": "Sourberry",
+      "de": "Sourberry"
+    },
+    "1314": {
+      "category": "Item Files",
+      "en": "Relishroom [A]",
+      "de": "Relishroom [A]"
+    },
+    "1315": {
+      "category": "Item Files",
+      "en": "Milk [A]",
+      "de": "Milk [A]"
+    },
+    "1316": {
+      "category": "Item Files",
+      "en": "Egg [A]",
+      "de": "Egg [A]"
+    },
+    "1317": {
+      "category": "Item Files",
+      "en": "Meat [A]",
+      "de": "Meat [A]"
+    },
+    "1318": {
+      "category": "Item Files",
+      "en": "Cabbage [A]",
+      "de": "Cabbage [A]"
+    },
+    "1319": {
+      "category": "Item Files",
+      "en": "Sourberry [A]",
+      "de": "Sourberry [A]"
+    },
+    "1320": {
+      "category": "Item Files",
+      "en": "Fin Fillet [A]",
+      "de": "Fin Fillet [A]"
+    },
+    "1321": {
+      "category": "Item Files",
+      "en": "Ink Droplet",
+      "de": "Ink Droplet"
+    },
+    "1322": {
+      "category": "Item Files",
+      "en": "Calamity's Raindew",
+      "de": "Calamity's Raindew"
+    },
+    "1323": {
+      "category": "Item Files",
+      "en": "Edified Jade Orb",
+      "de": "Edified Jade Orb"
+    },
+    "1324": {
+      "category": "Item Files",
+      "en": "Pingtuber Leaf Powder",
+      "de": "Pingtuber Leaf Powder"
+    },
+    "1325": {
+      "category": "Item Files",
+      "en": "Starch",
+      "de": "Starch"
+    },
+    "1326": {
+      "category": "Item Files",
+      "en": "Ground Pepper",
+      "de": "Ground Pepper"
+    },
+    "1327": {
+      "category": "Item Files",
+      "en": "Flour",
+      "de": "Flour"
+    },
+    "1328": {
+      "category": "Item Files",
+      "en": "Ballpea Pod Powder",
+      "de": "Ballpea Pod Powder"
+    },
+    "1329": {
+      "category": "Item Files",
+      "en": "Sugar",
+      "de": "Sugar"
+    },
+    "1330": {
+      "category": "Item Files",
+      "en": "Seed Oil",
+      "de": "Seed Oil"
+    },
+    "1331": {
+      "category": "Item Files",
+      "en": "Yummy Feed",
+      "de": "Yummy Feed"
+    },
+    "1332": {
+      "category": "Item Files",
+      "en": "Bumper-Speed",
+      "de": "Bumper-Speed"
+    },
+    "1333": {
+      "category": "Item Files",
+      "en": "Double-Yummy Feed",
+      "de": "Double-Yummy Feed"
+    },
+    "1334": {
+      "category": "Item Files",
+      "en": "Spice Mix 130",
+      "de": "Spice Mix 130"
+    },
+    "1335": {
+      "category": "Item Files",
+      "en": "Bumper-Supreme",
+      "de": "Bumper-Supreme"
+    },
+    "1336": {
+      "category": "Item Files",
+      "en": "Wooden Sword",
+      "de": "Wooden Sword"
+    },
+    "1337": {
+      "category": "Item Files",
+      "en": "Yuanyuan Manor Jigsaw",
+      "de": "Yuanyuan Manor Jigsaw"
+    },
+    "1338": {
+      "category": "Item Files",
+      "en": "5FT Qi Cultivation Scroll",
+      "de": "5FT Qi Cultivation Scroll"
+    },
+    "1339": {
+      "category": "Item Files",
+      "en": "6FT Qi Cultivation Scroll",
+      "de": "6FT Qi Cultivation Scroll"
+    },
+    "1340": {
+      "category": "Item Files",
+      "en": "Bowl of Tea",
+      "de": "Bowl of Tea"
+    },
+    "1341": {
+      "category": "Item Files",
+      "en": "Bottled Milk",
+      "de": "Bottled Milk"
+    },
+    "1342": {
+      "category": "Item Files",
+      "en": "Corn Juice",
+      "de": "Corn Juice"
+    },
+    "1343": {
+      "category": "Item Files",
+      "en": "Bottled Canejuice",
+      "de": "Bottled Canejuice"
+    },
+    "1344": {
+      "category": "Item Files",
+      "en": "Pear Blossom Tea",
+      "de": "Pear Blossom Tea"
+    },
+    "1345": {
+      "category": "Item Files",
+      "en": "Bottled Milk [A]",
+      "de": "Bottled Milk [A]"
+    },
+    "1346": {
+      "category": "Item Files",
+      "en": "Herbal Tisane",
+      "de": "Herbal Tisane"
+    },
+    "1347": {
+      "category": "Item Files",
+      "en": "Seeker's Kohl",
+      "de": "Seeker's Kohl"
+    },
+    "1348": {
+      "category": "Item Files",
+      "en": "Numbing Crispy Pupae",
+      "de": "Numbing Crispy Pupae"
+    },
+    "1349": {
+      "category": "Item Files",
+      "en": "Pre-Tide Lungjing",
+      "de": "Pre-Tide Lungjing"
+    },
+    "1350": {
+      "category": "Item Files",
+      "en": "Bottled Duskberry Juice",
+      "de": "Bottled Duskberry Juice"
+    },
+    "1351": {
+      "category": "Item Files",
+      "en": "Vintage Grapedew",
+      "de": "Vintage Grapedew"
+    },
+    "1352": {
+      "category": "Valuables Stash",
+      "en": "Arsenal Defense Crate α: Omnipresence",
+      "de": "Arsenal Defense Crate α: Omnipresence"
+    },
+    "1353": {
+      "category": "Valuables Stash",
+      "en": "Advanced Progression Selection Crate II",
+      "de": "Advanced Progression Selection Crate II"
+    },
+    "1354": {
+      "category": "Valuables Stash",
+      "en": "Weapon Supply: Ink Scroll",
+      "de": "Weapon Supply: Ink Scroll"
+    },
+    "1355": {
+      "category": "Valuables Stash",
+      "en": "Arms OC: Seal of Jade",
+      "de": "Arms OC: Seal of Jade"
+    },
+    "1356": {
+      "category": "Valuables Stash",
+      "en": "Mark and Fulfill",
+      "de": "Mark and Fulfill"
+    },
+    "1357": {
+      "category": "Valuables Stash",
+      "en": "Spirit's Restoration HH Permit",
+      "de": "Spirit's Restoration HH Permit"
+    },
+    "1358": {
+      "category": "Valuables Stash",
+      "en": "Si's Token",
+      "de": "Si's Token"
+    },
+    "1359": {
+      "category": "Valuables Stash",
+      "en": "Nuli Cake",
+      "de": "Nuli Cake"
+    },
+    "1360": {
+      "category": "Valuables Stash",
+      "en": "Spirit Money",
+      "de": "Spirit Money"
+    },
     "1380": {
       "category": "Gear",
       "en": "Type 50 Yinglung Beacon",
@@ -6110,6 +6475,331 @@
       "category": "Gear",
       "en": "AIC Fieldwork CQB Armor",
       "de": "AIC Fieldwork CQB Armor"
+    },
+    "1398": {
+      "category": "Valuables Stash",
+      "en": "Advanced Progression Selection Crate I",
+      "de": "Advanced Progression Selection Crate I"
+    },
+    "1399": {
+      "category": "Valuables Stash",
+      "en": "Cosmic Voice Issue Cert",
+      "de": "Cosmic Voice Issue Cert"
+    },
+    "1402": {
+      "category": "Valuables Stash",
+      "en": "Hand-Kneaded Noodle",
+      "de": "Hand-Kneaded Noodle"
+    },
+    "1403": {
+      "category": "Valuables Stash",
+      "en": "Mato & Egg",
+      "de": "Mato & Egg"
+    },
+    "1404": {
+      "category": "Valuables Stash",
+      "en": "Shredded Tuber & Pepper",
+      "de": "Shredded Tuber & Pepper"
+    },
+    "1405": {
+      "category": "Valuables Stash",
+      "en": "Meat Baozi",
+      "de": "Meat Baozi"
+    },
+    "1406": {
+      "category": "Valuables Stash",
+      "en": "Sticky Rice Cake",
+      "de": "Sticky Rice Cake"
+    },
+    "1407": {
+      "category": "Valuables Stash",
+      "en": "Yuanyuan Veggy Rice",
+      "de": "Yuanyuan Veggy Rice"
+    },
+    "1408": {
+      "category": "Valuables Stash",
+      "en": "Melon in Sauce",
+      "de": "Melon in Sauce"
+    },
+    "1409": {
+      "category": "Valuables Stash",
+      "en": "Shroom Dumpling",
+      "de": "Shroom Dumpling"
+    },
+    "1410": {
+      "category": "Valuables Stash",
+      "en": "Tonic Congee & Greens",
+      "de": "Tonic Congee & Greens"
+    },
+    "1411": {
+      "category": "Valuables Stash",
+      "en": "Skilleted Fin",
+      "de": "Skilleted Fin"
+    },
+    "1412": {
+      "category": "Valuables Stash",
+      "en": "Steamed Flan",
+      "de": "Steamed Flan"
+    },
+    "1413": {
+      "category": "Valuables Stash",
+      "en": "Meaty Pilaf",
+      "de": "Meaty Pilaf"
+    },
+    "1414": {
+      "category": "Valuables Stash",
+      "en": "Tuber Fries",
+      "de": "Tuber Fries"
+    },
+    "1415": {
+      "category": "Valuables Stash",
+      "en": "Roasted Kebab",
+      "de": "Roasted Kebab"
+    },
+    "1416": {
+      "category": "Valuables Stash",
+      "en": "Beanpaste Tangyuan",
+      "de": "Beanpaste Tangyuan"
+    },
+    "1417": {
+      "category": "Valuables Stash",
+      "en": "Pea-Topped Noodles",
+      "de": "Pea-Topped Noodles"
+    },
+    "1418": {
+      "category": "Valuables Stash",
+      "en": "Sourberry Pudding",
+      "de": "Sourberry Pudding"
+    },
+    "1419": {
+      "category": "Valuables Stash",
+      "en": "Fin & Pickled Greens",
+      "de": "Fin & Pickled Greens"
+    },
+    "1420": {
+      "category": "Valuables Stash",
+      "en": "Sweetbeans on Snow",
+      "de": "Sweetbeans on Snow"
+    },
+    "1421": {
+      "category": "Valuables Stash",
+      "en": "Fin Dumpling",
+      "de": "Fin Dumpling"
+    },
+    "1422": {
+      "category": "Valuables Stash",
+      "en": "Fin-Savory Shreds",
+      "de": "Fin-Savory Shreds"
+    },
+    "1423": {
+      "category": "Valuables Stash",
+      "en": "Salted Cheese Crackers",
+      "de": "Salted Cheese Crackers"
+    },
+    "1424": {
+      "category": "Valuables Stash",
+      "en": "\"Spoon Swimmer\"",
+      "de": "\"Spoon Swimmer\""
+    },
+    "1425": {
+      "category": "Valuables Stash",
+      "en": "\"Snowshroom & Lotus\" Soup",
+      "de": "\"Snowshroom & Lotus\" Soup"
+    },
+    "1426": {
+      "category": "Valuables Stash",
+      "en": "Eight Treasure Rice",
+      "de": "Eight Treasure Rice"
+    },
+    "1427": {
+      "category": "Valuables Stash",
+      "en": "Pearly Fruit Punch",
+      "de": "Pearly Fruit Punch"
+    },
+    "1428": {
+      "category": "Valuables Stash",
+      "en": "Cream of Shroom",
+      "de": "Cream of Shroom"
+    },
+    "1429": {
+      "category": "Valuables Stash",
+      "en": "Berry Fruity Toss",
+      "de": "Berry Fruity Toss"
+    },
+    "1430": {
+      "category": "Valuables Stash",
+      "en": "Boundary Lung Roll",
+      "de": "Boundary Lung Roll"
+    },
+    "1431": {
+      "category": "Valuables Stash",
+      "en": "Melon & Meatball Soup",
+      "de": "Melon & Meatball Soup"
+    },
+    "1432": {
+      "category": "Valuables Stash",
+      "en": "White Fin Broth",
+      "de": "White Fin Broth"
+    },
+    "1433": {
+      "category": "Valuables Stash",
+      "en": "Immortal Galore of Fortune",
+      "de": "Immortal Galore of Fortune"
+    },
+    "1434": {
+      "category": "Valuables Stash",
+      "en": "Tofu Bouquet Soup",
+      "de": "Tofu Bouquet Soup"
+    },
+    "1435": {
+      "category": "Valuables Stash",
+      "en": "Sweet & Sour Fingot",
+      "de": "Sweet & Sour Fingot"
+    },
+    "1436": {
+      "category": "Valuables Stash",
+      "en": "Redbloom Cheesecake",
+      "de": "Redbloom Cheesecake"
+    },
+    "1437": {
+      "category": "Valuables Stash",
+      "en": "Clay Jar Meat",
+      "de": "Clay Jar Meat"
+    },
+    "1438": {
+      "category": "Valuables Stash",
+      "en": "Chaoshou & Numbing Sauce",
+      "de": "Chaoshou & Numbing Sauce"
+    },
+    "1439": {
+      "category": "Valuables Stash",
+      "en": "Roll of Fin-Supreme",
+      "de": "Roll of Fin-Supreme"
+    },
+    "1440": {
+      "category": "Valuables Stash",
+      "en": "Fin-Mato Soup",
+      "de": "Fin-Mato Soup"
+    },
+    "1441": {
+      "category": "Valuables Stash",
+      "en": "Berry-Sweet Sip",
+      "de": "Berry-Sweet Sip"
+    },
+    "1442": {
+      "category": "Valuables Stash",
+      "en": "Hot & Sour Soup",
+      "de": "Hot & Sour Soup"
+    },
+    "1443": {
+      "category": "Valuables Stash",
+      "en": "Goldfloss Chiffon",
+      "de": "Goldfloss Chiffon"
+    },
+    "1444": {
+      "category": "Valuables Stash",
+      "en": "Snow-Veiled Mooncake",
+      "de": "Snow-Veiled Mooncake"
+    },
+    "1445": {
+      "category": "Valuables Stash",
+      "en": "Mala Xiang Guo",
+      "de": "Mala Xiang Guo"
+    },
+    "1446": {
+      "category": "Valuables Stash",
+      "en": "Arena Points",
+      "de": "Arena Points"
+    },
+    "1556": {
+      "category": "Valuables Stash",
+      "en": "Arms OC: Tender Sprig",
+      "de": "Arms OC: Tender Sprig"
+    },
+    "1557": {
+      "category": "Valuables Stash",
+      "en": "Bundle of Herbs",
+      "de": "Bundle of Herbs"
+    },
+    "1558": {
+      "category": "Valuables Stash",
+      "en": "Soaked Lottery Ticket",
+      "de": "Soaked Lottery Ticket"
+    },
+    "1559": {
+      "category": "Valuables Stash",
+      "en": "Pine Soot Ink Stick",
+      "de": "Pine Soot Ink Stick"
+    },
+    "1560": {
+      "category": "Valuables Stash",
+      "en": "Arsenal Defense Crate α: Star River",
+      "de": "Arsenal Defense Crate α: Star River"
+    },
+    "1561": {
+      "category": "Valuables Stash",
+      "en": "Arms OC: Moongleam",
+      "de": "Arms OC: Moongleam"
+    },
+    "1562": {
+      "category": "Valuables Stash",
+      "en": "The Stars Are With Me HH Permit",
+      "de": "The Stars Are With Me HH Permit"
+    },
+    "1563": {
+      "category": "Valuables Stash",
+      "en": "Beast Pen Repair Tools",
+      "de": "Beast Pen Repair Tools"
+    },
+    "1564": {
+      "category": "Valuables Stash",
+      "en": "Branch From Ye Minghe",
+      "de": "Branch From Ye Minghe"
+    },
+    "1565": {
+      "category": "Valuables Stash",
+      "en": "Sturdy Planks",
+      "de": "Sturdy Planks"
+    },
+    "1566": {
+      "category": "Valuables Stash",
+      "en": "Spicy Bait",
+      "de": "Spicy Bait"
+    },
+    "1567": {
+      "category": "Valuables Stash",
+      "en": "Argent Flow's Token",
+      "de": "Argent Flow's Token"
+    },
+    "1568": {
+      "category": "Valuables Stash",
+      "en": "Vitrified Indigo",
+      "de": "Vitrified Indigo"
+    },
+    "1993": {
+      "category": "Operators",
+      "en": "Kay",
+      "de": "Kay"
+    },
+    "1994": {
+      "category": "Operators",
+      "en": "Mimino",
+      "de": "Mimino"
+    },
+    "1995": {
+      "category": "Weapons",
+      "en": "Raid Comet",
+      "de": "Raid Comet"
+    },
+    "1996": {
+      "category": "Weapons",
+      "en": "Sweet Deal",
+      "de": "Sweet Deal"
+    },
+    "1997": {
+      "category": "Weapons",
+      "en": "Star of Tomorrow",
+      "de": "Star of Tomorrow"
     },
     "aic-fieldwork-cqb-armor": {
       "category": "Gear (v1.6 preview)",

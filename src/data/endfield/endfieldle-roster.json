@@ -757,6 +757,28 @@
       },
       "sourceQuality": "cross-checked-official-and-community",
       "availableFrom": "2026-11-05"
+    },
+    {
+      "id": "kay",
+      "itemId": "1993",
+      "name": "Kay",
+      "rarity": 6,
+      "gender": "Female",
+      "race": "Perro",
+      "faction": "Rhodes Island",
+      "factionCode": "rhodes",
+      "element": "Nature",
+      "class": "Vanguard",
+      "weaponType": "Polearm",
+      "releaseVersion": "v1.7",
+      "assets": {
+        "icon": "/images/endfield/operators/icons/1993.webp",
+        "portrait": "/images/endfield/operators/kay/cover.webp",
+        "cover": "/images/endfield/operators/kay/cover.webp",
+        "splash": "/images/endfield/operators/kay/illustration.webp"
+      },
+      "sourceQuality": "skport-import",
+      "availableFrom": "2026-11-25"
     }
   ]
 }
