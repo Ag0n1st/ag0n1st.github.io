@@ -21,7 +21,9 @@ export const EN_PAGES=Object.freeze({
   "/endfield/countdown/":"/en/endfield/countdown/",
   "/endfield/operatoren/si/":"/en/endfield/operators/si/",
   "/endfield/operatoren/typhoeus/":"/en/endfield/operators/typhoeus/",
-  "/endfield/operatoren/liino/":"/en/endfield/operators/liino/"
+  "/endfield/operatoren/liino/":"/en/endfield/operators/liino/",
+  "/endfield/operatoren/minghe/":"/en/endfield/operators/minghe/",
+  "/endfield/operatoren/kay/":"/en/endfield/operators/kay/"
 });
 const reverse=new Map(Object.entries(EN_PAGES).map(([de,en])=>[en,de]));
 export const normalizePath=path=>{
