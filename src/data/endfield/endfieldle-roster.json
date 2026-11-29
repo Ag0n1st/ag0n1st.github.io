@@ -10,7 +10,7 @@
     "purrchena": "https://endfield.wiki.gg/wiki/Purrchena",
     "argentRelease": "https://enfieldbuild.com/characters/argent-flow"
   },
-  "notes": "Release versions v1.0–v1.6 supplied and approved by the site owner; they are not inferred from SKPORT. Official anonymous SKPORT item/info profile pairs and locally cached cover, illustration and skill art are now available for 33/34 unique operators (Liino, Typhoeus, Si and 30 additional captured profiles); only unreleased Argent Flow remains without a public SKPORT detail capture until the planned 2026-11-05 release. Endministrator P4/P5 are undisclosed in the official source; Arcane has distinct WILL skill variants and icons. The sourceQuality property is a historical provenance label for the separately curated seven-column Endfieldle trivia, NOT an indicator of current SKPORT profile or artwork coverage: the 30 later official imports did not automatically overwrite already reviewed trivia fields. Endministrator M/F count as one solution with variable gender. Existing local Gryphline icons, portraits and banners are separate from the SKPORT artwork references. Future source updates must not alter published daily solutions or owner-approved release versions.",
+  "notes": "Now 35 distinct operator identities with 35 official public SKPORT profile pairs (including Argent Flow and Kay as of 2026-11-29). Endministrator P4/P5 effects remain undisclosed by SKPORT; Arcane retains independent WILL variants. sourceQuality is a historical indicator for curated trivia, not a guarantee that all operator art is available. Release versions are editorially confirmed, not inferred from wiki profiles.",
   "operators": [
     {
       "id": "endministrator",
@@ -745,7 +745,7 @@
       "rarity": 6,
       "gender": "Male",
       "race": "Lung",
-      "faction": "Hongshan Academy of Sciences",
+      "faction": "HAS",
       "factionCode": "has",
       "element": "Electric",
       "class": "Guard",
@@ -753,10 +753,33 @@
       "releaseVersion": "v1.6",
       "assets": {
         "icon": "/images/endfield/operators/argent-flow/official-icon.webp",
-        "portrait": "/images/endfield/operators/argent-flow/official-portrait.webp"
+        "portrait": "/images/endfield/operators/argent-flow/official-portrait.webp",
+        "cover": "/images/endfield/operators/argent-flow/cover.webp",
+        "splash": "/images/endfield/operators/argent-flow/illustration.webp"
       },
-      "sourceQuality": "cross-checked-official-and-community",
+      "sourceQuality": "skport-import",
       "availableFrom": "2026-11-05"
+    },
+    {
+      "id": "kay",
+      "itemId": "1993",
+      "name": "Kay",
+      "rarity": 6,
+      "gender": "Female",
+      "race": "Perro",
+      "faction": "Rhodes Island",
+      "factionCode": "unknown",
+      "element": "Nature",
+      "class": "Vanguard",
+      "weaponType": "Polearm",
+      "releaseVersion": "v1.7",
+      "assets": {
+        "icon": "/images/endfield/operators/icons/1993.webp",
+        "cover": "/images/endfield/operators/kay/cover.webp",
+        "splash": "/images/endfield/operators/kay/illustration.webp",
+        "portrait": "/images/endfield/operators/kay/illustration.webp"
+      },
+      "sourceQuality": "skport-import"
     }
   ]
 }
