@@ -184,16 +184,28 @@ try{
   recipeNeedsReview:details.gear.filter(x=>x.recipeStatus==="needs-review").length,
   recipesNotListed:details.gear.filter(x=>x.recipeStatus==="not-listed").length};
  if(parsed.length){details.source.snapshot=day;details.source.description+="; validated new public v1.7 delta on "+day}
- for(const x of missing)if(!terms.itemsById[x.item.id])
+ for(const x of missing)if(x.group!=="Operators"&&!terms.itemsById[x.item.id])
   terms.itemsById[x.item.id]={category:x.group,en:x.item.name,de:x.item.name};
  old.items=[...byId.values()].sort((a,b)=>Number(a.id)-Number(b.id));
  old.categories=observed.map(x=>({name:x.name,officialId:x.id,count:x.items.length}));
  old.source.snapshot=day;
+ const priorReport=await readFile(reportFile,"utf8").then(JSON.parse).catch(error=>{
+  if(error.code==="ENOENT")return {added:[],images:[],addedEquipment:[],equipmentNotYetPublished:[]};
+  throw error;
+ });
+ const delta=missing.map(x=>({id:x.item.id,name:x.item.name,category:x.group,status:x.item.cacheStatus}));
+ const mergedAdded=[...new Map([...(priorReport.added??[]),...delta].map(x=>[x.id,x])).values()];
+ const mergedImages=[...new Map([...(priorReport.images??[]),...images].map(x=>[x.id,x])).values()];
+ const priorEquipment=(priorReport.addedEquipment??[]).filter(x=>!parsed.some(p=>p.id===x.id));
+ const mergedEquipment=[...priorEquipment,...parsed.map(x=>({id:x.id,name:x.name,kind:x.kind}))];
+ const mergedPending=[...(priorReport.equipmentNotYetPublished??[]),...notReady]
+  .filter(x=>!parsed.some(p=>p.id===x.id));
+ const uniquePending=[...new Map(mergedPending.map(x=>[x.id,x])).values()];
  const report={schemaVersion:1,provider:"SKPORT Wiki",snapshot:day,
   officialCategoryTotals:Object.fromEntries(observed.map(x=>[x.name,x.items.length])),
-  added:missing.map(x=>({id:x.item.id,name:x.item.name,category:x.group,status:x.item.cacheStatus})),
-  kayId:kay.id,miminoId:mimino.id,addedEquipment:parsed.map(x=>({id:x.id,name:x.name,kind:x.kind})),
-  equipmentNotYetPublished:notReady,images,
+  added:mergedAdded,
+  kayId:kay.id,miminoId:mimino.id,addedEquipment:mergedEquipment,
+  equipmentNotYetPublished:uniquePending,images:mergedImages,
   note:"Only public catalogue/info data; all earlier material, operator and gear snapshots preserved."};
  for(const [file,value] of [[catalogueFile,old],[detailsFile,details],[terminologyFile,terms],[rosterFile,roster],[reportFile,report]])
   await writeFile(file,JSON.stringify(value,null,2)+"\n");
