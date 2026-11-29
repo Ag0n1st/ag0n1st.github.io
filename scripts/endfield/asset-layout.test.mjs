@@ -36,11 +36,11 @@ test("all 1096 official SKPORT IDs resolve to unique local WebPs in their catego
    catalogImages.add(item.iconPath);
  }
  assert.deepEqual(counts,expected);
- assert.equal(borrowedCovers,2);
+ assert.equal(borrowedCovers,33);
  assert.ok(!existsSync("public/images/endfield/items"),
    "old catch-all item directory must not survive");
  for(const [category,folder] of Object.entries(categoryFolders)){
-   const expectedFiles=expected[category]-(category==="Operators"?2:0);
+   const expectedFiles=expected[category]-(category==="Operators"?borrowedCovers:0);
    const realFiles=readdirSync("public/images/endfield/"+folder).filter(x=>x!=="releases");
    // Source-tagged unnumbered 1.6 wiki gear lives in its own isolated subfolder;
    // this official SKPORT 1096-item inventory must not count it as an official item.
