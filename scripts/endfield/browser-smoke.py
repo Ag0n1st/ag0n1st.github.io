@@ -1092,245 +1092,279 @@ def smoke_i18n(page, base_url, width):
         page.goto(base_url+prefix+"/endfield/leaderboard/")
         root=page.locator("[data-community-leaderboard]")
         event=root.locator("[data-event-leaderboard]")
-        # Parallel events: select Duality explicitly when quick buttons are present.
-        # The announced CC event must be selectable already, before 5 November.
-        cc_choice=event.locator('[data-event-choice="contingency-contract-v16"]')
-        verify(cc_choice.count()==1 and
-               event.locator('[data-event-choice="duality"]').count()==1,
-               label+": "+lang+" both Duality and announced CC can be selected")
-        verify("05.11" not in cc_choice.inner_text() and
-               "From" not in cc_choice.inner_text() and "Ab " not in cc_choice.inner_text(),
-               label+": "+lang+" quick choice contains no repeated start date")
-        cc_choice.click()
-        cc_panel=event.locator('[data-event-panel="contingency-contract-v16"][data-event-archived="false"]')
-        from datetime import datetime
-        from zoneinfo import ZoneInfo
-        after_week_start=datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()>="2026-11-15"
-        cc_week_one=cc_panel.locator('[data-cc-week-choice="1"]')
-        cc_week_two=cc_panel.locator('[data-cc-week-choice="2"]')
-        verify(cc_week_two.get_attribute("aria-pressed")==("true" if after_week_start else "false"),
-               label+": "+lang+" CC defaults to Week 2 from 15 November")
-        cc_week_one.click()
-        cc_visible=cc_panel.locator(".cl-contract-table tbody:not([hidden])")
-        cc_observed={
-            "panel_count":cc_panel.count(),
-            "all_panels":event.locator("[data-event-panel]").evaluate_all("(els)=>els.map(el=>({id:el.getAttribute('data-event-panel'),archived:el.getAttribute('data-event-archived'),hidden:el.hidden}))"),
-            "visible":cc_panel.is_visible(),
-            "pressed":cc_choice.get_attribute("aria-pressed"),
-            "title":cc_panel.locator(".cl-event-results h3").all_inner_texts(),
-            "points":cc_visible.locator(".cl-run-points").all_inner_texts(),
-            "time":cc_visible.locator(".cl-run-time").all_inner_texts(),
-            "demo_labels":cc_visible.locator(".cl-placeholder-label").count()
-        }
-        verify(cc_visible.locator(".cl-cc-score").count()==1 and
-               cc_visible.locator(".cl-cc-score-mark").count()==1 and
-               cc_visible.locator(".cl-cc-score").get_attribute("aria-label")==("48 Punkte" if lang=="de" else "48 points"),
-               label+": "+lang+" branded gold CC points badge with accessible label")
-        cc_score_box=cc_visible.locator(".cl-cc-score").bounding_box()
-        cc_icon_box=cc_visible.locator(".cl-cc-score-mark").bounding_box()
-        expected_box=(54,24,18) if page.evaluate("innerWidth")<=460 else (64,27,21)
-        verify(cc_score_box is not None and cc_icon_box is not None and
-               abs(cc_score_box["width"]-expected_box[0])<2 and
-               abs(cc_score_box["height"]-expected_box[1])<2 and
-               abs(cc_icon_box["width"]-expected_box[2])<1 and
-               abs(cc_icon_box["height"]-expected_box[2])<1,
-               label+": "+lang+" CC score badge 30 percent smaller (badge "+str(cc_score_box)+", icon "+str(cc_icon_box)+")")
-        verify(cc_observed["visible"] and cc_observed["pressed"]=="true" and
-               "Top 10 – Contingency Contract v1.6" in cc_observed["title"] and
-               cc_observed["points"]==["48"] and
-               len(cc_observed["time"])==1 and cc_observed["time"][0].startswith("06:14") and
-               cc_observed["demo_labels"]==0 and
-               cc_visible.locator(".cl-player").inner_text()=="Ag0n1st" and
-               cc_visible.locator(".cl-run-time a").get_attribute("href")=="https://www.youtube.com/watch?v=uQzettPOh1c" and
-               cc_visible.locator(".cl-operator-potential").all_inner_texts()==["P0","P2","P1","P0"],
-               label+": "+lang+" CC week-one Risk 48: "+str(cc_observed))
-        from datetime import datetime
-        from zoneinfo import ZoneInfo
-        after_week_start=datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()>="2026-11-15"
-        cc_week_one=cc_panel.locator('[data-cc-week-choice="1"]')
-        cc_week_two=cc_panel.locator('[data-cc-week-choice="2"]')
-        verify(cc_week_one.count()==1 and cc_week_two.count()==1 and
-               cc_week_one.inner_text()==("Woche 1" if lang=="de" else "Week 1") and
-               cc_week_two.inner_text()==("Woche 2" if lang=="de" else "Week 2") and
-               cc_week_two.is_disabled()==(not after_week_start) and
-               cc_week_one.get_attribute("aria-pressed")=="true" and
-               cc_week_two.get_attribute("aria-pressed")=="false" and
-               cc_panel.locator('[data-cc-week-rows="1"]').count()==1 and
-               cc_panel.locator('[data-cc-week-rows="2"]').count()==1,
-               label+": "+lang+" CC week buttons respect 15 November Berlin start")
-        cc_week_one.click()
-        verify(cc_panel.locator('[data-cc-week-rows="1"]').is_visible() and
-               cc_panel.locator('[data-cc-week-rows="2"]').is_hidden() and
-               cc_panel.locator('[data-cc-week-rows="1"] .cl-player').inner_text()=="Ag0n1st",
-               label+": "+lang+" week 1 preserves the submitted Risk 48")
-        if after_week_start:
-            cc_week_two.click()
-            week_two_rows=cc_panel.locator('[data-cc-week-rows="2"]')
-            verify(week_two_rows.is_visible() and
-                   cc_panel.locator('[data-cc-week-rows="1"]').is_hidden() and
-                   week_two_rows.locator(".cl-rank-row").count()==1 and
-                   week_two_rows.locator(".cl-player").inner_text()=="Ag0n1st" and
-                   week_two_rows.locator(".cl-run-points").inner_text()=="54" and
-                   week_two_rows.locator(".cl-run-time a").inner_text().startswith("06:28") and
-                   week_two_rows.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/5ANYUb6e070?is=V-6H00eDjkYMruFX" and
-                   week_two_rows.locator(".cl-operator-potential").all_inner_texts()==["P0","P2","P1","P0"],
-                   label+": "+lang+" Week 2 upgrades Ag0n1st to Risk 54 while Week 1 stays Risk 48")
-        check_overflow(page,label+" "+lang+" CC week selector")
-        cc_banner=cc_panel.locator('img[src="/images/endfield/leaderboard/contingency-contract-v16.webp"]')
-        cc_badge=event.locator('[data-event-achievement="contingency-contract-v16"]')
-        verify(cc_banner.count()==1 and cc_banner.evaluate("(im)=>im.complete && im.naturalWidth===800 && im.naturalHeight===320") and
-               cc_badge.is_visible() and
-               cc_badge.locator("img").evaluate("(im)=>im.complete && im.naturalWidth===1191") and
-               event.evaluate("(el)=>getComputedStyle(el).getPropertyValue('--cl-event-background').includes('contingency-contract-v16-background.webp')"),
-               label+": "+lang+" CC banner, achievement and card background follow quick selection")
-        if cc_panel.locator(".cl-event-upcoming-notice").count():
-            verify("05.11.2026" in cc_panel.locator(".cl-event-upcoming-notice").inner_text(),
-                   label+": "+lang+" preview correctly displays official 5 Nov start")
-        duality_choice=event.locator('[data-event-choice="duality"]')
-        if duality_choice.count():
-            duality_choice.click()
-        verify(root.count()==1 and root.locator(".cl-container").count()==2 and
-               event.count()==1 and root.locator(".cl-main-container").count()==1,
-               label+": "+lang+" Duality event is shown above general leaderboard")
-        badge=event.locator('[data-event-achievement="duality"]')
-        verify(badge.count()==1 and badge.is_visible() and
-               badge.locator('img[src="/images/endfield/leaderboard/duality-achievement.webp"]').count()==1 and
-               badge.locator("img").evaluate("(im)=>im.complete && im.naturalWidth===160 && im.naturalHeight===160") and
-               ("Discord-Achievement „Duality“" if lang=="de" else "Discord achievement ‘Duality’") in badge.get_attribute("aria-label") and
-               badge.get_attribute("data-achievement-tooltip")==badge.get_attribute("aria-label"),
-               label+": "+lang+" the approved Duality badge is loaded and locally labelled")
-        headbox=event.locator(".cl-event-head").bounding_box()
-        imagebox=badge.bounding_box()
-        titlebox=event.locator(".cl-event-head h2").bounding_box()
-        verify(abs(headbox["x"]+headbox["width"]-imagebox["x"]-imagebox["width"])<2 and
-               titlebox["x"]+titlebox["width"] <= imagebox["x"]+2 and
-               imagebox["width"]==(63 if page.evaluate("innerWidth")<=760 else 100),
-               label+": "+lang+" event badge aligns at the trophy's top-right position without title overlap")
-        badge.focus()
-        page.wait_for_timeout(180)  # Allow the subtle tooltip opacity transition to settle.
-        tooltip_state=badge.evaluate("""el=>({focused:document.activeElement===el,visible:getComputedStyle(el,'::after').visibility==='visible',opacity:parseFloat(getComputedStyle(el,'::after').opacity)})""")
-        verify(tooltip_state["focused"] and tooltip_state["visible"] and tooltip_state["opacity"]>0.95,
-               label+": "+lang+" achievement hint is accessible with keyboard focus: "+str(tooltip_state))
-        event.locator("#cl-event-title").click()
-        archive=event.locator("[data-event-archive]")
-        verify(archive.count()==1 and
-               not archive.evaluate("(el)=>el.open") and
-               event.locator(".cl-event-archive-count").inner_text().strip()=="0" and
-               event.locator("[data-no-current-event]").count()==0,
-               label+": "+lang+" archive is collapsed and Duality is not prematurely archived")
-        archive.locator("summary").click()
-        verify(archive.evaluate("(el)=>el.open") and
-               ("Noch keine" if lang=="de" else "No completed") in archive.locator(".cl-archive-empty").inner_text() and
-               archive.locator(".cl-rank-row").count()==0,
-               label+": "+lang+" empty archive has no fabricated results")
-        archive.locator("summary").click()
-        verify(not archive.evaluate("(el)=>el.open"),label+": "+lang+" archive closes again")
-        event_panel=event.locator('[data-event-panel="duality"]')
-        details=event_panel.locator("[data-event-rules]")
-        verify(event.locator('[data-event-panel="duality"]').is_visible() and
-               event_panel.is_visible() and
-               details.count()==1 and not details.evaluate("(el)=>el.open") and
-               not details.locator(".cl-event-rule").first.is_visible() and
-               event_panel.locator(".cl-event-rule").count()==6 and
-               "Top 10 – Duality" in event_panel.locator(".cl-event-results h3").inner_text(),
-               label+": "+lang+" Duality event selection and initially collapsed six rules")
-        banner=event.locator('.cl-event-banner[src="/images/endfield/leaderboard/duality.webp"]')
-        verify(banner.count()==1 and
-               banner.evaluate("(el)=>el.complete&&el.naturalWidth===800&&el.naturalHeight===320") and
-               banner.evaluate("(el)=>getComputedStyle(el).objectFit==='contain'"),
-               label+": "+lang+" uploaded Duality banner remains full-res 800x320")
-        bg=event.evaluate("""el=>{
-            const st=getComputedStyle(el,'::before');
-            return {image:st.backgroundImage,size:st.backgroundSize,position:st.backgroundPosition,opacity:st.opacity,
-                    w:el.getBoundingClientRect().width,h:el.getBoundingClientRect().height};
-        }""")
-        verify("duality-background.webp" in bg["image"] and
-               bg["size"]=="cover" and bg["position"]=="50% 50%" and
-               bg["opacity"]=="0.05" and bg["w"]>0 and bg["h"]>0 and
-               "/images/endfield/leaderboard/duality-background.webp" in event_panel.get_attribute("data-event-background"),
-               label+": "+lang+" centered event-dependent 5-percent background uses cover")
-        rule_summary=details.locator("summary")
-        date=rule_summary.locator(".cl-event-date")
-        verify(date.is_visible() and "15.10." in date.inner_text() and "25.11." in date.inner_text() and
-               date.bounding_box()["x"]>rule_summary.locator(".cl-event-rules-title").bounding_box()["x"] and
-               details.locator(".cl-event-rules-grid").is_visible()==False,
-               label+": "+lang+" closed rules show only right-aligned event period")
-        verify(event_panel.locator(".cl-event-description").count()==0,
-               label+": "+lang+" redundant Duality intro text has been removed")
-        rule_summary.click()
-        verify(details.evaluate("(el)=>el.open") and details.locator(".cl-event-rule").first.is_visible(),
-               label+": "+lang+" native rules details expand on click")
-        texts=details.locator(".cl-event-rule").all_text_contents()
-        verify(len(texts)==6 and
-               ("RE-Krise" if lang=="de" else "RE-Crisis") in texts[0] and
-               "Si" in texts[1] and "Damage Dealer" in texts[2] and
-               ("Buff-Food" if lang=="de" else "buff food") in texts[3] and
-               ("Potenzialbeschränkung" if lang=="de" else "potential restrictions").lower() in texts[4].lower(),
-               label+": "+lang+" all six Duality rule cards expand and contain original rules")
-        explanation_trigger=details.locator('[data-event-rule="damage-dealer"] [data-rule-explanation-open]')
-        explanation_dialog=event_panel.locator("[data-rule-explanation-dialog]")
-        verify(explanation_trigger.count()==1 and explanation_dialog.count()==1 and
-               explanation_trigger.inner_text().strip()==("Erklärung" if lang=="de" else "Explanation") and
-               not explanation_dialog.evaluate("(el)=>el.open"),
-               label+": "+lang+" rule 3 offers a language-matched modal button")
-        explanation_trigger.click()
-        verify(explanation_dialog.evaluate("(el)=>el.open") and explanation_dialog.is_visible() and
-               explanation_dialog.locator(".cl-rule-explanation-allowed .cl-rule-explanation-example").count()==2 and
-               explanation_dialog.locator(".cl-rule-explanation-forbidden .cl-rule-explanation-example").count()==1 and
-               explanation_dialog.locator("img").count()==3 and
-               explanation_dialog.locator("img").evaluate_all("(items)=>items.every(x=>x.complete && x.naturalWidth>=349 && x.naturalHeight>=153)"),
-               label+": "+lang+" rule 3 dialog opens with all three converted WebP examples")
-        modal_layout=explanation_dialog.evaluate("""el=>{
-            const a=el.querySelector(".cl-rule-explanation-allowed").getBoundingClientRect();
-            const f=el.querySelector(".cl-rule-explanation-forbidden").getBoundingClientRect();
-            return {ax:a.x,ay:a.y,fx:f.x,fy:f.y,scroll:el.scrollWidth,client:el.clientWidth};
-        }""")
-        verify((modal_layout["fx"]>modal_layout["ax"] if page.evaluate("window.innerWidth")>700 else modal_layout["fy"]>modal_layout["ay"]) and
-               modal_layout["scroll"]<=modal_layout["client"]+1,
-               label+": "+lang+" modal has side-by-side desktop or stacked mobile cards without horizontal overflow")
-        page.keyboard.press("Escape")
-        verify(not explanation_dialog.evaluate("(el)=>el.open") and explanation_trigger.evaluate("(el)=>document.activeElement===el"),
-               label+": "+lang+" Escape closes modal and restores keyboard focus")
-        verify(details.locator('[data-event-rule="submission"] a[href="https://bit.ly/3WEuGwD"]').count()==1,
-               label+": "+lang+" rules link still points to Discord announcement reference")
-        rule_summary.click()
-        verify(not details.evaluate("(el)=>el.open") and not details.locator(".cl-event-rule").first.is_visible(),
-               label+": "+lang+" rules collapse again without affecting event results")
-        event_run=event_panel.locator(".cl-event-results .cl-rank-row").first
-        verify(event_panel.locator(".cl-event-results .cl-rank-row").count()==2 and
-               event_run.count()==1 and event_run.get_attribute("data-run-status")=="verified" and
-               event_run.locator(".cl-player").inner_text()=="Krombi" and
-               event_run.locator(".cl-placeholder-label").count()==0 and
-               event_run.locator(".cl-rank-number").inner_text().strip()=="1" and
-               event_run.locator(".cl-run-time a").inner_text().strip().startswith("01:29") and
-               event_run.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/24_sKEqnCm0" and
-               event_run.locator(".cl-run-version").inner_text()=="v1.6" and
-               event_panel.locator(".cl-event-results .cl-empty-row").count()==0 and
-               event_panel.locator(".cl-demo-disclaimer").count()==0,
-               label+": "+lang+" Krombi is first verified Duality run with no placeholder label")
-        owner_duality=event_panel.locator(".cl-event-results .cl-rank-row").nth(1)
-        verify(owner_duality.locator(".cl-player").inner_text()=="Ag0n1st" and
-               owner_duality.locator(".cl-rank-number").inner_text().strip()=="2" and
-               owner_duality.locator(".cl-run-time a").inner_text().startswith("01:40") and
-               owner_duality.locator(".cl-run-time a").get_attribute("href")=="https://www.youtube.com/watch?v=tiTpIto8FpE" and
-               owner_duality.locator(".cl-operator-potential").all_inner_texts()==["P0","P0","P0","P5"],
-               label+": "+lang+" owner Duality time 01:40 appears after Krombi")
-        verify([x.strip() for x in event_run.locator(".cl-operator-potential").all_text_contents()]==["P4","P3","P4","P2"] and
-               [x.get_attribute("src") for x in event_run.locator(".cl-team-operator img").all()]==[
-                  "/images/endfield/operators/si/official-icon.webp",
-                  "/images/endfield/operators/arcane/official-icon.webp",
-                  "/images/endfield/operators/tangtang/official-icon.webp",
-                  "/images/endfield/operators/gilberta/official-icon.webp"] and
-               event_run.locator(".cl-operator-potential.is-p5").count()==0 and
-               event_run.locator(".cl-country-flag.cl-flag-de").count()==1 and
-               event_run.locator(".cl-country-flag.cl-flag-de").get_attribute("aria-label")==("Deutschland" if lang=="de" else "Germany"),
-               label+": "+lang+" real DE flag and Si P4 / Arcane P3 / Tangtang P4 / Gilberta P2 icons")
-        headings=page.evaluate("""() => ({
-          event:getComputedStyle(document.querySelector('.cl-event-head h2')).fontSize,
-          community:getComputedStyle(document.querySelector('.cl-community-head h1')).fontSize
-        })""")
-        verify(headings["event"]==headings["community"],
-               label+": "+lang+" Event and Community title font sizes are equal")
+        # Event lifecycle depends on the actual Berlin calendar: after 25 Nov
+        # both events move into the archive and active quick buttons disappear.
+        current_events=event.locator("[data-no-current-event]").count()==0
+        if current_events:
+            # Parallel events: select Duality explicitly when quick buttons are present.
+            # The announced CC event must be selectable already, before 5 November.
+            cc_choice=event.locator('[data-event-choice="contingency-contract-v16"]')
+            verify(cc_choice.count()==1 and
+                   event.locator('[data-event-choice="duality"]').count()==1,
+                   label+": "+lang+" both Duality and announced CC can be selected")
+            verify("05.11" not in cc_choice.inner_text() and
+                   "From" not in cc_choice.inner_text() and "Ab " not in cc_choice.inner_text(),
+                   label+": "+lang+" quick choice contains no repeated start date")
+            cc_choice.click()
+            cc_panel=event.locator('[data-event-panel="contingency-contract-v16"][data-event-archived="false"]')
+            from datetime import datetime
+            from zoneinfo import ZoneInfo
+            after_week_start=datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()>="2026-11-15"
+            cc_week_one=cc_panel.locator('[data-cc-week-choice="1"]')
+            cc_week_two=cc_panel.locator('[data-cc-week-choice="2"]')
+            verify(cc_week_two.get_attribute("aria-pressed")==("true" if after_week_start else "false"),
+                   label+": "+lang+" CC defaults to Week 2 from 15 November")
+            cc_week_one.click()
+            cc_visible=cc_panel.locator(".cl-contract-table tbody:not([hidden])")
+            cc_observed={
+                "panel_count":cc_panel.count(),
+                "all_panels":event.locator("[data-event-panel]").evaluate_all("(els)=>els.map(el=>({id:el.getAttribute('data-event-panel'),archived:el.getAttribute('data-event-archived'),hidden:el.hidden}))"),
+                "visible":cc_panel.is_visible(),
+                "pressed":cc_choice.get_attribute("aria-pressed"),
+                "title":cc_panel.locator(".cl-event-results h3").all_inner_texts(),
+                "points":cc_visible.locator(".cl-run-points").all_inner_texts(),
+                "time":cc_visible.locator(".cl-run-time").all_inner_texts(),
+                "demo_labels":cc_visible.locator(".cl-placeholder-label").count()
+            }
+            verify(cc_visible.locator(".cl-cc-score").count()==1 and
+                   cc_visible.locator(".cl-cc-score-mark").count()==1 and
+                   cc_visible.locator(".cl-cc-score").get_attribute("aria-label")==("48 Punkte" if lang=="de" else "48 points"),
+                   label+": "+lang+" branded gold CC points badge with accessible label")
+            cc_score_box=cc_visible.locator(".cl-cc-score").bounding_box()
+            cc_icon_box=cc_visible.locator(".cl-cc-score-mark").bounding_box()
+            expected_box=(54,24,18) if page.evaluate("innerWidth")<=460 else (64,27,21)
+            verify(cc_score_box is not None and cc_icon_box is not None and
+                   abs(cc_score_box["width"]-expected_box[0])<2 and
+                   abs(cc_score_box["height"]-expected_box[1])<2 and
+                   abs(cc_icon_box["width"]-expected_box[2])<1 and
+                   abs(cc_icon_box["height"]-expected_box[2])<1,
+                   label+": "+lang+" CC score badge 30 percent smaller (badge "+str(cc_score_box)+", icon "+str(cc_icon_box)+")")
+            verify(cc_observed["visible"] and cc_observed["pressed"]=="true" and
+                   "Top 10 – Contingency Contract v1.6" in cc_observed["title"] and
+                   cc_observed["points"]==["48"] and
+                   len(cc_observed["time"])==1 and cc_observed["time"][0].startswith("06:14") and
+                   cc_observed["demo_labels"]==0 and
+                   cc_visible.locator(".cl-player").inner_text()=="Ag0n1st" and
+                   cc_visible.locator(".cl-run-time a").get_attribute("href")=="https://www.youtube.com/watch?v=uQzettPOh1c" and
+                   cc_visible.locator(".cl-operator-potential").all_inner_texts()==["P0","P2","P1","P0"],
+                   label+": "+lang+" CC week-one Risk 48: "+str(cc_observed))
+            from datetime import datetime
+            from zoneinfo import ZoneInfo
+            after_week_start=datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()>="2026-11-15"
+            cc_week_one=cc_panel.locator('[data-cc-week-choice="1"]')
+            cc_week_two=cc_panel.locator('[data-cc-week-choice="2"]')
+            verify(cc_week_one.count()==1 and cc_week_two.count()==1 and
+                   cc_week_one.inner_text()==("Woche 1" if lang=="de" else "Week 1") and
+                   cc_week_two.inner_text()==("Woche 2" if lang=="de" else "Week 2") and
+                   cc_week_two.is_disabled()==(not after_week_start) and
+                   cc_week_one.get_attribute("aria-pressed")=="true" and
+                   cc_week_two.get_attribute("aria-pressed")=="false" and
+                   cc_panel.locator('[data-cc-week-rows="1"]').count()==1 and
+                   cc_panel.locator('[data-cc-week-rows="2"]').count()==1,
+                   label+": "+lang+" CC week buttons respect 15 November Berlin start")
+            cc_week_one.click()
+            verify(cc_panel.locator('[data-cc-week-rows="1"]').is_visible() and
+                   cc_panel.locator('[data-cc-week-rows="2"]').is_hidden() and
+                   cc_panel.locator('[data-cc-week-rows="1"] .cl-player').inner_text()=="Ag0n1st",
+                   label+": "+lang+" week 1 preserves the submitted Risk 48")
+            if after_week_start:
+                cc_week_two.click()
+                week_two_rows=cc_panel.locator('[data-cc-week-rows="2"]')
+                verify(week_two_rows.is_visible() and
+                       cc_panel.locator('[data-cc-week-rows="1"]').is_hidden() and
+                       week_two_rows.locator(".cl-rank-row").count()==1 and
+                       week_two_rows.locator(".cl-player").inner_text()=="Ag0n1st" and
+                       week_two_rows.locator(".cl-run-points").inner_text()=="54" and
+                       week_two_rows.locator(".cl-run-time a").inner_text().startswith("06:28") and
+                       week_two_rows.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/5ANYUb6e070?is=V-6H00eDjkYMruFX" and
+                       week_two_rows.locator(".cl-operator-potential").all_inner_texts()==["P0","P2","P1","P0"],
+                       label+": "+lang+" Week 2 upgrades Ag0n1st to Risk 54 while Week 1 stays Risk 48")
+            check_overflow(page,label+" "+lang+" CC week selector")
+            cc_banner=cc_panel.locator('img[src="/images/endfield/leaderboard/contingency-contract-v16.webp"]')
+            cc_badge=event.locator('[data-event-achievement="contingency-contract-v16"]')
+            verify(cc_banner.count()==1 and cc_banner.evaluate("(im)=>im.complete && im.naturalWidth===800 && im.naturalHeight===320") and
+                   cc_badge.is_visible() and
+                   cc_badge.locator("img").evaluate("(im)=>im.complete && im.naturalWidth===1191") and
+                   event.evaluate("(el)=>getComputedStyle(el).getPropertyValue('--cl-event-background').includes('contingency-contract-v16-background.webp')"),
+                   label+": "+lang+" CC banner, achievement and card background follow quick selection")
+            if cc_panel.locator(".cl-event-upcoming-notice").count():
+                verify("05.11.2026" in cc_panel.locator(".cl-event-upcoming-notice").inner_text(),
+                       label+": "+lang+" preview correctly displays official 5 Nov start")
+            duality_choice=event.locator('[data-event-choice="duality"]')
+            if duality_choice.count():
+                duality_choice.click()
+            verify(root.count()==1 and root.locator(".cl-container").count()==2 and
+                   event.count()==1 and root.locator(".cl-main-container").count()==1,
+                   label+": "+lang+" Duality event is shown above general leaderboard")
+            badge=event.locator('[data-event-achievement="duality"]')
+            verify(badge.count()==1 and badge.is_visible() and
+                   badge.locator('img[src="/images/endfield/leaderboard/duality-achievement.webp"]').count()==1 and
+                   badge.locator("img").evaluate("(im)=>im.complete && im.naturalWidth===160 && im.naturalHeight===160") and
+                   ("Discord-Achievement „Duality“" if lang=="de" else "Discord achievement ‘Duality’") in badge.get_attribute("aria-label") and
+                   badge.get_attribute("data-achievement-tooltip")==badge.get_attribute("aria-label"),
+                   label+": "+lang+" the approved Duality badge is loaded and locally labelled")
+            headbox=event.locator(".cl-event-head").bounding_box()
+            imagebox=badge.bounding_box()
+            titlebox=event.locator(".cl-event-head h2").bounding_box()
+            verify(abs(headbox["x"]+headbox["width"]-imagebox["x"]-imagebox["width"])<2 and
+                   titlebox["x"]+titlebox["width"] <= imagebox["x"]+2 and
+                   imagebox["width"]==(63 if page.evaluate("innerWidth")<=760 else 100),
+                   label+": "+lang+" event badge aligns at the trophy's top-right position without title overlap")
+            badge.focus()
+            page.wait_for_timeout(180)  # Allow the subtle tooltip opacity transition to settle.
+            tooltip_state=badge.evaluate("""el=>({focused:document.activeElement===el,visible:getComputedStyle(el,'::after').visibility==='visible',opacity:parseFloat(getComputedStyle(el,'::after').opacity)})""")
+            verify(tooltip_state["focused"] and tooltip_state["visible"] and tooltip_state["opacity"]>0.95,
+                   label+": "+lang+" achievement hint is accessible with keyboard focus: "+str(tooltip_state))
+            event.locator("#cl-event-title").click()
+            archive=event.locator("[data-event-archive]")
+            verify(archive.count()==1 and
+                   not archive.evaluate("(el)=>el.open") and
+                   event.locator(".cl-event-archive-count").inner_text().strip()=="0" and
+                   event.locator("[data-no-current-event]").count()==0,
+                   label+": "+lang+" archive is collapsed and Duality is not prematurely archived")
+            archive.locator("summary").click()
+            verify(archive.evaluate("(el)=>el.open") and
+                   ("Noch keine" if lang=="de" else "No completed") in archive.locator(".cl-archive-empty").inner_text() and
+                   archive.locator(".cl-rank-row").count()==0,
+                   label+": "+lang+" empty archive has no fabricated results")
+            archive.locator("summary").click()
+            verify(not archive.evaluate("(el)=>el.open"),label+": "+lang+" archive closes again")
+            event_panel=event.locator('[data-event-panel="duality"]')
+            details=event_panel.locator("[data-event-rules]")
+            verify(event.locator('[data-event-panel="duality"]').is_visible() and
+                   event_panel.is_visible() and
+                   details.count()==1 and not details.evaluate("(el)=>el.open") and
+                   not details.locator(".cl-event-rule").first.is_visible() and
+                   event_panel.locator(".cl-event-rule").count()==6 and
+                   "Top 10 – Duality" in event_panel.locator(".cl-event-results h3").inner_text(),
+                   label+": "+lang+" Duality event selection and initially collapsed six rules")
+            banner=event.locator('.cl-event-banner[src="/images/endfield/leaderboard/duality.webp"]')
+            verify(banner.count()==1 and
+                   banner.evaluate("(el)=>el.complete&&el.naturalWidth===800&&el.naturalHeight===320") and
+                   banner.evaluate("(el)=>getComputedStyle(el).objectFit==='contain'"),
+                   label+": "+lang+" uploaded Duality banner remains full-res 800x320")
+            bg=event.evaluate("""el=>{
+                const st=getComputedStyle(el,'::before');
+                return {image:st.backgroundImage,size:st.backgroundSize,position:st.backgroundPosition,opacity:st.opacity,
+                        w:el.getBoundingClientRect().width,h:el.getBoundingClientRect().height};
+            }""")
+            verify("duality-background.webp" in bg["image"] and
+                   bg["size"]=="cover" and bg["position"]=="50% 50%" and
+                   bg["opacity"]=="0.05" and bg["w"]>0 and bg["h"]>0 and
+                   "/images/endfield/leaderboard/duality-background.webp" in event_panel.get_attribute("data-event-background"),
+                   label+": "+lang+" centered event-dependent 5-percent background uses cover")
+            rule_summary=details.locator("summary")
+            date=rule_summary.locator(".cl-event-date")
+            verify(date.is_visible() and "15.10." in date.inner_text() and "25.11." in date.inner_text() and
+                   date.bounding_box()["x"]>rule_summary.locator(".cl-event-rules-title").bounding_box()["x"] and
+                   details.locator(".cl-event-rules-grid").is_visible()==False,
+                   label+": "+lang+" closed rules show only right-aligned event period")
+            verify(event_panel.locator(".cl-event-description").count()==0,
+                   label+": "+lang+" redundant Duality intro text has been removed")
+            rule_summary.click()
+            verify(details.evaluate("(el)=>el.open") and details.locator(".cl-event-rule").first.is_visible(),
+                   label+": "+lang+" native rules details expand on click")
+            texts=details.locator(".cl-event-rule").all_text_contents()
+            verify(len(texts)==6 and
+                   ("RE-Krise" if lang=="de" else "RE-Crisis") in texts[0] and
+                   "Si" in texts[1] and "Damage Dealer" in texts[2] and
+                   ("Buff-Food" if lang=="de" else "buff food") in texts[3] and
+                   ("Potenzialbeschränkung" if lang=="de" else "potential restrictions").lower() in texts[4].lower(),
+                   label+": "+lang+" all six Duality rule cards expand and contain original rules")
+            explanation_trigger=details.locator('[data-event-rule="damage-dealer"] [data-rule-explanation-open]')
+            explanation_dialog=event_panel.locator("[data-rule-explanation-dialog]")
+            verify(explanation_trigger.count()==1 and explanation_dialog.count()==1 and
+                   explanation_trigger.inner_text().strip()==("Erklärung" if lang=="de" else "Explanation") and
+                   not explanation_dialog.evaluate("(el)=>el.open"),
+                   label+": "+lang+" rule 3 offers a language-matched modal button")
+            explanation_trigger.click()
+            verify(explanation_dialog.evaluate("(el)=>el.open") and explanation_dialog.is_visible() and
+                   explanation_dialog.locator(".cl-rule-explanation-allowed .cl-rule-explanation-example").count()==2 and
+                   explanation_dialog.locator(".cl-rule-explanation-forbidden .cl-rule-explanation-example").count()==1 and
+                   explanation_dialog.locator("img").count()==3 and
+                   explanation_dialog.locator("img").evaluate_all("(items)=>items.every(x=>x.complete && x.naturalWidth>=349 && x.naturalHeight>=153)"),
+                   label+": "+lang+" rule 3 dialog opens with all three converted WebP examples")
+            modal_layout=explanation_dialog.evaluate("""el=>{
+                const a=el.querySelector(".cl-rule-explanation-allowed").getBoundingClientRect();
+                const f=el.querySelector(".cl-rule-explanation-forbidden").getBoundingClientRect();
+                return {ax:a.x,ay:a.y,fx:f.x,fy:f.y,scroll:el.scrollWidth,client:el.clientWidth};
+            }""")
+            verify((modal_layout["fx"]>modal_layout["ax"] if page.evaluate("window.innerWidth")>700 else modal_layout["fy"]>modal_layout["ay"]) and
+                   modal_layout["scroll"]<=modal_layout["client"]+1,
+                   label+": "+lang+" modal has side-by-side desktop or stacked mobile cards without horizontal overflow")
+            page.keyboard.press("Escape")
+            verify(not explanation_dialog.evaluate("(el)=>el.open") and explanation_trigger.evaluate("(el)=>document.activeElement===el"),
+                   label+": "+lang+" Escape closes modal and restores keyboard focus")
+            verify(details.locator('[data-event-rule="submission"] a[href="https://bit.ly/3WEuGwD"]').count()==1,
+                   label+": "+lang+" rules link still points to Discord announcement reference")
+            rule_summary.click()
+            verify(not details.evaluate("(el)=>el.open") and not details.locator(".cl-event-rule").first.is_visible(),
+                   label+": "+lang+" rules collapse again without affecting event results")
+            event_run=event_panel.locator(".cl-event-results .cl-rank-row").first
+            verify(event_panel.locator(".cl-event-results .cl-rank-row").count()==2 and
+                   event_run.count()==1 and event_run.get_attribute("data-run-status")=="verified" and
+                   event_run.locator(".cl-player").inner_text()=="Krombi" and
+                   event_run.locator(".cl-placeholder-label").count()==0 and
+                   event_run.locator(".cl-rank-number").inner_text().strip()=="1" and
+                   event_run.locator(".cl-run-time a").inner_text().strip().startswith("01:29") and
+                   event_run.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/24_sKEqnCm0" and
+                   event_run.locator(".cl-run-version").inner_text()=="v1.6" and
+                   event_panel.locator(".cl-event-results .cl-empty-row").count()==0 and
+                   event_panel.locator(".cl-demo-disclaimer").count()==0,
+                   label+": "+lang+" Krombi is first verified Duality run with no placeholder label")
+            owner_duality=event_panel.locator(".cl-event-results .cl-rank-row").nth(1)
+            verify(owner_duality.locator(".cl-player").inner_text()=="Ag0n1st" and
+                   owner_duality.locator(".cl-rank-number").inner_text().strip()=="2" and
+                   owner_duality.locator(".cl-run-time a").inner_text().startswith("01:40") and
+                   owner_duality.locator(".cl-run-time a").get_attribute("href")=="https://www.youtube.com/watch?v=tiTpIto8FpE" and
+                   owner_duality.locator(".cl-operator-potential").all_inner_texts()==["P0","P0","P0","P5"],
+                   label+": "+lang+" owner Duality time 01:40 appears after Krombi")
+            verify([x.strip() for x in event_run.locator(".cl-operator-potential").all_text_contents()]==["P4","P3","P4","P2"] and
+                   [x.get_attribute("src") for x in event_run.locator(".cl-team-operator img").all()]==[
+                      "/images/endfield/operators/si/official-icon.webp",
+                      "/images/endfield/operators/arcane/official-icon.webp",
+                      "/images/endfield/operators/tangtang/official-icon.webp",
+                      "/images/endfield/operators/gilberta/official-icon.webp"] and
+                   event_run.locator(".cl-operator-potential.is-p5").count()==0 and
+                   event_run.locator(".cl-country-flag.cl-flag-de").count()==1 and
+                   event_run.locator(".cl-country-flag.cl-flag-de").get_attribute("aria-label")==("Deutschland" if lang=="de" else "Germany"),
+                   label+": "+lang+" real DE flag and Si P4 / Arcane P3 / Tangtang P4 / Gilberta P2 icons")
+            headings=page.evaluate("""() => ({
+              event:getComputedStyle(document.querySelector('.cl-event-head h2')).fontSize,
+              community:getComputedStyle(document.querySelector('.cl-community-head h1')).fontSize
+            })""")
+            verify(headings["event"]==headings["community"],
+                   label+": "+lang+" Event and Community title font sizes are equal")
+        else:
+            archive=event.locator("[data-event-archive]")
+            verify(archive.count()==1 and
+                   archive.locator(".cl-event-archive-count").inner_text().strip()=="2" and
+                   event.locator("[data-event-choice]").count()==0,
+                   label+": "+lang+" expired Duality and CC move into the archive")
+            archive.locator(":scope > summary").click()
+            verify(archive.evaluate("(el)=>el.open") and
+                   event.locator("[data-no-current-event]").count()==1,
+                   label+": "+lang+" archive opens with no current events")
+            archive.locator("[data-archive-select]").select_option("contingency-contract-v16")
+            cc_archived=archive.locator('[data-event-panel="contingency-contract-v16"][data-event-archived="true"]')
+            verify(cc_archived.is_visible() and
+                   cc_archived.locator('[data-cc-week-choice="2"]').get_attribute("aria-pressed")=="true" and
+                   cc_archived.locator('[data-cc-week-rows="2"] .cl-run-points').inner_text()=="54" and
+                   cc_archived.locator('[data-cc-week-rows="2"] .cl-player').inner_text()=="Ag0n1st",
+                   label+": "+lang+" archived CC defaults to 54-point Week 2")
+            cc_archived.locator('[data-cc-week-choice="1"]').click()
+            verify(cc_archived.locator('[data-cc-week-rows="1"] .cl-run-points').inner_text()=="48" and
+                   cc_archived.locator('[data-cc-week-rows="2"]').is_hidden(),
+                   label+": "+lang+" archived Week 1 permanently preserves Risk 48")
+            archive.locator("[data-archive-select]").select_option("duality")
+            duality_archive=archive.locator('[data-event-panel="duality"][data-event-archived="true"]')
+            verify(duality_archive.is_visible() and
+                   duality_archive.locator(".cl-rank-row").count()==2,
+                   label+": "+lang+" Duality's completed verified records remain archived")
+            archive.locator(":scope > summary").click()
+            verify(not archive.evaluate("(el)=>el.open"),
+                   label+": "+lang+" closed event archive is keyboard accessible")
+            check_overflow(page,label+" "+lang+" event archive")
         boss_cards=root.locator("[data-boss-choice]")
         boss_order=[b.get_attribute("data-boss-choice") for b in boss_cards.all()]
         verify(boss_order==["si","alleikhreos","nefarith","ruan-yi","marble-aggelomoirai","triaggelos","rhodagn"] and
@@ -1401,8 +1435,8 @@ def smoke_i18n(page, base_url, width):
         verify(root.locator("[data-boss-select]").input_value()=="si" and
                root.locator("[data-version-select]").input_value()=="v1.6" and
                root.locator(".cl-results-panel:not([hidden]) .cl-rank-row").count()==2 and
-               root.locator('[data-event-panel="duality"]').is_visible(),
-               label+": "+lang+" query and Duality event survive reload")
+               root.locator('[data-event-panel="duality"]').count()==1,
+               label+": "+lang+" query and Duality event data survive reload")
         boss_select=root.locator("[data-boss-select]")
         version_select=root.locator("[data-version-select]")
         for boss,version,time,video,potentials in [
