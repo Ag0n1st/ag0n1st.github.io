@@ -1,0 +1,52 @@
+name: Refresh Endfield v1.7 SKPORT data (one-off)
+
+on:
+  push:
+    branches: [feat/endfield-v17-skport-kay-argent-guides-20261129]
+    paths:
+      - .github/workflows/endfield-v17-refresh-once.yml
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 32
+    steps:
+      - name: Checkout v1.7 feature branch
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install site and ephemeral browser dependencies
+        run: |
+          npm ci
+          npm install --no-save playwright@1.56.0 sharp
+          npx playwright install --with-deps chromium
+      - name: Examine live Datafield character-profile values (read-only)
+        continue-on-error: true
+        run: node scripts/endfield/probe-v17-datafield.mjs
+      - name: Save previous source audit
+        run: cp src/data/endfield/catalog/operator-public-import-report.json /tmp/endfield-v17-original-report.json
+      - name: Refresh public official SKPORT Operators/Weapons/Gear/Item Files/Valuables and local images
+        run: node scripts/endfield/catalog-assets.mjs
+      - name: Discover Kay's actual official item ID and append the operator to the roster
+        run: node scripts/endfield/reconcile-v17-official.mjs prepare
+      - name: Import missing live official operator detail profiles and artwork
+        run: node scripts/endfield/import-public-skport-all.mjs
+      - name: Preserve prior report, build official artwork records and finalise roster
+        run: node scripts/endfield/reconcile-v17-official.mjs finalize
+      - name: Verify Endfield project asset budget
+        run: node scripts/endfield/check-budget.mjs
+      - name: Commit publicly validated assets and catalogue on current feature branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/endfield/catalog/items.json src/data/endfield/catalog/operator-official-artwork.json src/data/endfield/catalog/operator-public-import-report.json src/data/endfield/endfieldle-roster.json src/data/endfield/operators/argent-flow.json src/data/endfield/operators/argent-flow.extra.json src/data/endfield/operators/kay.json src/data/endfield/operators/kay.extra.json public/images/endfield
+          git diff --cached --stat
+          git diff --cached --quiet || git commit -m "data: official SKPORT v1.7 operator, equipment, item-file and image refresh [skip ci]"
+          git push origin HEAD:feat/endfield-v17-skport-kay-argent-guides-20261129
