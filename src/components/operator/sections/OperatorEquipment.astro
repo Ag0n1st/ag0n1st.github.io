@@ -2,7 +2,7 @@
 import type { OperatorGuideModel } from "../../../lib/endfield/operatorGuideModel";
 import ItemIcon from "../../endfield/ItemIcon.astro";
 import MaterialCosts from "../../endfield/MaterialCosts.astro";
-import {resolveOfficialItem} from "../../../lib/endfield/itemCatalog";
+import {getProvisionalGear,resolveOfficialItem} from "../../../lib/endfield/itemCatalog";
 import {getOfficialGear} from "../../../lib/endfield/equipmentDetails";
 import {getGearBlueprintResearch} from "../../../lib/endfield/gearBlueprintResearch";
 import storyAreaRegistry from "../../../data/endfield/progression/story-areas.json";
@@ -16,7 +16,7 @@ const { guide, missing, roleLabels, stageLabels, builds, preview, trItemName } =
 const officialBuilds=builds.map(build=>{
  const parts=build.items.map(reference=>{
    const catalog=resolveOfficialItem(reference,"Gear");
-   return {reference,catalog,detail:catalog?getOfficialGear(catalog.id):undefined,blueprint:catalog?getGearBlueprintResearch(catalog.id):null};
+   return {reference,catalog,provisional:getProvisionalGear(reference),detail:catalog?getOfficialGear(catalog.id):undefined,blueprint:catalog?getGearBlueprintResearch(catalog.id):null};
  });
  const requirements=getBuildRequirements(parts.map(part=>part.detail),{
    availableFromLevel:build.availableFromLevel,
@@ -40,6 +40,7 @@ import { guideText } from "../../../lib/i18n/guideUi";
 ---
 <section class="op-section" id="ausruestung">
         <h2>{translateUi("Ausrüstung")}</h2>
+        {officialBuilds.some(b=>b.parts.some(p=>p.provisional)) && <p class="op-notice" data-provisional-gear>{model.lang==="en"?"Provisional gear: community stats are available now; official SKPORT values, recipes and unlocks remain subject to verification.":"Vorläufige Ausrüstung: Community-Werte sind bereits verfügbar; offizielle SKPORT-Werte, Rezepte und Freischaltungen stehen unter Vorbehalt."}</p>}
         {metaBuilds.length>0 && <div class="op-divided" aria-labelledby="op-meta-builds-title">
           <h3 id="op-meta-builds-title">{translateUi("Meta Builds")}</h3>
           <div class="op-meta-build-grid">
@@ -48,6 +49,7 @@ import { guideText } from "../../../lib/i18n/guideUi";
                 <h4>{build.title}</h4>
                 <div class="op-meta-build-tags">
                   {build.metaTag && <span class:list={{"op-chip":true,"is-pink":build.metaTag==="max-dmg","is-accent":build.metaTag==="balanced","is-early":build.metaTag==="early-access"}}>{build.metaTag==="max-dmg"?"Max. DMG":build.metaTag==="max-buffs"?"Max. Buffs":build.metaTag==="early-access"?"Early Access":"Balanced"}</span>}
+                  {build.parts.some(p=>p.provisional)&&<span class="op-chip">{model.lang==="en"?"Provisional":"Vorläufig"}</span>}
                   {build.availableFromLevel && <span class="op-chip">Level {build.availableFromLevel}</span>}
                 </div>
               </div>
@@ -224,7 +226,7 @@ import { guideText } from "../../../lib/i18n/guideUi";
         <thead><tr>{table.columns.map(value=><th>{value}</th>)}</tr></thead>
         <tbody>{table.rows.map(row=><tr>{row.cells.map(v=><td>{v}</td>)}</tr>)}</tbody></table>)}
     </details>}
-  </> : <span class="op-muted">{translateUi("Offizielle Werte noch nicht vollständig verfügbar")}</span>}</td>
+  </> : part.provisional ? <><div class="op-muted">{model.lang==="en"?"Provisional · Level 70":"Vorläufig · Level 70"}</div>{part.provisional.rows.map(row=><div>{row[model.lang]}: {row.values[0]}</div>)}<div class="op-muted">{model.lang==="en"?part.provisional.setNoteEn:part.provisional.setNoteDe}</div></> : <span class="op-muted">{translateUi("Offizielle Werte noch nicht vollständig verfügbar")}</span>}</td>
   <td>{part.detail?.standardRecipe?.materials?.length ?
     <MaterialCosts items={part.detail.standardRecipe.materials} lang={model.lang} /> :
     <span class="op-muted">{part.detail?.recipeStatus==="needs-review"?(model.lang==="en"?"Recipe Needs Verification":"Rezept muss geprüft werden"):(model.lang==="en"?"Standard Recipe Not Documented":"Standardrezept nicht dokumentiert")}</span>}

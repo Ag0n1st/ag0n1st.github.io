@@ -22,7 +22,7 @@ test("all 36 operator identities match the official catalogue and locally availa
   for(const field of ["icon","portrait"])assert.ok(existsSync("public"+row.assets[field]),row.name+" missing "+field);
   if(row.assets.banner)assert.ok(existsSync("public"+row.assets.banner),row.name+" missing banner");
  }
- assert.equal(roster.operators.filter(x=>x.assets.banner).length,33);
+ assert.equal(roster.operators.filter(x=>x.assets.banner).length,35);
  assert.equal(roster.operators.filter(x=>x.assets.splash).length,35);
  assert.deepEqual(roster.operators.filter(x=>x.assets.splash).map(x=>x.id).sort(),roster.operators.filter(x=>x.id!=="mimino").map(x=>x.id).sort());
  for(const row of roster.operators)if(row.assets.splash){

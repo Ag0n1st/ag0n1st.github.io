@@ -89,7 +89,12 @@ test("both new operator guides provide nine complete sections and bilingual sour
  const flow=read("src/content/operator-guides/argent-flow.md");
  for(const id of ["1996","1995","1032","93"])assert.ok(kay.includes('weaponId: "'+id+'"'));
  for(const id of ["1283","1282","48"])assert.ok(flow.includes('weaponId: "'+id+'"'));
- assert.ok(kay.includes("builds: []"),"v1.7 Gear missing; no invented four-piece build");
+ assert.ok(kay.includes("v17-frontiers-hvy-steel-plate"),"provisional gear uses distinct slug identities");
+ const provisional=json("src/data/endfield/catalog/v17-provisional-gear.json");
+ assert.equal(provisional.items.length,3);
+ assert.ok(provisional.items.every(x=>x.officialNumericId===null&&x.identityStatus==="official-numeric-id-unverified"&&x.rows.length>0));
+ assert.ok(!provisional.items.some(x=>byId.has(x.id)));
+ assert.equal(en.kay.equipment.builds.length,4);
  assert.ok(flow.includes('items: ["1389", "1390", "338", "365"]'),"confirmed Pulser Labs setup");
  assert.equal((flow.match(/sourcePageType: character-profile/g)||[]).length,2);
  assert.equal((kay.match(/sourcePageType: character-profile/g)||[]).length,1);

@@ -15,12 +15,6 @@
       "sha256": "166cfd69880b2c478748232862de7dc9d2cf4d4d43777f7291505c91f21a709e"
     },
     {
-      "operator": "Argent Flow",
-      "slug": "argent-flow",
-      "source": "https://endfield.wiki.gg/wiki/Special:Redirect/file/Argent_Flow_Banner.png",
-      "status": "HTTP 404"
-    },
-    {
       "operator": "Endministrator (Female)",
       "slug": "endministrator-female",
       "variant": "wiki-infobox-header",
@@ -365,6 +359,40 @@
       "status": "already-present",
       "bytes": 47414,
       "sha256": "1cf74c45f16f7523cc9c3e7b1f380734f885f96bf2b91c122f1931e06a9005fa"
+    },
+    {
+      "operator": "Kay",
+      "slug": "kay",
+      "variant": "wiki-infobox-header",
+      "path": "/images/endfield/operators/kay/banner.webp",
+      "source": "https://endfield.wiki.gg/wiki/Special:Redirect/file/Kay_Banner.png",
+      "status": "cached",
+      "size": [
+        900,
+        352
+      ],
+      "bytes": 101632,
+      "sha256": "4722aa52733d6c5453878c84d664db9da5651f35496086e3d6de09e2731740c8",
+      "userUploadSha256": "763dcc5e3d3a6382930077923f486e905c63addecb0acf9b8ce26c37418cf4c6",
+      "perceptualDistance": 0,
+      "note": "Public copy visually matched against supplied reference; not a byte-identical upload."
+    },
+    {
+      "operator": "Argent Flow",
+      "slug": "argent-flow",
+      "variant": "wiki-infobox-header",
+      "path": "/images/endfield/operators/argent-flow/banner.webp",
+      "source": "https://endfield.wiki.gg/wiki/Special:Redirect/file/Argent_Flow_Banner.png",
+      "status": "cached",
+      "size": [
+        900,
+        352
+      ],
+      "bytes": 105112,
+      "sha256": "54deeebb9cbd2f50d8769aa253af51494d26131be0bb682c6a8b8487e2c7f4a4",
+      "userUploadSha256": "d99661a2350a3b7101cb9f02cd9daefaf64da315db7da05b5c88b11b99bdb750",
+      "perceptualDistance": 0,
+      "note": "Public copy visually matched against supplied reference; not a byte-identical upload."
     }
   ]
 }

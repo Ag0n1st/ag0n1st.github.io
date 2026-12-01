@@ -1,5 +1,5 @@
 ---
-import {getEndfieldItem} from "../../lib/endfield/itemCatalog";
+import {getProvisionalGear,getEndfieldItem} from "../../lib/endfield/itemCatalog";
 import {getOfficialGear,getOfficialWeapon} from "../../lib/endfield/equipmentDetails";
 import verifiedReleaseAliases from "../../data/endfield/catalog/v16-official-gear-aliases.json";
 import {gameItemName} from "../../lib/endfield/terminology";
@@ -8,6 +8,7 @@ import MaterialCosts from "./MaterialCosts.astro";
 interface Props {id:string;lang?:"de"|"en"}
 const {id,lang="de"}=Astro.props;
 const catalog=getEndfieldItem(id);
+const provisional=getProvisionalGear(id);
 // Resolve only the preview's official detail data; do not alter build
 // requirements, author-approved ratings, guide artwork or blueprints.
 const legacyMatch=verifiedReleaseAliases.aliases[id as keyof typeof verifiedReleaseAliases.aliases];
@@ -34,7 +35,7 @@ const isVerified=(gear??weapon)?.status==="verified";
     {catalog?.iconPath && <img src={catalog.iconPath} alt="" width="44" height="44" loading="lazy" decoding="async" />}
     <div>
       <strong>{name}</strong>
-      <small>{gear?l("Ausrüstung","Gear"):l("Waffe","Weapon")}{gear?.level?" · Lv. "+gear.level:""}{weapon?.weaponType?" · "+weapon.weaponType:""}</small>
+      <small>{gear||provisional?l("Ausrüstung","Gear"):l("Waffe","Weapon")}{gear?.level||provisional?.level?" · Lv. "+(gear?.level??provisional?.level):""}{weapon?.weaponType?" · "+weapon.weaponType:""}</small>
     </div>
     <span class="op-item-detail-close-hint">{l("Esc: schließen","Esc: close")}</span>
   </header>
@@ -97,6 +98,12 @@ const isVerified=(gear??weapon)?.status==="verified";
       </section>}
     </>}
     <p class="op-item-detail-source">{l("Quelle: SKPORT-Wiki · Datenstand","Source: SKPORT Wiki · snapshot")} {(gear??weapon)?.source.snapshot}</p>
+  </> : provisional ? <>
+    <p class="op-item-detail-copy"><strong>{l("Vorläufige Community-Werte","Provisional community stats")}</strong> · {l("Unter Vorbehalt bis zum offiziellen SKPORT-Abgleich.","Subject to official SKPORT verification.")}</p>
+    <div class="op-item-detail-facts"><span>{provisional.slot}</span>{provisional.gearSet&&<span>{provisional.gearSet}</span>}</div>
+    <div class="op-item-detail-table-scroll"><table><thead><tr><th>{l("Attribut","Attribute")}</th>{[0,1,2,3].map(n=><th>{n}</th>)}</tr></thead><tbody>{provisional.rows.map(row=><tr><th>{row[lang]}</th>{row.values.map(v=><td>{v}</td>)}</tr>)}</tbody></table></div>
+    {provisional.setNoteEn&&<p class="op-item-detail-copy">{lang==="en"?provisional.setNoteEn:provisional.setNoteDe}</p>}
+    <p class="op-item-detail-source">{l("Quelle: Community-Wiki · Rezepte und Freischaltungen nicht offiziell bestätigt.","Source: community wiki · recipes and unlocks not officially verified.")}</p>
   </> :
   <p class="op-item-detail-empty">{l("Für dieses Item liegen noch keine vollständig geprüften offiziellen SKPORT-Detailwerte, Veredelungs- oder Herstellungsdaten vor. Nicht bestätigte Werte werden nicht angezeigt.","Fully verified official SKPORT details, refinement or crafting data are not yet available for this item. Unverified values are not displayed.")}</p>}
 </article>

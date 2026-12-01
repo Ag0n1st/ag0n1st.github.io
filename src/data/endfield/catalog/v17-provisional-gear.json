@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "version": "1.7",
+  "source": {
+    "provider": "Endfield Talos Wiki (community)",
+    "snapshot": "2026-11-29",
+    "verification": "provisional; official SKPORT numeric IDs, recipes and unlocks not verified",
+    "datafield": "https://datafield.cc/characters/kay (profile did not render during verification)"
+  },
+  "items": [
+    {
+      "id": "v17-frontiers-hvy-steel-plate",
+      "name": "Frontiers HVY Steel Plate",
+      "categories": [
+        "Gear"
+      ],
+      "slot": "Armor",
+      "gearSet": "Frontiers",
+      "level": 70,
+      "internalId": "item_equip_t4_suit_atb01_body_06",
+      "iconPath": null,
+      "cacheStatus": "pending",
+      "coverUrl": null,
+      "sourcePage": "https://endfield.wiki.gg/wiki/Frontiers_HVY_Steel_Plate",
+      "officialNumericId": null,
+      "identityStatus": "official-numeric-id-unverified",
+      "rows": [
+        {
+          "en": "Defense",
+          "de": "Verteidigung",
+          "values": [
+            "+56",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "en": "Agility",
+          "de": "Beweglichkeit",
+          "values": [
+            "+87",
+            "+95",
+            "+104",
+            "+113"
+          ]
+        },
+        {
+          "en": "Strength",
+          "de": "Stärke",
+          "values": [
+            "+58",
+            "+63",
+            "+69",
+            "+75"
+          ]
+        },
+        {
+          "en": "Ultimate Gain Efficiency",
+          "de": "Ultimate-Energiegewinn",
+          "values": [
+            "+12.3%",
+            "+13.6%",
+            "+14.8%",
+            "+16.0%"
+          ]
+        }
+      ],
+      "setNoteDe": "3 Teile: Combo-Abklingzeit −15 %, nach FP-Rückgewinnung durch eine Fertigkeit Team-SDN +16 %. Dauer noch abzugleichen.",
+      "setNoteEn": "3 pieces: Combo cooldown −15%; recovering SP with a skill grants team DMG +16%. Duration pending verification."
+    },
+    {
+      "id": "v17-frontiers-hvy-gauntlets",
+      "name": "Frontiers HVY Gauntlets",
+      "categories": [
+        "Gear"
+      ],
+      "slot": "Gloves",
+      "gearSet": "Frontiers",
+      "level": 70,
+      "internalId": "item_equip_t4_suit_atb01_hand_04",
+      "iconPath": null,
+      "cacheStatus": "pending",
+      "coverUrl": null,
+      "sourcePage": "https://endfield.wiki.gg/wiki/Frontiers_HVY_Gauntlets",
+      "officialNumericId": null,
+      "identityStatus": "official-numeric-id-unverified",
+      "rows": [
+        {
+          "en": "Defense",
+          "de": "Verteidigung",
+          "values": [
+            "+42",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "en": "Agility",
+          "de": "Beweglichkeit",
+          "values": [
+            "+65",
+            "+71",
+            "+78",
+            "+84"
+          ]
+        },
+        {
+          "en": "Strength",
+          "de": "Stärke",
+          "values": [
+            "+43",
+            "+47",
+            "+51",
+            "+55"
+          ]
+        },
+        {
+          "en": "Ultimate Gain Efficiency",
+          "de": "Ultimate-Energiegewinn",
+          "values": [
+            "+20.5%",
+            "+22.6%",
+            "+24.6%",
+            "+26.7%"
+          ]
+        }
+      ],
+      "setNoteDe": "3 Teile: Combo-Abklingzeit −15 %, nach FP-Rückgewinnung durch eine Fertigkeit Team-SDN +16 %. Dauer noch abzugleichen.",
+      "setNoteEn": "3 pieces: Combo cooldown −15%; recovering SP with a skill grants team DMG +16%. Duration pending verification."
+    },
+    {
+      "id": "v17-frontiers-composite-rha",
+      "name": "Frontiers Composite RHA",
+      "categories": [
+        "Gear"
+      ],
+      "slot": "Kit",
+      "gearSet": "Frontiers",
+      "level": 70,
+      "internalId": "item_equip_t4_suit_atb01_edc_07",
+      "iconPath": null,
+      "cacheStatus": "pending",
+      "coverUrl": null,
+      "sourcePage": "https://endfield.wiki.gg/wiki/Frontiers_Composite_RHA",
+      "officialNumericId": null,
+      "identityStatus": "official-numeric-id-unverified",
+      "rows": [
+        {
+          "en": "Defense",
+          "de": "Verteidigung",
+          "values": [
+            "+21",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "en": "Agility",
+          "de": "Beweglichkeit",
+          "values": [
+            "+32",
+            "+35",
+            "+38",
+            "+41"
+          ]
+        },
+        {
+          "en": "Strength",
+          "de": "Stärke",
+          "values": [
+            "+21",
+            "+23",
+            "+25",
+            "+27"
+          ]
+        },
+        {
+          "en": "Secondary Attribute",
+          "de": "Sekundärattribut",
+          "values": [
+            "+20.7%",
+            "+22.8%",
+            "+24.8%",
+            "+26.9%"
+          ]
+        }
+      ],
+      "setNoteDe": "3 Teile: Combo-Abklingzeit −15 %, nach FP-Rückgewinnung durch eine Fertigkeit Team-SDN +16 %. Dauer noch abzugleichen.",
+      "setNoteEn": "3 pieces: Combo cooldown −15%; recovering SP with a skill grants team DMG +16%. Duration pending verification."
+    }
+  ]
+}

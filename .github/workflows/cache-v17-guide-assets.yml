@@ -1,0 +1,31 @@
+name: Cache v1.7 provisional gear and matching banners
+on:
+  push:
+    branches: [feat/kay-minghe-corrections-v17-gear]
+    paths: [".github/workflows/cache-v17-guide-assets.yml"]
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow
+      - run: python scripts/endfield/cache-v17-guide-assets.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/endfield/check-budget.mjs
+      - name: Commit bounded, sourced assets
+        run: |
+          git add src/data/endfield/catalog/v17-provisional-gear.json src/data/endfield/catalog/v17-guide-asset-report.json src/data/endfield/catalog/operator-artwork-sources.json src/data/endfield/endfieldle-roster.json
+          git add public/images/endfield/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cache verified public artwork candidates for Kay and Argent Flow"
+          git push origin HEAD:feat/kay-minghe-corrections-v17-gear

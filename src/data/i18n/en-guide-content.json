@@ -2501,20 +2501,20 @@
           "Crush"
         ],
         "strengths": [
-          "Up to 3,960% ATK as an Electric Sunderization explosion at twelve stacks with maximum talent.",
+          "Up to 3,960% Electric DMG through Sunderization at twelve stacks with maximum talent.",
           "Unique 1.2× Crush multiplier and Electrification benefiting all damage types.",
           "45 team-wide Arts Intensity; powerful synergies with Physical and Electric teams.",
           "Strong accessible teams with Antal, Perlica, Arclight or Endministrator."
         ],
         "weaknesses": [
-          "Burst dependence and demanding Infliction, buff and Crush timing.",
+          "Burst dependence and demanding Vulnerability stack, buff and Crush timing.",
           "Long Physical Basic Attack sequence and lengthy enhanced Battle Skill animation.",
           "A weaker Electrification can overwrite a stronger one; premature Crush consumes all Sunderization stacks.",
           "Early Ultimates in Physical teams may require additional energy gear."
         ],
         "ratings": {
-          "difficulty": 4,
-          "flexibility": 5
+          "difficulty": 5,
+          "flexibility": 3
         },
         "featuredBuildId": "electric-burst",
         "partners": [
@@ -2585,7 +2585,7 @@
             "evaluation": "White Night Nova offers valuable Arts Intensity and Arts DMG. Its post-Electrification buff only affects subsequent triggers. Especially strong at high rank; it may not be active for early Physical Crushes."
           }
         ],
-        "generalNotes": "Treat Datafield's Arts Main DPS and Phys Team models separately. Gaps are usually smaller in Physical teams because the Crush carry accounts for more damage. Eminent Repute can work situationally when Argent Flow consumes Vulnerability himself, but loses value as an enabler; no additional ranking without verified current comparison figures.",
+        "generalNotes": "Gaps are usually smaller in Physical teams because the Crush carry accounts for more damage. Eminent Repute can work situationally when Argent Flow consumes Vulnerability himself, but loses value as an enabler; no additional ranking without verified current comparison figures.",
         "comparisons": [
           {
             "title": "Arts Main DPS · Datafield",
@@ -2870,15 +2870,18 @@
           "Extra Nature Infliction can disrupt Cryo, Heat and Corrosion rotations."
         ],
         "ratings": {
-          "difficulty": 4,
-          "flexibility": 2
+          "difficulty": 1,
+          "flexibility": 1,
+          "accessibility": 1
         },
         "partners": [
           "typhoeus",
           "arcane",
           "gilberta",
           "liino"
-        ]
+        ],
+        "accessibilityNote": "The new Meta gear pieces require access to the new Wuling area.",
+        "featuredBuildId": "frontiers-energy"
       },
       "operatorKit": {
         "playstyle": "Kay begins combat with three weapons. Her Combo throws one and forces a Nature Burst. Nature Infliction or damage from any Arts Burst can trigger it, provided at least one weapon remains stocked. Salvaging a weapon gives Kay a stack for her Battle Skill and grants the team a separate damage buff.\n\nThese counters are independent: each buff stack lasts 15s, while the Battle Skill stacks remain until consumed. Three salvages at maximum talent provide 4.5% Arts DMG plus another 4.5% Nature DMG, totalling 9% for Nature damage.\n\nHer Battle Skill retrieves all thrown weapons, consumes stacks and forces Combustion at three stacks. Weapons collected manually beforehand count too.\n\nHer Ultimate supplies Nature Infliction and SP; snacks and waffles provide extra SP and healing but are not weapons. Plan Combo triggers around cooldowns rather than spamming Nature Infliction."
@@ -2944,7 +2947,7 @@
             "evaluation": "Chimeric Justice or Beacon of Duty are budget options when Energy Efficiency is the main concern. Team buffs are weaker; preserve Frontiers where possible."
           }
         ],
-        "generalNotes": "The Datafield weapon comparisons are a dated model snapshot, not a universal ranking. Raid Comet can be the better practical choice if Sweet Deal requires an additional skill or longer rotation. Official detailed tables for the new weapons are still missing.",
+        "generalNotes": "Raid Comet can be the better practical choice if Sweet Deal requires an additional skill or longer rotation. Official detailed tables for the new weapons are still missing.",
         "comparisons": [
           {
             "title": "Kay Support · Datafield",
@@ -2953,14 +2956,75 @@
         ]
       },
       "equipment": {
-        "builds": [],
+        "builds": [
+          {
+            "id": "frontiers-energy",
+            "title": "Frontiers · Ultimate energy",
+            "role": "support",
+            "meta": true,
+            "metaTag": "balanced",
+            "metaSummary": "High Ultimate Gain Efficiency while retaining Frontiers.",
+            "items": [
+              "v17-frontiers-hvy-steel-plate",
+              "v17-frontiers-hvy-gauntlets",
+              "v17-frontiers-composite-rha",
+              "1237"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "Default recommendation for reliable Ultimates and frequent Combos. Three Frontiers pieces plus Eternal Xiranite Heavy Slab."
+          },
+          {
+            "id": "frontiers-rift",
+            "title": "Frontiers · Rift Trekker",
+            "role": "support",
+            "meta": true,
+            "metaTag": "balanced",
+            "metaSummary": "Rift Trekker Silver Blade alternative for Ultimate energy.",
+            "items": [
+              "v17-frontiers-hvy-steel-plate",
+              "v17-frontiers-hvy-gauntlets",
+              "v17-frontiers-composite-rha",
+              "1384"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "Alternative from the transcripts. Silver Blade replaces the last kit while retaining three Frontiers pieces."
+          },
+          {
+            "id": "frontiers-damage",
+            "title": "Frontiers · personal damage",
+            "role": "support",
+            "meta": false,
+            "items": [
+              "310",
+              "v17-frontiers-hvy-gauntlets",
+              "v17-frontiers-composite-rha",
+              "1237"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "Armor T1 replaces Steel Plate if the Ultimate is already ready in time. Check energy requirements first."
+          },
+          {
+            "id": "frontiers-double-rha",
+            "title": "Frontiers · double RHA",
+            "role": "support",
+            "meta": false,
+            "items": [
+              "v17-frontiers-hvy-steel-plate",
+              "v17-frontiers-hvy-gauntlets",
+              "v17-frontiers-composite-rha",
+              "v17-frontiers-composite-rha"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "Another option for personal attributes, particularly with a prefilled Ultimate. Lower energy efficiency than an energy kit."
+          }
+        ],
         "progression": [
           {
             "stage": "endgame",
             "note": "Use three Frontiers pieces for frequent Combos, then add as much Ultimate Gain Efficiency as the rotation requires."
           }
         ],
-        "generalNotes": "Target build: Frontiers HVY Steel Plate, HVY Gauntlets, Composite RHA and Eternal Xiranite Heavy Slab. Strength and Agility suit Kay, but a timely Ultimate matters more than a little extra personal damage. Frontiers Analyzer is an alternative kit; Armor T1 can replace Steel Plate if energy is sufficient. New v1.7 pieces lack official catalogue IDs, so no build card uses substitute IDs.\n\nEnergy guidance for typical rotations: up to 76.1% from Frontiers gear, reaching 104.9% with Sweet Deal or 122.5% with Raid Comet (103.6% and 121.2% with another kit). With six Battle and six Combo Skills, Raid Comet can reach the crucial threshold; seven Combos or an extra Battle Skill may make Sweet Deal sufficient. SP returns and team rotation alter these thresholds. Prioritise reliable energy over small personal damage gains."
+        "generalNotes": "Target build: Frontiers HVY Steel Plate, HVY Gauntlets, Composite RHA and Eternal Xiranite Heavy Slab. Strength and Agility suit Kay, but a timely Ultimate matters more than a little extra personal damage. Frontiers Analyzer is an alternative kit; Armor T1 can replace Steel Plate if energy is sufficient. New v1.7 gear uses provisional community values. Stats and unlocks remain subject to official SKPORT verification.\n\nEnergy guidance for typical rotations: up to 76.1% from Frontiers gear, reaching 104.9% with Sweet Deal or 122.5% with Raid Comet (103.6% and 121.2% with another kit). With six Battle and six Combo Skills, Raid Comet can reach the crucial threshold; seven Combos or an extra Battle Skill may make Sweet Deal sufficient. SP returns and team rotation alter these thresholds. Prioritise reliable energy over small personal damage gains."
       },
       "potentials": {
         "entries": [
