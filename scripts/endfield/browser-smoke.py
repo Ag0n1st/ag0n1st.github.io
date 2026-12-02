@@ -845,11 +845,11 @@ def smoke_i18n(page, base_url, width):
                page.locator('a.endfield-nav-link[href="'+("/endfield/cheatsheets/" if lang=="de" else "/en/endfield/cheatsheets/")+'"] .nav-upcoming-wrench').count()==0,
                label+": "+lang+" completed Leaderboard and live Cheat Sheets have no wrench")
         check=page.locator("[data-version-countdown]").evaluate(
-            "(el)=>({utc:new Date(el.dataset.endsAt).toISOString(),local:el.dataset.endsLocal,hours:(Date.parse(el.dataset.endsAt)-Date.parse('2026-11-25T21:00:00Z'))/3600000})")
-        verify(check["utc"]=="2026-11-25T22:00:00.000Z" and
-               check["local"]=="2026-11-26T00:00:00+02:00" and check["hours"]==1 and
-               ("MESZ (UTC+2)" if lang=="de" else "CEST (UTC+2)") in page.locator(".countdown-ends").inner_text(),
-               label+": "+lang+" countdown deadline equals 00:00 at fixed UTC+2")
+            "(el)=>({utc:new Date(el.dataset.endsAt).toISOString(),local:el.dataset.endsLocal,hours:(Date.parse(el.dataset.endsAt)-Date.parse('2027-01-06T21:00:00Z'))/3600000})")
+        verify(check["utc"]=="2027-01-06T22:00:00.000Z" and
+               check["local"]=="2027-01-06T23:00:00+01:00" and check["hours"]==1 and
+               ("MEZ (UTC+1)" if lang=="de" else "CET (UTC+1)") in page.locator(".countdown-ends").inner_text(),
+               label+": "+lang+" countdown deadline equals 23:00 Berlin winter time")
     for lang,route in (("de","/endfield/speedruns/"),("en","/en/endfield/speedruns/")):
         page.goto(base_url+route)
         verify(page.locator("html").get_attribute("lang")==lang and

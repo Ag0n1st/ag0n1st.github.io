@@ -143,17 +143,20 @@ test("optional closed Gear Matrix lives after Build Finder, Si & Liino enabled, 
   assert.equal(binary.toString("ascii",8,12),"WEBP");
  }
 });
-test("26 November 2026 00:00 at fixed UTC+2 is 22:00Z, independent of Berlin winter time",()=>{
- assert.equal(CURRENT_VERSION.endsAt,"2026-11-26T00:00:00+02:00");
- assert.equal(CURRENT_VERSION.timeZone,"Etc/GMT-2");
- assert.equal(CURRENT_VERSION.displayZoneDe,"MESZ (UTC+2)");
- assert.equal(CURRENT_VERSION.displayZoneEn,"CEST (UTC+2)");
- assert.equal(CURRENT_VERSION.endsAtUtc,"2026-11-25T22:00:00.000Z");
- assert.equal(CURRENT_VERSION.endTimestamp,Date.UTC(2026,10,25,22));
- assert.equal((CURRENT_VERSION.endTimestamp-Date.parse("2026-11-25T21:00:00Z"))/3600000,1);
- assert.equal((CURRENT_VERSION.endTimestamp-Date.parse("2026-11-25T22:00:00Z"))/3600000,0);
+test("6 January 2027 23:00 Berlin winter time is 22:00Z",()=>{
+ assert.equal(CURRENT_VERSION.version,"1.7");
+ assert.equal(CURRENT_VERSION.status,"estimated");
+ assert.equal(CURRENT_VERSION.endTimestamp-Date.parse("2026-12-02T12:09:00+01:00"),(35*1440+10*60+51)*60000);
+ assert.equal(CURRENT_VERSION.endsAt,"2027-01-06T23:00:00+01:00");
+ assert.equal(CURRENT_VERSION.timeZone,"Europe/Berlin");
+ assert.equal(CURRENT_VERSION.displayZoneDe,"MEZ (UTC+1)");
+ assert.equal(CURRENT_VERSION.displayZoneEn,"CET (UTC+1)");
+ assert.equal(CURRENT_VERSION.endsAtUtc,"2027-01-06T22:00:00.000Z");
+ assert.equal(CURRENT_VERSION.endTimestamp,Date.UTC(2027,0,6,22));
+ assert.equal((CURRENT_VERSION.endTimestamp-Date.parse("2027-01-06T21:00:00Z"))/3600000,1);
+ assert.equal((CURRENT_VERSION.endTimestamp-Date.parse("2027-01-06T22:00:00Z"))/3600000,0);
  assert.throws(()=>parseVersionCountdownMarkdown(read("src/data/endfield/version-countdown.md")
-     .replace("2026-11-26T00:00:00+02:00","2026-11-26T00:00:00+01:00")),/offset does not match/);
+     .replace("2027-01-06T23:00:00+01:00","2027-01-06T23:00:00+02:00")),/offset does not match/);
  const timer=read("src/components/endfield/VersionCountdown.astro");
  assert.match(timer,/data-ends-at=\{patch\.endsAtUtc\}/);
  assert.match(timer,/data-ends-local=\{patch\.endsAt\}/);
