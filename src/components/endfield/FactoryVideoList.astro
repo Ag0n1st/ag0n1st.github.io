@@ -1,0 +1,26 @@
+---
+import FactoryVideo from "./FactoryVideo.astro";
+import data from "../../data/endfield/factory-guides.json";
+interface Props {lang:"de"|"en";kind:"factory"|"defense"}
+const {lang,kind}=Astro.props;
+const en=lang==="en";const l=(de:string,eng:string)=>en?eng:de;
+const videos=[...data[kind]].reverse();
+const outposts=[...new Set(data.defense.map(v=>v.outpost))];
+let initialCount=0;
+---
+<div class="factory-video-list" data-factory-list={kind}>
+  <div class="factory-list-controls">
+    <div class="factory-region-buttons" role="group" aria-label={l("Region auswählen","Choose region")}>
+      {data.regions.map(region=><button type="button" data-region-choice={region.id} aria-pressed={region.id==="wuling"?"true":"false"}>{en?region.en:region.de}</button>)}
+    </div>
+    <label class="factory-select">{l("Sortierung","Sort order")}<select data-factory-sort><option value="newest">{l("Neueste zuerst","Newest first")}</option><option value="oldest">{l("Chronologischer Aufbau","Chronological order")}</option></select></label>
+    {kind==="defense"&&<label class="factory-select">{l("Außenposten / Gebiet","Outpost / area")}<select data-factory-outpost><option value="all">{l("Alle","All")}</option>{outposts.map(outpost=><option value={outpost} data-outpost-region={data.defense.find(v=>v.outpost===outpost)?.region} hidden={data.defense.find(v=>v.outpost===outpost)?.region!=="wuling"}>{outpost}</option>)}</select></label>}
+    {kind==="defense"&&<label class="factory-select">{l("Risikostufe","Risk level")}<select data-factory-level><option value="all">{l("Alle","All")}</option><option value="3">Lv. 3</option><option value="4">Lv. 4</option></select></label>}
+  </div>
+  <div class="factory-video-grid" data-factory-grid>
+    {videos.map((video,index)=><FactoryVideo video={video} lang={lang} list={true} region={video.region} outpost={video.outpost} level={video.level} order={videos.length-index} hidden={video.region!=="wuling"||++initialCount>3}/>)}
+  </div>
+  <p data-factory-empty hidden>{l("Für diese Auswahl sind keine Videos hinterlegt.","No videos are available for this selection.")}</p>
+  <button class="factory-more" type="button" data-factory-more aria-expanded="false" data-more-label={l("Mehr anzeigen","Show more")} data-less-label={l("Weniger anzeigen","Show less")}>{l("Mehr anzeigen","Show more")}</button>
+  <a class="factory-playlist-link" href={data.playlists[kind]} target="_blank" rel="noopener noreferrer">{l("Vollständige Playlist auf YouTube","Full playlist on YouTube")} ↗</a>
+</div>

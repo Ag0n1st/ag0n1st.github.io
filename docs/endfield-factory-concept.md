@@ -1,6 +1,6 @@
 # Arknights: Endfield – Fabrikbereich: Recherchearchiv und Konzeptstand
 
-> **Stand: 17.10.2026 · Status: KONZEPT ARCHIVIERT / ARBEIT PAUSIERT.**
+> **Historischer Stand: 17.10.2026 · Status: ARCHIV. Aktuelle Freigabe und Implementierungsumfang siehe ROADMAP.md §18.102 (06.12.2026).**
 >
 > **Verbindliche Entscheidung des Website-Betreibers:** Die Fabrik der Website wird **primär als geführter, spielstandsabhängiger Fortschritts-Guide** aufgebaut. Eine Blueprint-Bibliothek ist **Teil dieses Lern-/Fortschrittsweges und optionaler Schnellzugriff**, nicht die primäre Seitenlogik.
 >

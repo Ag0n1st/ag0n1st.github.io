@@ -1,0 +1,346 @@
+{
+  "regions": [
+    {
+      "id": "wuling",
+      "de": "Wuling",
+      "en": "Wuling"
+    },
+    {
+      "id": "valley",
+      "de": "Tal IV",
+      "en": "Valley IV"
+    },
+    {
+      "id": "all",
+      "de": "Alle",
+      "en": "All"
+    }
+  ],
+  "featured": {
+    "id": "1Keakjnyx6A",
+    "region": "wuling",
+    "de": "Wuling v1.7 – Die Fabrik muss wachsen!",
+    "en": "Wuling v1.7 – Factory upgrade",
+    "descriptionDe": "Meine Herangehensweise an den Fabrikausbau im Livestream.",
+    "descriptionEn": "My approach to factory upgrades, demonstrated live.",
+    "version": "1.7",
+    "outpost": "",
+    "level": null
+  },
+  "blueprintTutorial": {
+    "id": "k66ZhUwUIaM",
+    "region": "all",
+    "de": "Blueprints richtig verwenden",
+    "en": "How to use a blueprint",
+    "descriptionDe": "Grundlagen zum Importieren und Verwenden von Blueprints.",
+    "descriptionEn": "Learn how to import and use blueprints.",
+    "version": "",
+    "outpost": "",
+    "level": null
+  },
+  "factory": [
+    {
+      "id": "lPuI134JMJo",
+      "region": "valley",
+      "de": "Tal IV – Komplettausbau",
+      "en": "Valley IV – Complete factory",
+      "descriptionDe": "Grundlayout für eine auf Stock-Einnahmen ausgerichtete Fabrik in Tal IV.",
+      "descriptionEn": "A Valley IV factory layout focused on stock income.",
+      "version": "",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "JEc3xgDUOX8",
+      "region": "wuling",
+      "de": "Wuling v1.0 – Grundlagen",
+      "en": "Wuling v1.0 – Foundations",
+      "descriptionDe": "Erster Schritt für die aufeinander aufbauenden Wuling-Layouts.",
+      "descriptionEn": "First step in the Wuling layout progression.",
+      "version": "1.0",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "N2jNg4RQgyc",
+      "region": "wuling",
+      "de": "Wuling v1.1 – Fabrikausbau",
+      "en": "Wuling v1.1 – Factory upgrade",
+      "descriptionDe": "Fortsetzung des bisherigen Layouts.",
+      "descriptionEn": "Continue from the previous layout.",
+      "version": "1.1",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "p1SfON3vjP4",
+      "region": "wuling",
+      "de": "Wuling v1.2 – Fabrikausbau",
+      "en": "Wuling v1.2 – Factory upgrade",
+      "descriptionDe": "Ausbau für Version 1.2.",
+      "descriptionEn": "Upgrade for version 1.2.",
+      "version": "1.2",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "J-_uyiixxTE",
+      "region": "wuling",
+      "de": "Wuling v1.2.1 – Erweiterung",
+      "en": "Wuling v1.2.1 – Expansion",
+      "descriptionDe": "Zwischenstufe des Fabrikausbaus.",
+      "descriptionEn": "Intermediate factory expansion.",
+      "version": "1.2.1",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "MYPkDnEYJXY",
+      "region": "wuling",
+      "de": "Wuling v1.2.2 – Erweiterung",
+      "en": "Wuling v1.2.2 – Expansion",
+      "descriptionDe": "Nächster Ausbauschritt vor v1.3.",
+      "descriptionEn": "Next upgrade before v1.3.",
+      "version": "1.2.2",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "l8WqdPCxl6s",
+      "region": "wuling",
+      "de": "Wuling v1.3 – Fabrikausbau",
+      "en": "Wuling v1.3 – Factory upgrade",
+      "descriptionDe": "Weiterführung der bestehenden Wuling-Fabrik.",
+      "descriptionEn": "Continue upgrading the Wuling factory.",
+      "version": "1.3",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "qKnptxgNXK8",
+      "region": "wuling",
+      "de": "Wuling v1.4 – Übergangslösung",
+      "en": "Wuling v1.4 – Temporary layout",
+      "descriptionDe": "Vorläufiger Ausbau für v1.4; späteren Hauptguide beachten.",
+      "descriptionEn": "Temporary v1.4 layout; see the subsequent main guide.",
+      "version": "1.4",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "XIoGaKXzsE8",
+      "region": "wuling",
+      "de": "Nord-Wuling – Spezialmission",
+      "en": "North Wuling – Special mission",
+      "descriptionDe": "Guide zur Fissure-Filling-Mission; im v1.4-Hauptguide verlinkt.",
+      "descriptionEn": "Fissure-filling quest guide linked from the v1.4 main guide.",
+      "version": "",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "gjTML8FO460",
+      "region": "wuling",
+      "de": "Wuling v1.4 – Komplettausbau",
+      "en": "Wuling v1.4 – Mega base",
+      "descriptionDe": "Hauptlayout; ergänzenden Overflow Protector und Korrekturen in der Videobeschreibung beachten.",
+      "descriptionEn": "Main layout; see the additional overflow protector and corrections in the video description.",
+      "version": "1.4",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "4DIWn-yFb4E",
+      "region": "wuling",
+      "de": "Overflow Protector v1.0",
+      "en": "Overflow Protector v1.0",
+      "descriptionDe": "Ergänzung gegen Überfüllung; angepinnte Korrekturen beachten.",
+      "descriptionEn": "Overflow protection add-on; check pinned corrections.",
+      "version": "",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "hyJj7IRVpiA",
+      "region": "wuling",
+      "de": "Wuling v1.5 – Komplettausbau",
+      "en": "Wuling v1.5 – Mega base",
+      "descriptionDe": "Ausbau auf Basis des v1.4-Layouts; Overflow Protector beachten.",
+      "descriptionEn": "Upgrade from the v1.4 layout; check overflow protection.",
+      "version": "1.5",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "osxWLaCAC04",
+      "region": "wuling",
+      "de": "Overflow Protector v2.0",
+      "en": "Overflow Protector v2.0",
+      "descriptionDe": "Aktualisierte Version der Überlaufsicherung (keine Spielversion).",
+      "descriptionEn": "Updated overflow protection (not a game version).",
+      "version": "",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "MuJ17zgjTb8",
+      "region": "wuling",
+      "de": "Wuling v1.6 – Auto-Farm",
+      "en": "Wuling v1.6 – Auto-farm",
+      "descriptionDe": "Anbau-Layout für die Versorgung des Yuanyuan Inn.",
+      "descriptionEn": "Crop layout to supply the Yuanyuan Inn.",
+      "version": "1.6",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "UUl_G2dXtKY",
+      "region": "wuling",
+      "de": "Wuling v1.6 – Yuanyuan Inn",
+      "en": "Wuling v1.6 – Yuanyuan Inn",
+      "descriptionDe": "Blueprints zur Verarbeitung der für das Gasthaus benötigten Produkte.",
+      "descriptionEn": "Blueprints for processing products needed by the inn.",
+      "version": "1.6",
+      "outpost": "",
+      "level": null
+    },
+    {
+      "id": "ZnroBIjITFE",
+      "region": "wuling",
+      "de": "Wuling v1.7 – Exclusion Zone",
+      "en": "Wuling v1.7 – Exclusion Zone",
+      "descriptionDe": "Blueprints für den Wiederaufbau der Exclusion Zone.",
+      "descriptionEn": "Blueprints for rebuilding the Exclusion Zone.",
+      "version": "1.7",
+      "outpost": "",
+      "level": null
+    }
+  ],
+  "defense": [
+    {
+      "id": "OIaqa3tGf9M",
+      "region": "valley",
+      "de": "Valley Pass",
+      "en": "Valley Pass",
+      "descriptionDe": "Verteidigungsaufbau am Valley Pass.",
+      "descriptionEn": "Defense layout at Valley Pass.",
+      "version": "",
+      "outpost": "Valley Pass",
+      "level": null
+    },
+    {
+      "id": "mL83hEs7AwU",
+      "region": "valley",
+      "de": "Originium Science Park",
+      "en": "Originium Science Park",
+      "descriptionDe": "Verteidigungsaufbau im Originium Science Park.",
+      "descriptionEn": "Defense layout in Originium Science Park.",
+      "version": "",
+      "outpost": "Originium Science Park",
+      "level": null
+    },
+    {
+      "id": "KHersBMu7Jo",
+      "region": "wuling",
+      "de": "Jingyu Valley",
+      "en": "Jingyu Valley",
+      "descriptionDe": "Grundlegender Verteidigungsaufbau für Jingyu Valley.",
+      "descriptionEn": "Base defense layout for Jingyu Valley.",
+      "version": "",
+      "outpost": "Jingyu Valley",
+      "level": null
+    },
+    {
+      "id": "a2DjbQ1_P9A",
+      "region": "wuling",
+      "de": "Jingyu Valley – Lv. 3",
+      "en": "Jingyu Valley – Lv. 3",
+      "descriptionDe": "Aufbau für die dritte Risikostufe.",
+      "descriptionEn": "Layout for risk level 3.",
+      "version": "",
+      "outpost": "Jingyu Valley",
+      "level": 3
+    },
+    {
+      "id": "zRoSCsLRqWI",
+      "region": "wuling",
+      "de": "Jingyu Valley – Lv. 4",
+      "en": "Jingyu Valley – Lv. 4",
+      "descriptionDe": "Aufbau für die vierte Risikostufe.",
+      "descriptionEn": "Layout for risk level 4.",
+      "version": "",
+      "outpost": "Jingyu Valley",
+      "level": 4
+    },
+    {
+      "id": "eo9h-YknWpQ",
+      "region": "wuling",
+      "de": "Yinglung Pass",
+      "en": "Yinglung Pass",
+      "descriptionDe": "Verteidigungsaufbau für Yinglung Pass.",
+      "descriptionEn": "Defense layout for Yinglung Pass.",
+      "version": "",
+      "outpost": "Yinglung Pass",
+      "level": null
+    },
+    {
+      "id": "SVjshZanFwc",
+      "region": "wuling",
+      "de": "Yinglung Pass – Lv. 4",
+      "en": "Yinglung Pass – Lv. 4",
+      "descriptionDe": "Auto-Defense mit Xiranflow Cloudseeder für Risikostufe 4.",
+      "descriptionEn": "Auto-defense using Xiranflow Cloudseeder for risk level 4.",
+      "version": "",
+      "outpost": "Yinglung Pass",
+      "level": 4
+    }
+  ],
+  "playlists": {
+    "factory": "https://www.youtube.com/playlist?list=PLE_V554EXPkM",
+    "defense": "https://www.youtube.com/playlist?list=PLf10QtUGnLt0"
+  },
+  "creator": "https://www.youtube.com/@KyoStinV",
+  "pipeRates": [
+    {
+      "de": "Rohr / Leitung",
+      "en": "Pipe / conduit",
+      "count": 1,
+      "rate": 120,
+      "kind": "transfer",
+      "color": "cyan"
+    },
+    {
+      "de": "Flüssigkeitspumpen",
+      "en": "Fluid pumps",
+      "count": 2,
+      "rate": 60,
+      "kind": "output",
+      "color": "green"
+    },
+    {
+      "de": "Raffinerien",
+      "en": "Refiners",
+      "count": 4,
+      "rate": 30,
+      "kind": "input",
+      "color": "neutral"
+    },
+    {
+      "de": "Hydro-Abbauanlagen / Gasquellen",
+      "en": "Rigs / vents",
+      "count": 6,
+      "rate": 20,
+      "kind": "high",
+      "color": "gold"
+    },
+    {
+      "de": "Hydro-Abbauanlagen / Gasquellen",
+      "en": "Rigs / vents",
+      "count": 12,
+      "rate": 10,
+      "kind": "low",
+      "color": "blue"
+    }
+  ],
+  "blueprints": []
+}
