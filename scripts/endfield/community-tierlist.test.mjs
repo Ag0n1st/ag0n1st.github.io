@@ -91,7 +91,7 @@ test("both tierlist routes use the same dated card, responsive CSS, tab keyboard
  assert.match(css,/\.tierlist-page h1 \.tierlist-title-end\{white-space:nowrap/);
  assert.match(css,/@media\(max-width:700px\)/);
  assert.match(css,/grid-template-columns:48px minmax\(0,1fr\)/);
- assert.match(nav,/new Set\(\["factory","checklist"\]\)/);
+ assert.match(nav,/new Set\(\["checklist"\]\)/);
  assert.doesNotMatch(nav,/new Set\([^\n]*"tierlist"/);
  const cheats=read("src/components/pages/EndfieldCheatSheets.astro");
  assert.match(cheats,/<h1 class="endfield-cheatsheets-title">Cheat Sheets<span class="title-period">\.<\/span><\/h1>/);

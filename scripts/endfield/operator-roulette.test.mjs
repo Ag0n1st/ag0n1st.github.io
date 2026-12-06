@@ -116,7 +116,7 @@ test("bilingual routes, navigation order, community disclaimer, animation, acces
  assert.ok(nav.indexOf('key: "roulette"')<nav.indexOf('key: "tierlist"'));
  assert.ok(nav.indexOf('key: "tierlist"')<nav.indexOf('key: "checklist"'));
  assert.match(nav,/roulette:"\/en\/endfield\/operator-roulette\/"/);
- assert.match(nav,/new Set\(\["factory","checklist"\]\)/);
+ assert.match(nav,/new Set\(\["checklist"\]\)/);
  assert.match(de,/<OperatorRoulettePage lang="de"\s*\/>/);
  assert.match(en,/<OperatorRoulettePage lang="en"\s*\/>/);
  assert.match(page,/active="roulette"/);

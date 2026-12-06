@@ -1,0 +1,20 @@
+---
+interface Props {video:{id:string;de:string;en:string;descriptionDe:string;descriptionEn:string;version?:string};lang:"de"|"en";owner?:boolean;list?:boolean;hidden?:boolean;region?:string;outpost?:string;level?:number|null;order?:number}
+const {video,lang,owner=false,list=false,hidden=false,region,outpost,level,order}=Astro.props;
+const en=lang==="en";
+const title=en?video.en:video.de;
+---
+<article class="factory-video" data-factory-video={list?video.id:undefined} data-region={region} data-outpost={outpost} data-level={level??undefined} data-order={order} hidden={hidden}>
+  <div class="factory-video-media" data-video-media>
+    <button class="factory-video-play" type="button" data-load-video={video.id} aria-label={(en?"Play video: ":"Video abspielen: ")+title}>
+      <img src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" width="480" height="360"/>
+      <span class="factory-play-icon" aria-hidden="true">▶</span>
+    </button>
+  </div>
+  <div class="factory-video-body">
+    <div class="factory-video-meta"><span>{owner?"Ag0n1st · DE":"KyoStinV · EN"}</span>{video.version&&<span>v{video.version}</span>}</div>
+    <h3>{title}</h3>
+    <p>{en?video.descriptionEn:video.descriptionDe}</p>
+    <a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">{en?"Watch on YouTube":"Auf YouTube ansehen"} ↗</a>
+  </div>
+</article>

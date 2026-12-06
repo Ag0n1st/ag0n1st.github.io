@@ -807,6 +807,33 @@ def smoke_i18n(page, base_url, width):
     verify(page.url.endswith("/endfield/fabrik/"),
            label+": German language selection remains stable after navigation")
     page.evaluate("() => localStorage.removeItem('ag0n1st:site-language')")
+    # Factory: one shared DE/EN implementation, default newest Wuling, expandable lists.
+    for factory_lang,factory_path in [("de","/endfield/fabrik/"),("en","/en/endfield/factory/")]:
+        page.goto(base_url+factory_path,wait_until="domcontentloaded")
+        factory=page.locator("[data-factory-page]")
+        verify(factory.count()==1 and factory.locator(".factory-accordion > details[open]").count()==0,label+": "+factory_lang+" factory accordion defaults closed")
+        factory.locator('[data-factory-entry="tips"] > summary').click()
+        factory.locator('[data-factory-entry="pipes"] > summary').click()
+        verify(factory.locator(".factory-rate-row:visible").count()==5 and factory.locator(".factory-rate-total strong").all_inner_texts()==["1 × 120","2 × 60","4 × 30","6 × 20","12 × 10"] and factory.locator(".factory-rate-total span").all_inner_texts()==["= 120/min"]*5,label+": "+factory_lang+" pipe reference")
+        check_overflow(page,label+" "+factory_lang+" factory pipes")
+        factory.locator('[data-factory-entry="guides"] > summary').click()
+        guides=factory.locator('[data-factory-list="factory"]')
+        verify(guides.locator('[data-region-choice="wuling"]').get_attribute("aria-pressed")=="true" and guides.locator("[data-factory-video]:visible").evaluate_all("(els)=>els.map(el=>el.dataset.factoryVideo)")==["ZnroBIjITFE","UUl_G2dXtKY","MuJ17zgjTb8"],label+": "+factory_lang+" newest Wuling guides")
+        guides.locator("[data-factory-more]").click()
+        verify(guides.locator("[data-factory-video]:visible").count()==15,label+": "+factory_lang+" expands all Wuling guides")
+        guides.locator('[data-region-choice="valley"]').click()
+        verify(guides.locator("[data-factory-video]:visible").count()==1 and guides.locator("[data-factory-more]").is_hidden(),label+": "+factory_lang+" Valley IV filter")
+        guides.locator('[data-region-choice="all"]').click()
+        guides.locator("[data-factory-sort]").select_option("oldest")
+        verify(guides.locator("[data-factory-video]:visible").first.get_attribute("data-factory-video")=="lPuI134JMJo",label+": "+factory_lang+" chronological order")
+        verify(factory.locator("iframe").count()==0,label+": "+factory_lang+" no player before consent")
+        factory.locator('[data-factory-entry="defense"] > summary').click()
+        defense=factory.locator('[data-factory-list="defense"]')
+        verify(defense.locator("[data-factory-video]:visible").count()==3,label+": "+factory_lang+" default defense videos")
+        defense.locator("[data-factory-outpost]").select_option("Jingyu Valley")
+        defense.locator("[data-factory-level]").select_option("4")
+        verify(defense.locator("[data-factory-video]:visible").count()==1 and defense.locator("[data-factory-video]:visible").first.get_attribute("data-factory-video")=="zRoSCsLRqWI",label+": "+factory_lang+" defense filters")
+        check_overflow(page,label+" "+factory_lang+" factory guides")
     # The two new utility pages must preserve parity, scroll safety and exact digit structure.
     for lang, route in (("de","/endfield/countdown/"),("en","/en/endfield/countdown/")):
         page.goto(base_url+route)
