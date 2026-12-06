@@ -1094,7 +1094,9 @@ def smoke_i18n(page, base_url, width):
         event=root.locator("[data-event-leaderboard]")
         # Event lifecycle depends on the actual Berlin calendar: after 25 Nov
         # both events move into the archive and active quick buttons disappear.
-        current_events=event.locator("[data-no-current-event]").count()==0
+        tyranny=event.locator('[data-event-panel="tyranny"]')
+        tyranny_active=tyranny.get_attribute("data-event-archived")=="false"
+        current_events=event.locator('[data-event-panel="duality"][data-event-archived="false"]').count()>0
         if current_events:
             # Parallel events: select Duality explicitly when quick buttons are present.
             # The announced CC event must be selectable already, before 5 November.
@@ -1338,13 +1340,12 @@ def smoke_i18n(page, base_url, width):
         else:
             archive=event.locator("[data-event-archive]")
             verify(archive.count()==1 and
-                   archive.locator(".cl-event-archive-count").inner_text().strip()=="2" and
-                   event.locator("[data-event-choice]").count()==0,
+                   archive.locator(".cl-event-archive-count").inner_text().strip()==("2" if tyranny_active else "3"),
                    label+": "+lang+" expired Duality and CC move into the archive")
             archive.locator(":scope > summary").click()
             verify(archive.evaluate("(el)=>el.open") and
-                   event.locator("[data-no-current-event]").count()==1,
-                   label+": "+lang+" archive opens with no current events")
+                   event.locator("[data-no-current-event]").count()==(0 if tyranny_active else 1),
+                   label+": "+lang+" archive opens independently of current TYRANNY state")
             archive.locator("[data-archive-select]").select_option("contingency-contract-v16")
             cc_archived=archive.locator('[data-event-panel="contingency-contract-v16"][data-event-archived="true"]')
             verify(cc_archived.is_visible() and
@@ -1374,7 +1375,7 @@ def smoke_i18n(page, base_url, width):
         boss_select=root.locator("[data-boss-select]")
         version_select=root.locator("[data-version-select]")
         verify(boss_select.input_value()=="si" and version_select.input_value()=="all-time" and
-               version_select.locator("option").all_text_contents()==["All-Time","v1.6","v1.5","v1.4"] and
+               version_select.locator("option").all_text_contents()==["All-Time","v1.7","v1.6","v1.5","v1.4"] and
                root.locator('[data-boss-choice="si"]').get_attribute("aria-pressed")=="true",
                label+": "+lang+" Si is selected in both boss selectors by default")
         active=root.locator(".cl-results-panel:not([hidden])")
@@ -1453,7 +1454,36 @@ def smoke_i18n(page, base_url, width):
                    label+": "+lang+" owner "+boss+" "+version+" speedrun visible and linked")
         boss_select.select_option("si")
         version_select.select_option("v1.6")
+        verify(root.locator('.cl-main-container a[href*="t3lPZ8COQSs"]').count()==0,
+               label+": "+lang+" TYRANNY placeholder never leaks into community ranks")
         check_overflow(page,label+" "+lang+" leaderboard")
+        page.goto(base_url+prefix+"/endfield/leaderboard/event/tyranny/")
+        challenge=page.locator('[data-event-panel="tyranny"]')
+        verify(challenge.count()==1 and challenge.is_visible() and
+               [x.strip() for x in challenge.locator("[data-challenge-boss-choice]").all_inner_texts()]==["Triaggelos","Nefarith"] and
+               "Phase VIII" in challenge.locator(".cl-event-results").inner_text(),
+               label+": "+lang+" dedicated TYRANNY page with phase VIII and ordered boss choices")
+        verify(challenge.locator('[data-challenge-boss-rows="triaggelos"]').is_visible() and
+               challenge.locator('[data-challenge-boss-rows="nefarith"]').is_hidden() and
+               challenge.locator(".cl-rank-table thead th").count()==6,
+               label+": "+lang+" Triaggelos initially selected and six ranking fields")
+        challenge.locator('[data-challenge-boss-choice="nefarith"]').click()
+        verify(challenge.locator('[data-challenge-boss-rows="nefarith"]').is_visible() and
+               challenge.locator('[data-challenge-boss-rows="triaggelos"]').is_hidden(),
+               label+": "+lang+" Nefarith quick choice is independent")
+        if challenge.get_attribute("data-event-archived")=="false":
+            example=challenge.locator('[data-challenge-boss-rows="nefarith"] [data-run-status="demo"]')
+            verify(example.count()==1 and example.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/t3lPZ8COQSs?is=pOIjVImp2-oJcrx1" and
+                   example.locator(".cl-run-time a").inner_text().startswith("06:37") and
+                   example.locator(".cl-operator-potential").all_inner_texts()==["P0","P0","P0","P0"] and
+                   example.locator('.cl-team-operator img[src="/images/endfield/operators/icons/1993.webp"]').count()==1,
+                   label+": "+lang+" Nefarith placeholder is labelled and includes all four real icons")
+        else:
+            verify(challenge.locator('[data-run-status="demo"]').count()==0,label+": "+lang+" archived event excludes demo")
+        challenge.locator("[data-event-rules] summary").click()
+        verify(challenge.locator('[data-event-rule="phase"]').is_visible() and "VIII" in challenge.locator('[data-event-rule="phase"]').inner_text(),
+               label+": "+lang+" challenge rules preserve Phase VIII")
+        check_overflow(page,label+" "+lang+" TYRANNY")
         page.goto(base_url+prefix+"/endfield/cheatsheets/")
         cheats_title=page.locator("main h1.endfield-cheatsheets-title")
         verify(cheats_title.count()==1 and

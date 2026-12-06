@@ -1,18 +1,29 @@
 ---
+import {existsSync} from "node:fs";
+import {featuredBosses} from "../../lib/endfield/threatCatalog";
+import {findOperatorCatalogItem} from "../../lib/endfield/itemCatalog";
 import leaderboard from "../../data/endfield/community-leaderboard.json";
 import {getOperatorImageUrl} from "../../lib/endfield/operatorAssets";
-import {rankVerifiedRuns,rankContingencyContractWeek,flagForCountry} from "../../lib/endfield/leaderboardRanking.mjs";
+import {rankVerifiedRuns,rankContingencyContractWeek,rankChallengeBossRuns,flagForCountry} from "../../lib/endfield/leaderboardRanking.mjs";
 import {berlinDayKey} from "../../lib/endfield/eventLifecycle.mjs";
 import type {loadLeaderboardContent} from "../../lib/endfield/leaderboardContent";
 type Content=Awaited<ReturnType<typeof loadLeaderboardContent>>;
-interface Props {lang?:"de"|"en";event:Content["events"][number];verifiedRuns:Content["verifiedRuns"];archived:boolean;hidden:boolean;upcoming?:boolean}
-const {lang="de",event,verifiedRuns,archived,hidden,upcoming=false}=Astro.props;
+interface Props {lang?:"de"|"en";event:Content["events"][number];verifiedRuns:Content["verifiedRuns"];archived:boolean;hidden:boolean;upcoming?:boolean;standalone?:boolean}
+const {lang="de",event,verifiedRuns,archived,hidden,upcoming=false,standalone=false}=Astro.props;
 const en=lang==="en";
 const l=(de:string,english:string)=>en?english:de;
 const isGermanFlag=(code?:string)=>code==="DEU"||code==="DE";
 const countryName=(code?:string)=>isGermanFlag(code)?l("Deutschland","Germany"):(code||l("Keine Angabe","Not specified"));
 const shortDate=(date:string)=>{const [year,month,day]=date.split("-");return year&&month&&day?day+"."+month+".":date;};
 const isContract=event.kind==="contingency-contract";
+const isChallenge=event.kind==="boss-challenge";
+const challengeBosses=isChallenge?featuredBosses.filter(boss=>event.bosses?.includes(boss.slug)).sort((a,b)=>event.bosses!.indexOf(a.slug)-event.bosses!.indexOf(b.slug)):[];
+const initialBoss=challengeBosses[0]?.slug;
+const bannerAvailable=existsSync("public"+event.image);
+const background=existsSync("public"+event.backgroundImage)?event.backgroundImage:"";
+const phaseLabel=event.challengePhase===8?"VIII":String(event.challengePhase??"");
+const eventPath=(en?"/en":"")+"/endfield/leaderboard/event/"+event.id+"/";
+const iconFor=(slug:string)=>getOperatorImageUrl(slug,"official-icon")??findOperatorCatalogItem(slug)?.iconPath;
 const weekTwoAvailable=isContract&&Boolean(event.weekTwoStartsOn)&&berlinDayKey()>=event.weekTwoStartsOn!;
 const defaultCcWeek=weekTwoAvailable?2:1;
 const verified=isContract?[]:
@@ -20,18 +31,24 @@ const verified=isContract?[]:
 const bossDemo=archived?undefined:leaderboard.demoRuns.find(run=>run.id===event.demoRunId&&run.status==="demo"&&run.boss===event.boss&&run.version===event.version);
 const contractDemo=!archived&&isContract&&event.demoRun?{...event.demoRun,id:"demo-"+event.id,status:"demo",version:event.version,link:event.demoRun.video}:undefined;
 const demo=contractDemo??bossDemo;
-const groups=isContract ? ([1,2] as const).map(week=>{
+const groups=isChallenge ? challengeBosses.map(boss=>{
+  const ranks=rankChallengeBossRuns(verifiedRuns,{eventId:event.id,boss:boss.slug,version:event.version,phase:event.challengePhase});
+  const sample=!archived&&event.challengeDemo?.boss===boss.slug?{...event.challengeDemo,id:"demo-"+event.id+"-"+boss.slug,status:"demo",version:event.version,link:event.challengeDemo.video,rank:1}:undefined;
+  return {week:0,boss:boss.slug,rows:ranks.length?ranks:sample?[sample]:[]};
+}) : isContract ? ([1,2] as const).map(week=>{
   const ranks=rankContingencyContractWeek(verifiedRuns,{eventId:event.id,version:event.version,week});
-  return {week,rows:ranks.length?ranks:demo?[{...demo,rank:1}]:[]};
-}) : [{week:0,rows:verified.length?verified:demo?[{...demo,rank:1}]:[]}];
-const defaultRows=groups.find(group=>group.week===(isContract?defaultCcWeek:0))?.rows??[];
+  return {week,boss:undefined,rows:ranks.length?ranks:demo?[{...demo,rank:1}]:[]};
+}) : [{week:0,boss:undefined,rows:verified.length?verified:demo?[{...demo,rank:1}]:[]}];
+const defaultRows=groups.find(group=>isChallenge?group.boss===initialBoss:group.week===(isContract?defaultCcWeek:0))?.rows??[];
 const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo");
 ---
-<div id={`cl-event-panel-${event.id}${archived?"-archive":""}`} class:list={["cl-event-panel",{"cl-event-archive-panel":archived}]} data-event-panel={event.id} data-event-background={event.backgroundImage} hidden={hidden} data-event-archived={archived?"true":"false"} style={archived ? '--cl-archive-background:url("'+event.backgroundImage+'")' : undefined}>
+<div id={`cl-event-panel-${event.id}${archived?"-archive":""}`} class:list={["cl-event-panel",{"cl-event-archive-panel":archived}]} data-event-panel={event.id} data-event-background={background} hidden={hidden} data-event-archived={archived?"true":"false"} style={archived&&background ? '--cl-archive-background:url("'+background+'")' : undefined}>
       {archived && <p class="cl-archive-final-label">{l("Abgeschlossen · Endergebnisse","Finished · Final standings")}</p>}
       {upcoming && <p class="cl-event-upcoming-notice" role="status">{l("Bevorstehendes Event · Start am ","Upcoming event · Starts on ")}{shortDate(event.startsOn)}{event.startsOn.slice(0,4)}</p>}
       <div class="cl-event-feature">
-        <img class="cl-event-banner" src={event.image} width="800" height="320" alt={l(`${event.title} – Event-Banner`,`${event.title} – event banner`)} loading="eager" decoding="async" />
+        {bannerAvailable?<img class="cl-event-banner" src={event.image} width={isChallenge?1536:800} height={isChallenge?614:320} alt={l(`${event.title} – Event-Banner`,`${event.title} – event banner`)} loading="eager" decoding="async" />:
+          <div class="cl-event-banner cl-event-banner-fallback"><strong>{event.title}</strong><span>{event.startsOn} – {event.endsOn}</span></div>}
+        {isChallenge&&!standalone&&<a class="cl-event-detail-link" href={eventPath}>{l("Event-Seite öffnen ↗","Open event page ↗")}</a>}
       </div>
       <details class="cl-event-rules" data-event-rules>
         <summary class="cl-event-rules-toggle">
@@ -77,14 +94,20 @@ const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo")
         </div>
       </dialog>}
       <div class="cl-event-results">
-        <div class:list={["cl-results-head",{"cl-cc-results-head":isContract}]}>
-          <div><span class="cl-results-kicker">{event.version.toUpperCase()} · {archived?"ARCHIV":"EVENT"}</span><h3>Top 10 – {event.title}</h3></div>
+        <div class:list={["cl-results-head",{"cl-cc-results-head":isContract||isChallenge}]}>
+          <div><span class="cl-results-kicker">{event.version.toUpperCase()} · {archived?"ARCHIV":"EVENT"}</span><h3>Top 10 – {event.title}</h3>{isChallenge&&<span class="cl-results-kicker">Phase {phaseLabel} · <span data-challenge-boss-title>{challengeBosses[0]?.label}</span></span>}</div>
+          {isChallenge&&<div class="cl-cc-week-switch cl-challenge-boss-switch" data-challenge-boss-switch role="group" aria-label={l("Boss auswählen","Choose boss")}>
+            {challengeBosses.map(boss=><button type="button" class="cl-cc-week-choice cl-challenge-boss-choice" data-challenge-boss-choice={boss.slug} data-boss-label={boss.label} aria-controls={`cl-challenge-${event.id}-${archived?"archive":"active"}-${boss.slug}`} aria-pressed={boss.slug===initialBoss?"true":"false"}>
+              {boss.image&&<img src={boss.image} width="48" height="48" alt="" loading="lazy" decoding="async"/>}<span>{boss.label}</span>
+            </button>)}
+          </div>}
           {isContract&&<div class="cl-cc-week-switch" data-cc-week-switch data-week-two-start={event.weekTwoStartsOn} role="group" aria-label={l("Contingency-Contract-Woche auswählen","Choose Contingency Contract week")}>
             <button type="button" class="cl-cc-week-choice" data-cc-week-choice="1" aria-controls={`cl-cc-${event.id}-${archived?"archive":"active"}-week-1`} aria-pressed={defaultCcWeek===1?"true":"false"}>{l("Woche 1","Week 1")}</button>
             <button type="button" class="cl-cc-week-choice" data-cc-week-choice="2" aria-controls={`cl-cc-${event.id}-${archived?"archive":"active"}-week-2`} aria-pressed={defaultCcWeek===2?"true":"false"} disabled={!weekTwoAvailable} title={!weekTwoAvailable?l("Ab 15.11.2026","Available from 15 November 2026"):undefined}>{l("Woche 2","Week 2")}</button>
           </div>}
         </div>
-        {demoOnly && <p class="cl-demo-disclaimer">{l("Platzhaltereintrag zur Darstellung – kein verifizierter Event-Rekord.","Placeholder entry for display purposes – not a verified event record.")}</p>}
+        {!isChallenge&&demoOnly && <p class="cl-demo-disclaimer">{l("Platzhaltereintrag zur Darstellung – kein verifizierter Event-Rekord.","Placeholder entry for display purposes – not a verified event record.")}</p>}
+        {isChallenge&&groups.filter(group=>group.rows.some(run=>run.status==="demo")).map(group=><p class="cl-demo-disclaimer" data-challenge-boss-note={group.boss} hidden={group.boss!==initialBoss}>{l("Platzhaltereintrag zur Darstellung – kein verifizierter Event-Rekord.","Placeholder entry for display purposes – not a verified event record.")}</p>)}
         <table class:list={["cl-rank-table",{"cl-contract-table":isContract}]} aria-label={"Top 10 – "+event.title}>
           <thead><tr>
             <th scope="col">#</th>
@@ -95,13 +118,13 @@ const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo")
             <th scope="col">{l("Zeit","Time")}</th>
             <th scope="col">{l("Version","Version")}</th>
           </tr></thead>
-          {groups.map(({week,rows})=><tbody id={isContract?`cl-cc-${event.id}-${archived?"archive":"active"}-week-${week}`:undefined} data-cc-week-rows={isContract?week:undefined} hidden={isContract&&week!==defaultCcWeek}>
+          {groups.map(({week,boss,rows})=><tbody id={isContract?`cl-cc-${event.id}-${archived?"archive":"active"}-week-${week}`:isChallenge?`cl-challenge-${event.id}-${archived?"archive":"active"}-${boss}`:undefined} data-cc-week-rows={isContract?week:undefined} data-challenge-boss-rows={isChallenge?boss:undefined} hidden={isContract?week!==defaultCcWeek:isChallenge?boss!==initialBoss:false}>
             {rows.length ? rows.map(run=><tr class:list={["cl-rank-row",{"is-demo":run.status==="demo"}]} data-run-status={run.status}>
               <th class="cl-rank-number" scope="row"><span class:list={["cl-placement",{"is-first":run.rank===1,"is-second":run.rank===2,"is-third":run.rank===3}]}>{run.rank}</span></th>
               <td class="cl-player">{run.discordName}{run.status==="demo"&&<span class="cl-placeholder-label">{l("Platzhalter","Placeholder")}</span>}</td>
               <td class="cl-country">{isGermanFlag(run.countryCode) ? <span class="cl-country-flag cl-flag-de" role="img" aria-label={countryName(run.countryCode)} title={countryName(run.countryCode)}></span> : <span role="img" aria-label={countryName(run.countryCode)}>{flagForCountry(run.countryCode)}</span>}</td>
               <td class="cl-team"><span class="cl-team-items">{run.team.map(member=><span class="cl-team-operator" title={member.slug+" · P"+member.potential}>
-                {getOperatorImageUrl(member.slug,"official-icon")&&<img src={getOperatorImageUrl(member.slug,"official-icon")} alt={member.slug} width="42" height="42" loading="lazy" decoding="async"/>}
+                {iconFor(member.slug)&&<img src={iconFor(member.slug)} alt={member.slug} width="42" height="42" loading="lazy" decoding="async"/>}
                 <span class:list={["cl-operator-potential",{"is-p5":member.potential===5}]}>P{member.potential}</span>
               </span>)}</span></td>
               {isContract&&<td class="cl-run-points"><span class="cl-cc-score" aria-label={l(`${run.points} Punkte`,`${run.points} points`)}><span class="cl-cc-score-value" aria-hidden="true">{run.points}</span><span class="cl-cc-score-mark" aria-hidden="true"></span></span></td>}
@@ -110,6 +133,7 @@ const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo")
             </tr>) : <tr class="cl-empty-row"><td colspan={isContract?7:6}>{l("Noch keine verifizierten Runs für dieses Event eingetragen.","No verified runs have been submitted for this event yet.")}</td></tr>}
           </tbody>)}
         </table>
+        {isChallenge&&<p class="cl-ranking-note">{l("Nur Phase VIII. Wertung nach schnellster Ingame-Zeit (MM:SS), beste gültige Zeit je Spieler und Boss. Identische Zeiten teilen sich die Platzierung. Diese Runs zählen ausschließlich für dieses Event.","Phase VIII only. Ranked by fastest in-game time (MM:SS), best eligible time per player and boss. Equal times share placement. These runs count exclusively towards this event.")}</p>}
         {isContract&&<p class="cl-ranking-note">{l("Wertung nach Punkten (absteigend); bei Punktgleichstand entscheidet die schnellere Ingame-Zeit (MM:SS). Pro Spieler zählt der beste gültige Run.","Ranked by points (highest first); the faster in-game time (MM:SS) breaks score ties. Each player’s best eligible run counts.")}</p>}
       </div>
     </div>

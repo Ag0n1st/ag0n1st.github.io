@@ -104,3 +104,8 @@ export function rankContingencyContractWeek(runs,{eventId,version,week=1,limit=1
     {eventId,version,limit}
   );
 }
+
+/** Boss challenges are scoped by event, boss, phase and version. Never inherit ordinary runs. */
+export function rankChallengeBossRuns(runs,{eventId,boss,version,phase,limit=10}){
+  return rankVerifiedRuns(runs.filter(run=>run.eventId===eventId&&run.challengePhase===phase&&run.eligibleForCommunity===false),{boss,version,limit});
+}
