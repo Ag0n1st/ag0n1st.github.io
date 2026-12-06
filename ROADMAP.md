@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.98 (TYRANNY ausschließlich im bestehenden Event Leaderboard)**. Kay-Icon [PR #113](https://github.com/Ag0n1st/ag0n1st.github.io/pull/113) gemergt, CI 293/293 und Pages #47674696264 erfolgreich. Nutzerfreigabe zur Entfernung der eigenmächtig ergänzten Event-Detailseite; Umsetzung und erneuter Deploy in Prüfung.
+> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.98 (TYRANNY ausschließlich im bestehenden Event Leaderboard)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). Neue Pages-Veröffentlichung beim Abgleich noch nicht bestätigt.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge **PR #113**, Squash-Commit `ba52cd7adff6d686e44bcbd0a7e259fb8ce5ff09`.
+> **Hauptbranch:** `main`; letzter Feature-Merge **PR #114**, Squash-Commit `00316ec890f0db0032acfd96157a6c07724a6535`.
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -3608,3 +3608,5 @@ Nutzer meldete fehlende Kay-Grafik in Teams. Bisherige Quelle der dedizierten qu
 ### 18.98 TYRANNY: Rücknahme der separaten Event-Seite (06.12.2026)
 
 Nutzer beanstandete eigenmächtig ergänzte eigenständige Event-Seite und Verlinkung, da Duality und Contingency Contract ausschließlich im bestehenden Event Leaderboard integriert sind. Nach ausdrücklicher Zustimmung beide TYRANNY-Detailrouten (DE/EN), deren Seitenkomponente, Locale-Zuordnung, Link und exklusiven Link-CSS entfernt. Keine neue Route oder Weiterleitung. Event unverändert über `/endfield/leaderboard/` und `/en/endfield/leaderboard/`, bestehende Event-Auswahl/Archiv und bestehender Query-Parameter `?event=tyranny`. Triaggelos/Nefarith, Phase VIII, Platzhalter und Team-Icons, Regeln, Banner, separater 5%-Hintergrund, Run-Isolation und Archivierung bleiben unverändert. Unit- und Browser-Tests prüfen die Integration direkt im gemeinsamen Leaderboard und Abwesenheit der eigenständigen Verlinkung. Keine eigenständigen Seiten, Navigationselemente oder strukturellen Erweiterungen ohne ausdrückliche Nutzerfreigabe. CI/Deploy noch zu prüfen.
+
+**Abschluss §18.98:** PR #114 in `main` gemergt. CI #47688198409 vollständig erfolgreich: 293/293 Tests, Astro-Build und Chromium DE/EN (1440/390 px) bestätigen TYRANNY direkt im gemeinsamen Event Leaderboard, keine Detailseiten-Verlinkung, Originalgrafiken, 5 % Hintergrund, Bosswechsel und vollständiges Team. Endfield 44.478.518 / 100.000.000 Byte, GitHub Pages 46.625.974 / 1.000.000.000 Byte. Pages-Deployment beim Merge noch nicht bestätigt.
