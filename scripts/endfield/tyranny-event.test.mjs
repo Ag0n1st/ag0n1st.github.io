@@ -53,3 +53,13 @@ test("TYRANNY uses a separate original 16:9 background with shared 5 percent opa
  const detail=read("src/components/pages/TyrannyLeaderboard.astro");
  assert.ok(detail.includes("event.backgroundImage")&&detail.includes("--cl-event-background"));
 });
+
+test("TYRANNY placeholder belongs exclusively to Triaggelos with original run data",()=>{
+ const md=read("src/content/leaderboard-events/tyranny.md");
+ const demo=md.split("challengeDemo:\n")[1].split("\nrules:")[0];
+ assert.match(demo,/^  boss: triaggelos$/m);
+ assert.doesNotMatch(demo,/boss: nefarith/);
+ for(const field of ["playerId: demo-ag0n1st-tyranny","discordName: Ag0n1st","countryCode: DE",'time: "06:37"','video: "https://youtu.be/t3lPZ8COQSs?is=pOIjVImp2-oJcrx1"'])assert.ok(demo.includes(field),field);
+ assert.deepEqual([...demo.matchAll(/slug: (\w+), potential: (\d+)/g)].map(x=>[x[1],Number(x[2])]),team.map(x=>[x.slug,x.potential]));
+ assert.match(read("src/content/leaderboard-runs/events/tyranny/_run-template.md"),/^boss: triaggelos$/m);
+});

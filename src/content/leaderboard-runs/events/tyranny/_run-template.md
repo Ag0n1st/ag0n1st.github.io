@@ -4,7 +4,7 @@ playerId: example
 discordName: Example
 countryCode: DE
 eventId: tyranny
-boss: nefarith
+boss: triaggelos
 challengePhase: 8
 version: v1.7
 time: "06:37"

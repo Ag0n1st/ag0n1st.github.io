@@ -11,7 +11,7 @@ image: "/images/endfield/leaderboard/tyranny.webp"
 backgroundImage: "/images/endfield/leaderboard/tyranny-background.webp"
 rulebookUrl: "https://bit.ly/3WEuGwD"
 challengeDemo:
-  boss: nefarith
+  boss: triaggelos
   playerId: demo-ag0n1st-tyranny
   discordName: Ag0n1st
   countryCode: DE

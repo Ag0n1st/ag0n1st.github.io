@@ -1472,12 +1472,15 @@ def smoke_i18n(page, base_url, width):
                challenge.locator('[data-challenge-boss-rows="triaggelos"]').is_hidden(),
                label+": "+lang+" Nefarith quick choice is independent")
         if challenge.get_attribute("data-event-archived")=="false":
-            example=challenge.locator('[data-challenge-boss-rows="nefarith"] [data-run-status="demo"]')
-            verify(example.count()==1 and example.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/t3lPZ8COQSs?is=pOIjVImp2-oJcrx1" and
+            verify(challenge.locator('[data-challenge-boss-rows="nefarith"] [data-run-status="demo"]').count()==0,
+                   label+": "+lang+" Nefarith has no placeholder")
+            challenge.locator('[data-challenge-boss-choice="triaggelos"]').click()
+            example=challenge.locator('[data-challenge-boss-rows="triaggelos"] [data-run-status="demo"]')
+            verify(example.count()==1 and example.is_visible() and example.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/t3lPZ8COQSs?is=pOIjVImp2-oJcrx1" and
                    example.locator(".cl-run-time a").inner_text().startswith("06:37") and
                    example.locator(".cl-operator-potential").all_inner_texts()==["P0","P0","P0","P0"] and
                    example.locator('.cl-team-operator img[src="/images/endfield/operators/icons/1993.webp"]').count()==1,
-                   label+": "+lang+" Nefarith placeholder is labelled and includes all four real icons")
+                   label+": "+lang+" Triaggelos placeholder is labelled and includes all four real icons")
         else:
             verify(challenge.locator('[data-run-status="demo"]').count()==0,label+": "+lang+" archived event excludes demo")
         challenge.locator("[data-event-rules] summary").click()
