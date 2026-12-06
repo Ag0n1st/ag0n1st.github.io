@@ -286,3 +286,11 @@ test("Archived event achievements reuse local artwork and remain independent of 
  assert.match(client,/querySelectorAll<HTMLElement>\("\.cl-event-head \[data-event-achievement\]"\)/);
  assert.match(css,/\.cl-archive-head \.cl-event-achievement\{position:relative/);
 });
+
+
+test("Achievement tooltip headers stack above subsequent event content",()=>{
+ const css=read("src/styles/endfield-leaderboard.css");
+ assert.match(css,/\.cl-event-container>\.cl-event-head,\.cl-event-archive-panel>\.cl-archive-head\{z-index:2\}/);
+ assert.match(css,/\.cl-event-container>\*\{position:relative;z-index:1\}/);
+ assert.match(css,/\.cl-event-archive-panel>\*\{position:relative;z-index:1\}/);
+});

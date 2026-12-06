@@ -208,7 +208,10 @@
 @media(max-width:700px){.cl-rule-explanation-columns{grid-template-columns:1fr;gap:12px}.cl-rule-explanation-intro{margin-bottom:15px}}
 
 
-/* Event achievement: same top-right location as the Community trophy. */
+/* Event achievement: same top-right location as the Community trophy.
+   Raise the header stacking context, not only the badge inside it, so the
+   tooltip paints above later banner/panel siblings in active and archive views. */
+.cl-event-container>.cl-event-head,.cl-event-archive-panel>.cl-archive-head{z-index:2}
 .cl-event-head{position:relative;min-height:87px;padding-right:110px}
 .cl-event-achievement{position:absolute;right:0;top:-13px;display:block;width:100px;height:100px;cursor:help;outline-offset:4px;z-index:3}
 .cl-event-achievement[hidden]{display:none!important}
