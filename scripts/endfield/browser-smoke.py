@@ -823,6 +823,8 @@ def smoke_i18n(page, base_url, width):
                 image.scroll_into_view_if_needed()
                 verify(image.evaluate("(im)=>im.decode().then(()=>im.naturalWidth>0).catch(()=>false)"),
                        label+": "+factory_lang+" official facility image loads")
+        purity=factory.locator("[data-purity-note]")
+        verify(purity.is_visible() and purity.locator('[data-purity="low"] strong').inner_text().startswith("10") and purity.locator('[data-purity="high"] strong').inner_text().startswith("20") and "120/min" in purity.locator('[data-purity="low"]').inner_text() and "120/min" in purity.locator('[data-purity="high"]').inner_text() and "60/min" in purity.inner_text(),label+": "+factory_lang+" separate purity disclaimer compares output and full pipe capacity")
         check_overflow(page,label+" "+factory_lang+" factory pipes")
         factory.locator('[data-factory-entry="guides"] > summary').click()
         guides=factory.locator('[data-factory-list="factory"]')

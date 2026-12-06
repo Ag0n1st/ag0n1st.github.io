@@ -41,7 +41,16 @@ const steps=[
                   <div class="factory-rate-total"><strong>{row.count} × {row.rate}</strong><span>= 120/min</span></div>
                 </div>)}
               </div>
-              <p class="factory-note">{l("Hydro-Abbauanlagen benötigen Wasser als Input. Die 30/min pro Raffinerie gelten für die meisten Rezepte; überprüfe immer den tatsächlichen Verbrauch. Die Fördermenge von Abbauanlagen und Gasquellen hängt von der Reinheit ab.","Hydro mining rigs require water input. The 30/min per refiner applies to most recipes; always check the actual input rate. Rig and vent output depends on purity.")}</p>
+              <p class="factory-note">{l("Hydro-Abbauanlagen benötigen Wasser als Input. Die 30/min pro Raffinerie gelten für die meisten Rezepte; überprüfe immer den tatsächlichen Verbrauch.","Hydro mining rigs require water input. The 30/min per refiner applies to most recipes; always check the actual input rate.")}</p>
+              <aside class="factory-note factory-purity-note" data-purity-note aria-labelledby="factory-purity-title">
+                <strong id="factory-purity-title">{l("Wichtig: Reinheit der Rohstoffquelle","Important: resource source purity")}</strong>
+                <p>{l("Bei Hydro-Abbauanlagen und Gasextraktoren bestimmt die Reinheit der Quelle die Fördermenge pro Anlage.","For hydro mining rigs and gas extractors, the purity of the source determines the output per facility.")}</p>
+                <div class="factory-purity-comparison">
+                  <div data-purity="low"><span>{l("Low Purity · Niedrige Reinheit","Low Purity")}</span><strong>10 <small>{l("Einheiten/min","units/min")}</small></strong><span>{l("12 Anlagen für 120/min","12 facilities for 120/min")}</span></div>
+                  <div data-purity="high"><span>{l("High Purity · Hohe Reinheit","High Purity")}</span><strong>20 <small>{l("Einheiten/min","units/min")}</small></strong><span>{l("6 Anlagen für 120/min","6 facilities for 120/min")}</span></div>
+                </div>
+                <p>{l("High Purity liefert pro Anlage doppelt so viel wie Low Purity (+100 %). Für die volle Rohrkapazität von 120/min benötigst du somit nur halb so viele Anlagen. Sechs Anlagen mit niedriger Reinheit liefern dagegen nur 60/min und nutzen die Rohrkapazität zu 50 % aus. Achte beim Nachbauen von Blueprints deshalb auf die Reinheit deiner Quellen.","High Purity provides twice the output per facility compared with Low Purity (+100%). You therefore need only half as many facilities to reach the full pipe capacity of 120/min. Six Low Purity facilities provide only 60/min, using 50% of the pipe capacity. Check the purity of your sources when replicating blueprints.")}</p>
+              </aside>
               <small class="factory-source">{l("Datengrundlage: SKPORT-Übersicht „Fluid & Gas Transfer Rates“ von @AsterionVT, eigenständig aufbereitet.","Data reference: SKPORT chart ‘Fluid & Gas Transfer Rates’ by @AsterionVT, independently presented.")}</small>
             </div>
           </details>

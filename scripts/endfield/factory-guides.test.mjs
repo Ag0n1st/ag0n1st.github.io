@@ -29,3 +29,13 @@ test("Community blueprint entries require explicit attribution, region and serve
  for(const bp of data.blueprints){assert.ok(bp.id&&bp.titleDe&&bp.titleEn&&bp.author&&bp.code&&bp.version&&bp.goalDe&&bp.goalEn);assert.ok(["NA/EU","Asia"].includes(bp.server));assert.ok(data.regions.some(r=>r.id===bp.region&&r.id!=="all"));assert.match(bp.image,/^\/images\/endfield\//);}
  assert.match(read("src/components/endfield/factory-client.ts"),/navigator.clipboard.writeText/);
 });
+
+test("Independent purity disclaimer explains double output and half the facilities in both languages",()=>{
+ const low=data.pipeRates.find(r=>r.kind==="low"),high=data.pipeRates.find(r=>r.kind==="high");
+ assert.equal(high.rate/low.rate,2);assert.equal(low.count/high.count,2);assert.equal(6*low.rate,60);
+ const page=read("src/components/pages/EndfieldFactory.astro");
+ assert.match(page,/<aside class="factory-note factory-purity-note" data-purity-note/);
+ assert.match(page,/12 Anlagen für 120\/min/);assert.match(page,/6 Anlagen für 120\/min/);
+ assert.match(page,/12 facilities for 120\/min/);assert.match(page,/6 facilities for 120\/min/);
+ assert.match(page,/\+100 %/);assert.match(page,/\+100%/);
+});
