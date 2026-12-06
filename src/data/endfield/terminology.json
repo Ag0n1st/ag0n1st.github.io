@@ -2116,30 +2116,345 @@
       "en": "Chrysodendra Tuber",
       "de": "Chrysodendra Tuber"
     },
+    "150": {
+      "category": "Facilities",
+      "en": "Portable Originium Rig",
+      "de": "Portable Originium Rig"
+    },
+    "151": {
+      "category": "Facilities",
+      "en": "Electric Mining Rig",
+      "de": "Electric Mining Rig"
+    },
+    "152": {
+      "category": "Facilities",
+      "en": "Electric Mining Rig Mk II",
+      "de": "Electric Mining Rig Mk II"
+    },
+    "153": {
+      "category": "Facilities",
+      "en": "Fluid Pump",
+      "de": "Fluid Pump"
+    },
+    "154": {
+      "category": "Facilities",
+      "en": "Item Control Port",
+      "de": "Item Control Port"
+    },
+    "155": {
+      "category": "Facilities",
+      "en": "Splitter",
+      "de": "Splitter"
+    },
+    "156": {
+      "category": "Facilities",
+      "en": "Belt Bridge",
+      "de": "Belt Bridge"
+    },
+    "157": {
+      "category": "Facilities",
+      "en": "Converger",
+      "de": "Converger"
+    },
+    "158": {
+      "category": "Facilities",
+      "en": "Pipe Control Port",
+      "de": "Pipe Control Port"
+    },
+    "159": {
+      "category": "Facilities",
+      "en": "Pipe Splitter",
+      "de": "Pipe Splitter"
+    },
+    "160": {
+      "category": "Facilities",
+      "en": "Pipe Bridge",
+      "de": "Pipe Bridge"
+    },
+    "161": {
+      "category": "Facilities",
+      "en": "Pipe Converger",
+      "de": "Pipe Converger"
+    },
+    "162": {
+      "category": "Facilities",
+      "en": "Protocol Stash",
+      "de": "Protocol Stash"
+    },
+    "163": {
+      "category": "Facilities",
+      "en": "Depot Loader",
+      "de": "Depot Loader"
+    },
+    "164": {
+      "category": "Facilities",
+      "en": "Depot Unloader",
+      "de": "Depot Unloader"
+    },
+    "165": {
+      "category": "Facilities",
+      "en": "Fluid Tank",
+      "de": "Fluid Tank"
+    },
+    "166": {
+      "category": "Facilities",
+      "en": "Depot Bus Section",
+      "de": "Depot Bus Section"
+    },
+    "167": {
+      "category": "Facilities",
+      "en": "Depot Bus Port",
+      "de": "Depot Bus Port"
+    },
+    "168": {
+      "category": "Facilities",
+      "en": "Buckflower Plot",
+      "de": "Buckflower Plot"
+    },
+    "169": {
+      "category": "Facilities",
+      "en": "Refining Unit",
+      "de": "Refining Unit"
+    },
+    "170": {
+      "category": "Facilities",
+      "en": "Citrome Plot",
+      "de": "Citrome Plot"
+    },
+    "171": {
+      "category": "Facilities",
+      "en": "Sandleaf Plot",
+      "de": "Sandleaf Plot"
+    },
+    "172": {
+      "category": "Facilities",
+      "en": "Aketine Plot",
+      "de": "Aketine Plot"
+    },
+    "173": {
+      "category": "Facilities",
+      "en": "Jincao Plot",
+      "de": "Jincao Plot"
+    },
+    "174": {
+      "category": "Facilities",
+      "en": "Yazhen Plot",
+      "de": "Yazhen Plot"
+    },
+    "175": {
+      "category": "Facilities",
+      "en": "Shredding Unit",
+      "de": "Shredding Unit"
+    },
+    "176": {
+      "category": "Facilities",
+      "en": "Reed Rye Plot",
+      "de": "Reed Rye Plot"
+    },
+    "177": {
+      "category": "Facilities",
+      "en": "Fitting Unit",
+      "de": "Fitting Unit"
+    },
+    "178": {
+      "category": "Facilities",
+      "en": "Tartpepper Plot",
+      "de": "Tartpepper Plot"
+    },
+    "179": {
+      "category": "Facilities",
+      "en": "Redjade Ginseng Plot",
+      "de": "Redjade Ginseng Plot"
+    },
+    "180": {
+      "category": "Facilities",
+      "en": "Moulding Unit",
+      "de": "Moulding Unit"
+    },
+    "181": {
+      "category": "Facilities",
+      "en": "Amber Rice Plot",
+      "de": "Amber Rice Plot"
+    },
+    "182": {
+      "category": "Facilities",
+      "en": "Planting Unit",
+      "de": "Planting Unit"
+    },
+    "183": {
+      "category": "Facilities",
+      "en": "Seed-Picking Unit",
+      "de": "Seed-Picking Unit"
+    },
+    "184": {
+      "category": "Facilities",
+      "en": "Gearing Unit",
+      "de": "Gearing Unit"
+    },
+    "185": {
+      "category": "Facilities",
+      "en": "Filling Unit",
+      "de": "Filling Unit"
+    },
+    "186": {
+      "category": "Facilities",
+      "en": "Packaging Unit",
+      "de": "Packaging Unit"
+    },
+    "187": {
+      "category": "Facilities",
+      "en": "Grinding Unit",
+      "de": "Grinding Unit"
+    },
+    "188": {
+      "category": "Facilities",
+      "en": "Reactor Crucible",
+      "de": "Reactor Crucible"
+    },
+    "189": {
+      "category": "Facilities",
+      "en": "Forge of the Sky",
+      "de": "Forge of the Sky"
+    },
+    "190": {
+      "category": "Facilities",
+      "en": "Separating Unit",
+      "de": "Separating Unit"
+    },
+    "191": {
+      "category": "Facilities",
+      "en": "Electric Pylon",
+      "de": "Electric Pylon"
+    },
+    "192": {
+      "category": "Facilities",
+      "en": "Xiranite Pylon",
+      "de": "Xiranite Pylon"
+    },
+    "193": {
+      "category": "Facilities",
+      "en": "Relay Tower",
+      "de": "Relay Tower"
+    },
+    "194": {
+      "category": "Facilities",
+      "en": "Xiranite Relay",
+      "de": "Xiranite Relay"
+    },
+    "195": {
+      "category": "Facilities",
+      "en": "Thermal Bank",
+      "de": "Thermal Bank"
+    },
+    "196": {
+      "category": "Facilities",
+      "en": "Easy Stash",
+      "de": "Easy Stash"
+    },
+    "197": {
+      "category": "Facilities",
+      "en": "Memo Beacon",
+      "de": "Memo Beacon"
+    },
+    "198": {
+      "category": "Facilities",
+      "en": "Zipline Pylon",
+      "de": "Zipline Pylon"
+    },
+    "199": {
+      "category": "Facilities",
+      "en": "Zipline Tower",
+      "de": "Zipline Tower"
+    },
+    "200": {
+      "category": "Facilities",
+      "en": "Sprinkler",
+      "de": "Sprinkler"
+    },
+    "201": {
+      "category": "Facilities",
+      "en": "Marsh Gas Mk I",
+      "de": "Marsh Gas Mk I"
+    },
+    "202": {
+      "category": "Facilities",
+      "en": "Fluid Supply Unit",
+      "de": "Fluid Supply Unit"
+    },
+    "203": {
+      "category": "Facilities",
+      "en": "HE Grenade Tower",
+      "de": "HE Grenade Tower"
+    },
+    "204": {
+      "category": "Facilities",
+      "en": "Sentry Tower",
+      "de": "Sentry Tower"
+    },
+    "205": {
+      "category": "Facilities",
+      "en": "Surge Tower",
+      "de": "Surge Tower"
+    },
     "206": {
       "category": "Gear",
       "en": "Basic Armor",
       "de": "Basic Armor"
+    },
+    "207": {
+      "category": "Facilities",
+      "en": "Beam Tower",
+      "de": "Beam Tower"
     },
     "208": {
       "category": "Gear",
       "en": "Basic PPE",
       "de": "Basic PPE"
     },
+    "209": {
+      "category": "Facilities",
+      "en": "Omnidirectional Sonic Tower",
+      "de": "Omnidirectional Sonic Tower"
+    },
+    "210": {
+      "category": "Facilities",
+      "en": "Heavy Gun Tower",
+      "de": "Heavy Gun Tower"
+    },
     "211": {
       "category": "Gear",
       "en": "Basic Gauntlets",
       "de": "Basic Gauntlets"
+    },
+    "212": {
+      "category": "Facilities",
+      "en": "LN Tower",
+      "de": "LN Tower"
     },
     "213": {
       "category": "Gear",
       "en": "Basic Gloves",
       "de": "Basic Gloves"
     },
+    "214": {
+      "category": "Facilities",
+      "en": "Grenade Tower",
+      "de": "Grenade Tower"
+    },
+    "215": {
+      "category": "Facilities",
+      "en": "Medical Tower",
+      "de": "Medical Tower"
+    },
     "216": {
       "category": "Gear",
       "en": "Miner Armor",
       "de": "Miner Armor"
+    },
+    "217": {
+      "category": "Facilities",
+      "en": "Gun Tower",
+      "de": "Gun Tower"
     },
     "218": {
       "category": "Gear",
@@ -4151,6 +4466,11 @@
       "en": "Credits",
       "de": "Credits"
     },
+    "702": {
+      "category": "Facilities",
+      "en": "Transport Belt",
+      "de": "Transport Belt"
+    },
     "704": {
       "category": "Valuables Stash",
       "en": "Common Nodule [S]",
@@ -4336,6 +4656,21 @@
       "en": "Cuprium Component",
       "de": "Cuprium Component"
     },
+    "748": {
+      "category": "Facilities",
+      "en": "Conduit Inlet",
+      "de": "Conduit Inlet"
+    },
+    "749": {
+      "category": "Facilities",
+      "en": "Conduit Outlet",
+      "de": "Conduit Outlet"
+    },
+    "750": {
+      "category": "Facilities",
+      "en": "Hydro Mining Rig",
+      "de": "Hydro Mining Rig"
+    },
     "752": {
       "category": "Valuables Stash",
       "en": "Mr. Rammu",
@@ -4390,6 +4725,21 @@
       "category": "Item Files",
       "en": "Scrimshaw of the Pack",
       "de": "Scrimshaw of the Pack"
+    },
+    "763": {
+      "category": "Facilities",
+      "en": "Water Treatment Unit",
+      "de": "Water Treatment Unit"
+    },
+    "764": {
+      "category": "Facilities",
+      "en": "Deluge Tower",
+      "de": "Deluge Tower"
+    },
+    "765": {
+      "category": "Facilities",
+      "en": "AF1 Armor Fragger",
+      "de": "AF1 Armor Fragger"
     },
     "766": {
       "category": "Item Files",
@@ -4566,6 +4916,11 @@
       "en": "Rossi's Token",
       "de": "Rossi's Token"
     },
+    "815": {
+      "category": "Facilities",
+      "en": "Pipe",
+      "de": "Pipe"
+    },
     "816": {
       "category": "Item Files",
       "en": "Protocolized Weapon Pattern",
@@ -4695,6 +5050,61 @@
       "category": "Item Files",
       "en": "Echoing Dust",
       "de": "Echoing Dust"
+    },
+    "855": {
+      "category": "Facilities",
+      "en": "Expanded Crucible",
+      "de": "Expanded Crucible"
+    },
+    "856": {
+      "category": "Facilities",
+      "en": "Purification Unit",
+      "de": "Purification Unit"
+    },
+    "857": {
+      "category": "Facilities",
+      "en": "Conduit Inlet Manifold",
+      "de": "Conduit Inlet Manifold"
+    },
+    "858": {
+      "category": "Facilities",
+      "en": "Conduit Outlet Manifold",
+      "de": "Conduit Outlet Manifold"
+    },
+    "859": {
+      "category": "Facilities",
+      "en": "Acid Resistant Pump Mk II",
+      "de": "Acid Resistant Pump Mk II"
+    },
+    "860": {
+      "category": "Facilities",
+      "en": "Hyper Beam Tower",
+      "de": "Hyper Beam Tower"
+    },
+    "861": {
+      "category": "Facilities",
+      "en": "Acid Soaker Mk I",
+      "de": "Acid Soaker Mk I"
+    },
+    "862": {
+      "category": "Facilities",
+      "en": "Sledgehammer Mortar",
+      "de": "Sledgehammer Mortar"
+    },
+    "863": {
+      "category": "Facilities",
+      "en": "Tube Professor",
+      "de": "Tube Professor"
+    },
+    "864": {
+      "category": "Facilities",
+      "en": "Chubby Lung Bollard",
+      "de": "Chubby Lung Bollard"
+    },
+    "865": {
+      "category": "Facilities",
+      "en": "Miniature Tree on a Hill",
+      "de": "Miniature Tree on a Hill"
     },
     "869": {
       "category": "Gear",
@@ -5191,6 +5601,16 @@
       "en": "Devil's Licorice Drops",
       "de": "Devil's Licorice Drops"
     },
+    "1017": {
+      "category": "Facilities",
+      "en": "Tiger Cage",
+      "de": "Tiger Cage"
+    },
+    "1018": {
+      "category": "Facilities",
+      "en": "Chubby Lung Balloon",
+      "de": "Chubby Lung Balloon"
+    },
     "1019": {
       "category": "Gear",
       "en": "Qingbo Positioning Kit T1",
@@ -5260,6 +5680,11 @@
       "category": "Valuables Stash",
       "en": "Camille's Token",
       "de": "Camille's Token"
+    },
+    "1039": {
+      "category": "Facilities",
+      "en": "Sanguine Memories",
+      "de": "Sanguine Memories"
     },
     "1042": {
       "category": "Weapons",
@@ -5436,6 +5861,51 @@
       "en": "Blightshade Bezoar",
       "de": "Blightshade Bezoar"
     },
+    "1078": {
+      "category": "Facilities",
+      "en": "Howlerbeast Playground",
+      "de": "Howlerbeast Playground"
+    },
+    "1079": {
+      "category": "Facilities",
+      "en": "Shockingly Delish!",
+      "de": "Shockingly Delish!"
+    },
+    "1080": {
+      "category": "Facilities",
+      "en": "Electrocharger Model A-2",
+      "de": "Electrocharger Model A-2"
+    },
+    "1081": {
+      "category": "Facilities",
+      "en": "Torrent Gun Tower",
+      "de": "Torrent Gun Tower"
+    },
+    "1082": {
+      "category": "Facilities",
+      "en": "Gas Extractor",
+      "de": "Gas Extractor"
+    },
+    "1083": {
+      "category": "Facilities",
+      "en": "Gas Tank",
+      "de": "Gas Tank"
+    },
+    "1084": {
+      "category": "Facilities",
+      "en": "Gas Reactor Globe",
+      "de": "Gas Reactor Globe"
+    },
+    "1085": {
+      "category": "Facilities",
+      "en": "Fluid-Gas Transmuting Unit",
+      "de": "Fluid-Gas Transmuting Unit"
+    },
+    "1086": {
+      "category": "Facilities",
+      "en": "Solid-Gas Transmuting Unit",
+      "de": "Solid-Gas Transmuting Unit"
+    },
     "1087": {
       "category": "Valuables Stash",
       "en": "Weapon Supply: Awakening",
@@ -5450,6 +5920,11 @@
       "category": "Valuables Stash",
       "en": "Arms OC: Swift Walker",
       "de": "Arms OC: Swift Walker"
+    },
+    "1090": {
+      "category": "Facilities",
+      "en": "Gas Dispersing Unit",
+      "de": "Gas Dispersing Unit"
     },
     "1091": {
       "category": "Item Files",
@@ -5676,6 +6151,21 @@
       "en": "Liino's Token",
       "de": "Liino's Token"
     },
+    "1163": {
+      "category": "Facilities",
+      "en": "\"Idol Pose\" Ad Stand",
+      "de": "\"Idol Pose\" Ad Stand"
+    },
+    "1164": {
+      "category": "Facilities",
+      "en": "\"Morning Star\" Companion-Type Figurine",
+      "de": "\"Morning Star\" Companion-Type Figurine"
+    },
+    "1165": {
+      "category": "Facilities",
+      "en": "\"Ribbon Voice\" Microphone",
+      "de": "\"Ribbon Voice\" Microphone"
+    },
     "1175": {
       "category": "Weapons",
       "en": "Umbra of Frigid Eventide",
@@ -5780,6 +6270,26 @@
       "category": "Valuables Stash",
       "en": "Samivegric Salted Fin",
       "de": "Samivegric Salted Fin"
+    },
+    "1225": {
+      "category": "Facilities",
+      "en": "Amma's Tender Love",
+      "de": "Amma's Tender Love"
+    },
+    "1226": {
+      "category": "Facilities",
+      "en": "Rainbow",
+      "de": "Rainbow"
+    },
+    "1227": {
+      "category": "Facilities",
+      "en": "Hot Roast Party",
+      "de": "Hot Roast Party"
+    },
+    "1228": {
+      "category": "Facilities",
+      "en": "Lucid Dream",
+      "de": "Lucid Dream"
     },
     "1232": {
       "category": "Gear",
@@ -6386,6 +6896,61 @@
       "en": "Spirit Money",
       "de": "Spirit Money"
     },
+    "1364": {
+      "category": "Facilities",
+      "en": "Relishroom Plot",
+      "de": "Relishroom Plot"
+    },
+    "1365": {
+      "category": "Facilities",
+      "en": "Pingtuber Plot",
+      "de": "Pingtuber Plot"
+    },
+    "1366": {
+      "category": "Facilities",
+      "en": "Ballpea Plot",
+      "de": "Ballpea Plot"
+    },
+    "1367": {
+      "category": "Facilities",
+      "en": "Whitemelon Plot",
+      "de": "Whitemelon Plot"
+    },
+    "1368": {
+      "category": "Facilities",
+      "en": "Oilseed Bloom Plot",
+      "de": "Oilseed Bloom Plot"
+    },
+    "1369": {
+      "category": "Facilities",
+      "en": "Crunchcane Plot",
+      "de": "Crunchcane Plot"
+    },
+    "1370": {
+      "category": "Facilities",
+      "en": "Matoberry Plot",
+      "de": "Matoberry Plot"
+    },
+    "1371": {
+      "category": "Facilities",
+      "en": "Cabbage Plot",
+      "de": "Cabbage Plot"
+    },
+    "1372": {
+      "category": "Facilities",
+      "en": "Sourberry Plot",
+      "de": "Sourberry Plot"
+    },
+    "1373": {
+      "category": "Facilities",
+      "en": "Lung by the Lantern",
+      "de": "Lung by the Lantern"
+    },
+    "1374": {
+      "category": "Facilities",
+      "en": "Redistribution Made Manifest",
+      "de": "Redistribution Made Manifest"
+    },
     "1380": {
       "category": "Gear",
       "en": "Type 50 Yinglung Beacon",
@@ -6776,6 +7341,11 @@
       "en": "Vitrified Indigo",
       "de": "Vitrified Indigo"
     },
+    "1569": {
+      "category": "Facilities",
+      "en": "Rocking Nuli",
+      "de": "Rocking Nuli"
+    },
     "1995": {
       "category": "Weapons",
       "en": "Raid Comet",
@@ -6790,6 +7360,41 @@
       "category": "Weapons",
       "en": "Star of Tomorrow",
       "de": "Star of Tomorrow"
+    },
+    "2041": {
+      "category": "Facilities",
+      "en": "Rebuilding Supply Port",
+      "de": "Rebuilding Supply Port"
+    },
+    "2042": {
+      "category": "Facilities",
+      "en": "Forge of Luminance",
+      "de": "Forge of Luminance"
+    },
+    "2043": {
+      "category": "Facilities",
+      "en": "Bipolar Forge of Luminance",
+      "de": "Bipolar Forge of Luminance"
+    },
+    "2044": {
+      "category": "Facilities",
+      "en": "Forge of Equilibrium",
+      "de": "Forge of Equilibrium"
+    },
+    "2045": {
+      "category": "Facilities",
+      "en": "Sweet Prayer",
+      "de": "Sweet Prayer"
+    },
+    "2046": {
+      "category": "Facilities",
+      "en": "Forge of Sweetness",
+      "de": "Forge of Sweetness"
+    },
+    "2047": {
+      "category": "Facilities",
+      "en": "Eukaryotic Prince",
+      "de": "Eukaryotic Prince"
     },
     "aic-fieldwork-cqb-armor": {
       "category": "Gear (v1.6 preview)",
