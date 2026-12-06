@@ -22,15 +22,21 @@ test("TYRANNY validation forbids promotion to any general leaderboard",()=>{
  const page=read("src/components/pages/EndfieldLeaderboard.astro");
  assert.match(page,/event\.id===run\.eventId&&event\.kind==="boss"/);
 });
-test("TYRANNY dates, bilingual routes, demo and original artwork path",()=>{
+test("TYRANNY dates, shared bilingual leaderboard, demo and original artwork path",()=>{
  const md=read("src/content/leaderboard-events/tyranny.md");
  for(const value of ["bosses: [triaggelos, nefarith]","challengePhase: 8",'startsOn: "2026-12-02"','endsOn: "2027-01-06"','time: "06:37"',"https://youtu.be/t3lPZ8COQSs?is=pOIjVImp2-oJcrx1","Phase VIII","Keine Potenzialbeschränkung","No potential restrictions"])assert.ok(md.includes(value),value);
  assert.equal(eventState(event,"2027-01-06"),"active");
  assert.equal(eventState(event,"2027-01-07"),"archived");
- for(const prefix of ["","en/"])assert.ok(existsSync("src/pages/"+prefix+"endfield/leaderboard/event/tyranny/index.astro"));
+ for(const prefix of ["","en/"]){
+  assert.ok(existsSync("src/pages/"+prefix+"endfield/leaderboard/index.astro"));
+  assert.ok(!existsSync("src/pages/"+prefix+"endfield/leaderboard/event/tyranny/index.astro"));
+ }
+ assert.ok(!existsSync("src/components/pages/TyrannyLeaderboard.astro"));
+ assert.doesNotMatch(read("src/lib/i18n/site.mjs"),/leaderboard\/event\/tyranny/);
  const panel=read("src/components/endfield/LeaderboardEventPanel.astro");
  assert.match(panel,/!archived&&event\.challengeDemo\?\.boss===boss\.slug/);
  assert.match(panel,/data-challenge-boss-rows/);
+ assert.doesNotMatch(panel,/cl-event-detail-link|standalone|eventPath/);
  const asset="public/images/endfield/leaderboard/tyranny.webp";
  if(existsSync(asset)){
    const raw=readFileSync(asset);
@@ -50,8 +56,10 @@ test("TYRANNY uses a separate original 16:9 background with shared 5 percent opa
    assert.ok(rule);
    assert.ok(rule.includes("background-size:cover")&&rule.includes("background-position:center center")&&rule.includes("opacity:.05"));
  }
- const detail=read("src/components/pages/TyrannyLeaderboard.astro");
- assert.ok(detail.includes("event.backgroundImage")&&detail.includes("--cl-event-background"));
+ const shared=read("src/components/endfield/LeaderboardEvent.astro");
+ assert.ok(shared.includes("backgroundImage")&&shared.includes("--cl-event-background"));
+ const panel=read("src/components/endfield/LeaderboardEventPanel.astro");
+ assert.ok(panel.includes("data-event-background={background}")&&panel.includes("--cl-archive-background"));
 });
 
 test("TYRANNY placeholder belongs exclusively to Triaggelos with original run data",()=>{
