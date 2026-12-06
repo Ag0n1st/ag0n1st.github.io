@@ -88,6 +88,22 @@ if(root){
     });
     choose(available?2:1);
   }
+  for(const switcher of root.querySelectorAll<HTMLElement>("[data-challenge-boss-switch]")){
+    const result=switcher.closest<HTMLElement>(".cl-event-results");
+    const choices=[...switcher.querySelectorAll<HTMLButtonElement>("[data-challenge-boss-choice]")];
+    const rows=[...result?.querySelectorAll<HTMLTableSectionElement>("[data-challenge-boss-rows]")??[]];
+    const notes=[...result?.querySelectorAll<HTMLElement>("[data-challenge-boss-note]")??[]];
+    const title=result?.querySelector<HTMLElement>("[data-challenge-boss-title]");
+    function choose(boss:string){
+      const choice=choices.find(button=>button.dataset.challengeBossChoice===boss);
+      if(!choice)return;
+      for(const button of choices)button.setAttribute("aria-pressed",String(button===choice));
+      for(const section of rows)section.hidden=section.dataset.challengeBossRows!==boss;
+      for(const note of notes)note.hidden=note.dataset.challengeBossNote!==boss;
+      if(title)title.textContent=choice.dataset.bossLabel??boss;
+    }
+    for(const choice of choices)choice.addEventListener("click",()=>choose(choice.dataset.challengeBossChoice??""));
+  }
   addEventListener("popstate",restore);
   restore();
 }
