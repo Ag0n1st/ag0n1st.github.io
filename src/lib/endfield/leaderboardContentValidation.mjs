@@ -32,8 +32,18 @@ export function validateLeaderboardEntries({events,runs,bossSlugs,operatorSlugs}
     if(eventById.has(event.eventId))fail(context,"duplicate event ID");
     eventById.set(event.eventId,event);
     const kind=event.kind??"boss";
-    if(!["boss","contingency-contract"].includes(kind))fail(context,"unknown event kind");
+    if(!["boss","contingency-contract","boss-challenge"].includes(kind))fail(context,"unknown event kind");
     if(kind==="boss"&&!knownBosses.has(event.boss))fail(context,"unknown boss "+event.boss);
+    if(kind==="boss-challenge"){
+      if(event.boss!==undefined||!Array.isArray(event.bosses)||event.bosses.length<2||new Set(event.bosses).size!==event.bosses.length||event.bosses.some(boss=>!knownBosses.has(boss)))fail(context,"invalid challenge boss list");
+      if(!Number.isSafeInteger(event.challengePhase)||event.challengePhase<1)fail(context,"invalid challenge phase");
+      if(event.demoRun||event.demoRunId)fail(context,"challenge demos must use challengeDemo");
+      const demo=event.challengeDemo;
+      if(demo){
+        if(!event.bosses?.includes(demo.boss)||parseIngameTime(demo.time)===null||!youtubeHost(demo.video))fail(context,"invalid challenge demo");
+        if(demo.team?.length!==4||new Set(demo.team.map(x=>x.slug)).size!==4||demo.team.some(member=>!knownOperators.has(member.slug)||!Number.isInteger(member.potential)||member.potential<0||member.potential>5))fail(context,"invalid challenge demo team");
+      }
+    }else if(event.bosses!==undefined||event.challengePhase!==undefined||event.challengeDemo!==undefined)fail(context,"challenge fields only allowed on challenge events");
     if(kind==="contingency-contract"&&event.boss!==undefined)fail(context,"Contingency Contract must not define a boss");
     if(kind==="contingency-contract"&&event.demoRun){
       if(!Number.isSafeInteger(event.demoRun.points)||event.demoRun.points<0)fail(context,"invalid demo score");
@@ -81,7 +91,13 @@ export function validateLeaderboardEntries({events,runs,bossSlugs,operatorSlugs}
       else {
         const kind=event.kind??"boss";
         if(event.version!==run.version)fail(context,"version differs from event");
-        if(kind==="boss"){
+        if(kind!=="boss-challenge"&&run.challengePhase!==undefined)fail(context,"challenge phase only allowed on challenge runs");
+        if(kind==="boss-challenge"){
+          if(!event.bosses?.includes(run.boss))fail(context,"boss differs from challenge");
+          if(run.challengePhase!==event.challengePhase)fail(context,"challenge phase differs from event");
+          if(run.points!==undefined||run.ccWeek!==undefined)fail(context,"challenge runs use time only");
+          if(run.eligibleForCommunity!==false)fail(context,"challenge runs are never eligible for Community Boss Leaderboard");
+        }else if(kind==="boss"){
           if(event.boss!==run.boss)fail(context,"boss differs from event");
           if(run.points!==undefined)fail(context,"boss run must not include points");
           if(run.ccWeek!==undefined)fail(context,"boss run must not include CC week");
@@ -96,6 +112,7 @@ export function validateLeaderboardEntries({events,runs,bossSlugs,operatorSlugs}
       if(!slug.startsWith("events/"+run.eventId+"/"))fail(context,"event run must be inside events/<eventId>/");
     }else{
       if(run.eligibleForCommunity)fail(context,"eligibleForCommunity is only for event runs");
+      if(run.challengePhase!==undefined)fail(context,"challenge runs require an event");
       if(run.points!==undefined)fail(context,"general boss runs must not include points");
       if(run.ccWeek!==undefined)fail(context,"general boss run must not include CC week");
       if(!slug.startsWith("general/"+run.boss+"/"))fail(context,"general run must be inside general/<boss>/");
