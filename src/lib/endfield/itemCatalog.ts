@@ -33,7 +33,7 @@ export function getProvisionalGear(id:string){return v17Gear.items.find(x=>x.id=
 for(const row of officialItems.items){
   if(!/^\d+$/.test(row.id) || items.has(row.id))
     throw new Error("Invalid or duplicate SKPORT item ID: "+row.id);
-  if(row.iconPath && !/^\/images\/endfield\/(?:operators\/(?:icons\/\d+|[a-z0-9-]+\/cover)|(?:weapons|gear|materials|valuables)\/\d+)\.webp$/.test(row.iconPath))
+  if(row.iconPath && !/^\/images\/endfield\/(?:operators\/(?:icons\/\d+|[a-z0-9-]+\/cover)|(?:weapons|gear|materials|valuables|facilities)\/\d+)\.webp$/.test(row.iconPath))
     throw new Error("Unsafe SKPORT static item path: "+row.id);
   items.set(row.id,row);
 }
@@ -65,7 +65,7 @@ for(const item of releaseItems.values()){
   const key=item.categories[0]+"::"+normalizedId(item.name);
   if(!namedIndex.has(key)&&!ambiguousOfficial.has(key))namedIndex.set(key,item);
 }
-export function resolveOfficialItem(reference:string,category:"Weapons"|"Gear"):EndfieldCatalogItem|undefined{
+export function resolveOfficialItem(reference:string,category:"Weapons"|"Gear"|"Facilities"):EndfieldCatalogItem|undefined{
   const direct=items.get(reference)??releaseItems.get(reference);
   if(direct?.categories.includes(category))return direct;
   return namedIndex.get(category+"::"+normalizedId(reference));
@@ -108,3 +108,6 @@ export const endfieldPackageCatalogMeta={
   items:packageItems.size,
   cached:[...packageItems.values()].filter(x=>x.cacheStatus==="cached").length
 };
+
+/** Official facility lookup uses the same canonical catalogue IDs and local icons. */
+export const getEndfieldFacility=(reference:string|number)=>resolveOfficialItem(String(reference),"Facilities");

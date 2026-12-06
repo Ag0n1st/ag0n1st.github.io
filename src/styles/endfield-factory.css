@@ -45,3 +45,5 @@
 @media(prefers-reduced-motion:reduce){.factory-chevron{transition:none}}
 
 .factory-blueprint-image{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#10141d}.factory-blueprint-code{display:block;overflow-wrap:anywhere;user-select:all;color:#c5f6fa;background:#171c28;padding:8px;border-radius:6px;font-size:12px}.factory-video-body [data-copy-status]{display:block;color:#a8e4ed;font-size:11px}
+
+.factory-facility-icons{display:flex;flex:0 0 auto;align-items:center;gap:3px}.factory-facility-icons img{display:block;width:48px;height:48px;object-fit:contain}@media(max-width:570px){.factory-facility-icons img{width:32px;height:32px}.factory-rate-label{gap:6px}}

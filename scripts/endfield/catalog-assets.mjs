@@ -17,7 +17,8 @@ const CATALOG_FOLDERS=Object.freeze({
   Weapons:"weapons",
   Gear:"gear",
   "Item Files":"materials",
-  "Valuables Stash":"valuables"
+  "Valuables Stash":"valuables",
+  Facilities:"facilities"
 });
 function destinationFor(item) {
   const dir=CATALOG_FOLDERS[item.category];
@@ -26,7 +27,7 @@ function destinationFor(item) {
   return {file:resolve(ROOT,relative),url:"/images/endfield/"+relative};
 }
 const MANIFEST=resolve("src/data/endfield/catalog/items.json");
-const LABELS=["Operators","Weapons","Gear","Item Files","Valuables Stash"];
+const LABELS=["Operators","Weapons","Gear","Item Files","Valuables Stash","Facilities"];
 const IMAGE_HOST="static.skport.com";
 const SAFE_ID=/^\d+$/;
 const CDN_MAX_BYTES=10*1024*1024;
