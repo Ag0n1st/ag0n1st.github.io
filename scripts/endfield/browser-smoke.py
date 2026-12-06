@@ -1479,7 +1479,9 @@ def smoke_i18n(page, base_url, width):
             verify(example.count()==1 and example.is_visible() and example.locator(".cl-run-time a").get_attribute("href")=="https://youtu.be/t3lPZ8COQSs?is=pOIjVImp2-oJcrx1" and
                    example.locator(".cl-run-time a").inner_text().startswith("06:37") and
                    example.locator(".cl-operator-potential").all_inner_texts()==["P0","P0","P0","P0"] and
-                   example.locator('.cl-team-operator img[src="/images/endfield/operators/icons/1993.webp"]').count()==1,
+                   example.locator('.cl-team-operator img[src="/images/endfield/operators/kay/official-icon.webp"]').count()==1 and
+                   example.locator(".cl-team-operator img").count()==4 and
+                   example.locator(".cl-team-operator img").evaluate_all("(imgs)=>imgs.every(im=>im.complete && im.naturalWidth===120 && im.naturalHeight===120)"),
                    label+": "+lang+" Triaggelos placeholder is labelled and includes all four real icons")
         else:
             verify(challenge.locator('[data-run-status="demo"]').count()==0,label+": "+lang+" archived event excludes demo")

@@ -1,0 +1,30 @@
+name: Refresh official Kay operator artwork
+on:
+  push:
+    branches: [fix/kay-official-team-icon]
+    paths: [".github/workflows/cache-kay-official-artwork.yml"]
+permissions:
+  contents: write
+jobs:
+  artwork:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/endfield/cache-kay-official-artwork.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/endfield/check-budget.mjs
+      - name: Commit verified Kay images
+        run: |
+          git add public/images/endfield/operators/kay/official-icon.webp public/images/endfield/operators/kay/official-portrait.webp src/data/endfield/catalog/operator-official-artwork.json src/data/endfield/endfieldle-roster.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cache Kay official GRYPHLINE square icon and portrait"
+          git push origin HEAD:fix/kay-official-team-icon

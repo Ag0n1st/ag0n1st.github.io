@@ -775,8 +775,8 @@
       "weaponType": "Polearm",
       "releaseVersion": "v1.7",
       "assets": {
-        "icon": "/images/endfield/operators/icons/1993.webp",
-        "portrait": "/images/endfield/operators/kay/cover.webp",
+        "icon": "/images/endfield/operators/kay/official-icon.webp",
+        "portrait": "/images/endfield/operators/kay/official-portrait.webp",
         "cover": "/images/endfield/operators/kay/cover.webp",
         "splash": "/images/endfield/operators/kay/illustration.webp",
         "banner": "/images/endfield/operators/kay/banner.webp"

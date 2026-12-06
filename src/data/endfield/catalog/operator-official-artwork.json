@@ -2561,8 +2561,8 @@
     {
       "operator": "Kay",
       "slug": "kay",
-      "siteKey": "kay",
-      "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1993",
+      "siteKey": "sweetpie",
+      "sourcePage": "https://endfield.gryphline.com/en-us/operator",
       "assets": {
         "skport-cover": {
           "path": "/images/endfield/operators/kay/cover.webp",
@@ -2611,6 +2611,36 @@
           "sourceField": "skills.ultimate.iconUrl",
           "status": "cached",
           "bytes": 2264
+        },
+        "official-icon": {
+          "path": "/images/endfield/operators/kay/official-icon.webp",
+          "source": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/sweetpie.15f224cd.png",
+          "status": "cached",
+          "size": [
+            120,
+            120
+          ],
+          "sourceSize": [
+            120,
+            120
+          ],
+          "sha256": "652861bee7e5f4741b8a5bd96f55d7ecc349e5075575cb8617d306fcaa665703",
+          "bytes": 8608
+        },
+        "official-portrait": {
+          "path": "/images/endfield/operators/kay/official-portrait.webp",
+          "source": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/sweetpie.b91ebec1.png",
+          "status": "cached",
+          "size": [
+            303,
+            386
+          ],
+          "sourceSize": [
+            303,
+            386
+          ],
+          "sha256": "86fb17ac8ea8106accf40299590bca201a44d036d8f719646547a43481db815e",
+          "bytes": 46844
         }
       }
     }

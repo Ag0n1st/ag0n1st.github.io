@@ -1,7 +1,7 @@
 ---
 import EndfieldPlaceholder from "../../layouts/EndfieldPlaceholder.astro";
 import {featuredBosses} from "../../lib/endfield/threatCatalog";
-import {getOperatorImageUrl} from "../../lib/endfield/operatorAssets";
+import {getOperatorTeamIconUrl} from "../../lib/endfield/operatorAssets";
 import {displayLeaderboardRows,flagForCountry} from "../../lib/endfield/leaderboardRanking.mjs";
 import leaderboard from "../../data/endfield/community-leaderboard.json";
 import {loadLeaderboardContent} from "../../lib/endfield/leaderboardContent";
@@ -99,7 +99,7 @@ const generalLeaderboard={...leaderboard,verifiedRuns:generalRuns};
                   <td class="cl-team">
                     <span class="cl-team-items">
                       {run.team.map(member=><span class="cl-team-operator" title={member.slug.charAt(0).toUpperCase()+member.slug.slice(1)+" · P"+member.potential} aria-label={member.slug+" P"+member.potential}>
-                        {getOperatorImageUrl(member.slug,"official-icon") && <img src={getOperatorImageUrl(member.slug,"official-icon")} alt={member.slug} width="42" height="42" loading="lazy" decoding="async"/>}
+                        {getOperatorTeamIconUrl(member.slug) && <img src={getOperatorTeamIconUrl(member.slug)} alt={member.slug} width="42" height="42" loading="lazy" decoding="async"/>}
                         <span class:list={["cl-operator-potential",{"is-p5":member.potential===5}]}>P{member.potential}</span>
                       </span>)}
                     </span>

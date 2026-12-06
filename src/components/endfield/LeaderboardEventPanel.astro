@@ -1,9 +1,8 @@
 ---
 import {existsSync} from "node:fs";
 import {featuredBosses} from "../../lib/endfield/threatCatalog";
-import {findOperatorCatalogItem} from "../../lib/endfield/itemCatalog";
 import leaderboard from "../../data/endfield/community-leaderboard.json";
-import {getOperatorImageUrl} from "../../lib/endfield/operatorAssets";
+import {getOperatorTeamIconUrl} from "../../lib/endfield/operatorAssets";
 import {rankVerifiedRuns,rankContingencyContractWeek,rankChallengeBossRuns,flagForCountry} from "../../lib/endfield/leaderboardRanking.mjs";
 import {berlinDayKey} from "../../lib/endfield/eventLifecycle.mjs";
 import type {loadLeaderboardContent} from "../../lib/endfield/leaderboardContent";
@@ -23,7 +22,6 @@ const bannerAvailable=existsSync("public"+event.image);
 const background=existsSync("public"+event.backgroundImage)?event.backgroundImage:"";
 const phaseLabel=event.challengePhase===8?"VIII":String(event.challengePhase??"");
 const eventPath=(en?"/en":"")+"/endfield/leaderboard/event/"+event.id+"/";
-const iconFor=(slug:string)=>getOperatorImageUrl(slug,"official-icon")??findOperatorCatalogItem(slug)?.iconPath;
 const weekTwoAvailable=isContract&&Boolean(event.weekTwoStartsOn)&&berlinDayKey()>=event.weekTwoStartsOn!;
 const defaultCcWeek=weekTwoAvailable?2:1;
 const verified=isContract?[]:
@@ -124,7 +122,7 @@ const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo")
               <td class="cl-player">{run.discordName}{run.status==="demo"&&<span class="cl-placeholder-label">{l("Platzhalter","Placeholder")}</span>}</td>
               <td class="cl-country">{isGermanFlag(run.countryCode) ? <span class="cl-country-flag cl-flag-de" role="img" aria-label={countryName(run.countryCode)} title={countryName(run.countryCode)}></span> : <span role="img" aria-label={countryName(run.countryCode)}>{flagForCountry(run.countryCode)}</span>}</td>
               <td class="cl-team"><span class="cl-team-items">{run.team.map(member=><span class="cl-team-operator" title={member.slug+" · P"+member.potential}>
-                {iconFor(member.slug)&&<img src={iconFor(member.slug)} alt={member.slug} width="42" height="42" loading="lazy" decoding="async"/>}
+                {getOperatorTeamIconUrl(member.slug)&&<img src={getOperatorTeamIconUrl(member.slug)} alt={member.slug} width="42" height="42" loading="lazy" decoding="async"/>}
                 <span class:list={["cl-operator-potential",{"is-p5":member.potential===5}]}>P{member.potential}</span>
               </span>)}</span></td>
               {isContract&&<td class="cl-run-points"><span class="cl-cc-score" aria-label={l(`${run.points} Punkte`,`${run.points} points`)}><span class="cl-cc-score-value" aria-hidden="true">{run.points}</span><span class="cl-cc-score-mark" aria-hidden="true"></span></span></td>}
