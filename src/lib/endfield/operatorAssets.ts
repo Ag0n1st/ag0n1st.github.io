@@ -1,5 +1,6 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
+import roster from "../../data/endfield/endfieldle-roster.json";
 
 // Use repository assets when available. A CDN URL is only a transitional
 // fallback; all published HTML remains fully static and requires no database.
@@ -39,4 +40,15 @@ export function getGuideThumbnailUrl(videoUrl?:string):string|undefined{
   const name=id+".webp",root="public/images/endfield/video-thumbnails";
   return existsSync(join(process.cwd(),root,name))
     ?"/images/endfield/video-thumbnails/"+name:undefined;
+}
+
+/** Team portraits always prefer the dedicated official square icon.
+ * Until a newly released operator has one, use the existing verified local roster icon.
+ */
+export function getOperatorTeamIconUrl(slug:string):string|undefined{
+  const official=getOperatorImageUrl(slug,"official-icon");
+  if(official)return official;
+  const fallback=roster.operators.find(row=>row.id===slug)?.assets.icon;
+  if(fallback&&/^\/images\/endfield\/operators\/(?:icons\/\d+|[a-z0-9-]+\/(?:official-icon|cover))\.webp$/.test(fallback)&&existsSync(join(process.cwd(),"public",fallback.slice(1))))return fallback;
+  return undefined;
 }

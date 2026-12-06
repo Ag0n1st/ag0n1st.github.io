@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync,existsSync} from "node:fs";
+import {createHash} from "node:crypto";
 const read=path=>readFileSync(path,"utf8");
 const json=path=>JSON.parse(read(path));
 const catalog=json("src/data/endfield/catalog/items.json");
@@ -119,4 +120,25 @@ test("Minghe is the German Silberfluss route; English Argent Flow and Kay routes
  assert.ok(de.includes('entry.data.operator==="argent-flow"?"minghe"'));
  assert.ok(enRoutes.includes("localizeOperatorGuide"));
  assert.ok(index.includes("slugDe:"));
+});
+
+test("Kay and Silberfluss have genuine GRYPHLINE square icons and common team resolution",()=>{
+ for(const [slug,stem] of [["kay","sweetpie"],["argent-flow","minghe"]]){
+  const row=official.items.find(x=>x.slug===slug);
+  const asset=row.assets["official-icon"];
+  assert.equal(asset.path,"/images/endfield/operators/"+slug+"/official-icon.webp");
+  assert.ok(asset.source.startsWith("https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/"+stem+"."));
+  assert.deepEqual(asset.size,[120,120]);
+  const bytes=readFileSync("public"+asset.path);
+  assert.equal(createHash("sha256").update(bytes).digest("hex"),asset.sha256);
+  assert.equal(roster.operators.find(x=>x.id===slug).assets.icon,asset.path);
+ }
+ const kay=official.items.find(x=>x.slug==="kay");
+ assert.ok(existsSync("public"+kay.assets["official-portrait"].path));
+ for(const p of ["src/components/pages/EndfieldLeaderboard.astro","src/components/endfield/LeaderboardEventPanel.astro"]){
+  assert.ok(read(p).includes("getOperatorTeamIconUrl(member.slug)"));
+ }
+ const resolver=read("src/lib/endfield/operatorAssets.ts");
+ assert.ok(resolver.includes('getOperatorImageUrl(slug,"official-icon")'));
+ assert.ok(resolver.includes("roster.operators.find(row=>row.id===slug)?.assets.icon"));
 });
