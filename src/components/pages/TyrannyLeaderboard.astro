@@ -15,7 +15,7 @@ if(!event)throw new Error("Missing TYRANNY event");
 const state=eventState(event);
 const background=existsSync("public"+event.backgroundImage)?event.backgroundImage:"";
 ---
-<EndfieldPlaceholder title="TYRANNY" kicker="ARKNIGHTS: ENDFIELD · EVENT LEADERBOARD" active="leaderboard" lang={lang} description={l("TYRANNY – Schattenmonument: Triaggelos und Nefarith, Phase VIII.","TYRANNY – Umbral Monument: Triaggelos and Nefarith, Phase VIII.")} image={background||undefined}>
+<EndfieldPlaceholder title="TYRANNY" kicker="ARKNIGHTS: ENDFIELD · EVENT LEADERBOARD" active="leaderboard" lang={lang} description={l("TYRANNY – Schattenmonument: Triaggelos und Nefarith, Phase VIII.","TYRANNY – Umbral Monument: Triaggelos and Nefarith, Phase VIII.")} image={existsSync("public"+event.image)?event.image:undefined}>
   <main class="endfield-utility-page section-wrap cl-page">
     <a class="cl-event-detail-link" href={(en?"/en":"")+"/endfield/leaderboard/"}>{l("← Zurück zum Community Leaderboard","← Back to Community Leaderboard")}</a>
     <h1>TYRANNY<span class="title-period">.</span></h1>

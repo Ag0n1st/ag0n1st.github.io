@@ -37,3 +37,19 @@ test("TYRANNY dates, bilingual routes, demo and original artwork path",()=>{
    assert.equal(createHash("sha256").update(raw).digest("hex"),"a11385a5af63827894111299b57cd9719a5d957a5af812b59365e77a86cf485a","preserve exact original upload");
  }else assert.match(panel,/bannerAvailable\?/);
 });
+
+test("TYRANNY uses a separate original 16:9 background with shared 5 percent opacity",()=>{
+ const md=read("src/content/leaderboard-events/tyranny.md");
+ assert.match(md,/^image: "\/images\/endfield\/leaderboard\/tyranny\.webp"$/m);
+ assert.match(md,/^backgroundImage: "\/images\/endfield\/leaderboard\/tyranny-background\.webp"$/m);
+ const bytes=readFileSync("public/images/endfield/leaderboard/tyranny-background.webp");
+ assert.equal(createHash("sha256").update(bytes).digest("hex"),"293cd824befd699e7553e906b335412c7856a714878f415c319c47c2ccd7d8a9");
+ const css=read("src/styles/endfield-leaderboard.css");
+ for(const selector of ["cl-event-container","cl-event-archive-panel"]){
+   const rule=css.split("\n").find(line=>line.startsWith("."+selector+"::before{"));
+   assert.ok(rule);
+   assert.ok(rule.includes("background-size:cover")&&rule.includes("background-position:center center")&&rule.includes("opacity:.05"));
+ }
+ const detail=read("src/components/pages/TyrannyLeaderboard.astro");
+ assert.ok(detail.includes("event.backgroundImage")&&detail.includes("--cl-event-background"));
+});

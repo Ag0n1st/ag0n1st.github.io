@@ -8,7 +8,7 @@ version: v1.7
 startsOn: "2026-12-02"
 endsOn: "2027-01-06"
 image: "/images/endfield/leaderboard/tyranny.webp"
-backgroundImage: "/images/endfield/leaderboard/tyranny.webp"
+backgroundImage: "/images/endfield/leaderboard/tyranny-background.webp"
 rulebookUrl: "https://bit.ly/3WEuGwD"
 challengeDemo:
   boss: nefarith
