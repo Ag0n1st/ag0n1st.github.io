@@ -12,7 +12,7 @@ test("Endfield nav has eleven entries after Roulette launch, excludes three form
     assert.ok(!nav.includes(term),"removed stand-alone navigation: "+term);
  assert.match(nav,/key: "cheatsheets"/);
  assert.match(nav,/cheatsheets:"\/en\/endfield\/cheatsheets\/"/);
- assert.match(nav,/new Set\(\["factory","checklist"\]\)/);
+ assert.match(nav,/new Set\(\["checklist"\]\)/);
 });
 test("Cheat Sheets integrates Gacha System after Refinement while keeping other references bilingual",()=>{
  const page=read("src/components/pages/EndfieldCheatSheets.astro");
