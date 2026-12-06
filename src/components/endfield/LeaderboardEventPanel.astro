@@ -40,7 +40,15 @@ const defaultRows=groups.find(group=>isChallenge?group.boss===initialBoss:group.
 const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo");
 ---
 <div id={`cl-event-panel-${event.id}${archived?"-archive":""}`} class:list={["cl-event-panel",{"cl-event-archive-panel":archived}]} data-event-panel={event.id} data-event-background={background} hidden={hidden} data-event-archived={archived?"true":"false"} style={archived&&background ? '--cl-archive-background:url("'+background+'")' : undefined}>
-      {archived && <p class="cl-archive-final-label">{l("Abgeschlossen · Endergebnisse","Finished · Final standings")}</p>}
+      {archived && <div class="cl-archive-head">
+        <p class="cl-archive-final-label">{l("Abgeschlossen · Endergebnisse","Finished · Final standings")}</p>
+        {event.achievement&&<span class="cl-event-achievement"
+          data-event-achievement={event.id}
+          data-achievement-tooltip={l(event.achievement.tooltipDe,event.achievement.tooltipEn)}
+          role="img" tabindex="0" aria-label={l(event.achievement.tooltipDe,event.achievement.tooltipEn)}>
+          <img src={event.achievement.image} width="160" height="160" alt="" aria-hidden="true" decoding="async"/>
+        </span>}
+      </div>}
       {upcoming && <p class="cl-event-upcoming-notice" role="status">{l("Bevorstehendes Event · Start am ","Upcoming event · Starts on ")}{shortDate(event.startsOn)}{event.startsOn.slice(0,4)}</p>}
       <div class="cl-event-feature">
         {bannerAvailable?<img class="cl-event-banner" src={event.image} width={isChallenge?1536:800} height={isChallenge?614:320} alt={l(`${event.title} – Event-Banner`,`${event.title} – event banner`)} loading="eager" decoding="async" />:

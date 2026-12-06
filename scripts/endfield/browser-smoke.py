@@ -1353,6 +1353,14 @@ def smoke_i18n(page, base_url, width):
                    cc_archived.locator('[data-cc-week-rows="2"] .cl-run-points').inner_text()=="54" and
                    cc_archived.locator('[data-cc-week-rows="2"] .cl-player').inner_text()=="Ag0n1st",
                    label+": "+lang+" archived CC defaults to 54-point Week 2")
+            active_badges=event.locator(".cl-event-head [data-event-achievement]:visible").evaluate_all("(els)=>els.map(el=>el.dataset.eventAchievement)")
+            cc_badge=cc_archived.locator('[data-event-achievement="contingency-contract-v16"]')
+            verify(cc_badge.is_visible() and
+                   cc_badge.locator('img[src="/images/endfield/leaderboard/contingency-contract-v16-achievement.webp"]').count()==1 and
+                   cc_badge.locator("img").evaluate("(im)=>im.complete && im.naturalWidth===1191") and
+                   ("Discord-Achievement" if lang=="de" else "Discord achievement") in cc_badge.get_attribute("aria-label") and
+                   cc_badge.get_attribute("data-achievement-tooltip")==cc_badge.get_attribute("aria-label"),
+                   label+": "+lang+" archived CC achievement preserves artwork and localised tooltip")
             cc_archived.locator('[data-cc-week-choice="1"]').click()
             verify(cc_archived.locator('[data-cc-week-rows="1"] .cl-run-points').inner_text()=="48" and
                    cc_archived.locator('[data-cc-week-rows="2"]').is_hidden(),
@@ -1362,8 +1370,24 @@ def smoke_i18n(page, base_url, width):
             verify(duality_archive.is_visible() and
                    duality_archive.locator(".cl-rank-row").count()==2,
                    label+": "+lang+" Duality's completed verified records remain archived")
+            duality_badge=duality_archive.locator('[data-event-achievement="duality"]')
+            verify(duality_badge.is_visible() and cc_badge.is_hidden() and
+                   duality_badge.locator('img[src="/images/endfield/leaderboard/duality-achievement.webp"]').count()==1 and
+                   duality_badge.locator("img").evaluate("(im)=>im.complete && im.naturalWidth===160 && im.naturalHeight===160") and
+                   ("Discord-Achievement „Duality“" if lang=="de" else "Discord achievement ‘Duality’") in duality_badge.get_attribute("aria-label") and
+                   duality_badge.get_attribute("data-achievement-tooltip")==duality_badge.get_attribute("aria-label") and
+                   event.locator(".cl-event-head [data-event-achievement]:visible").evaluate_all("(els)=>els.map(el=>el.dataset.eventAchievement)")==active_badges,
+                   label+": "+lang+" archive selection shows only its own achievement without changing active header")
+            duality_badge.focus()
+            page.wait_for_timeout(180)
+            verify(duality_badge.evaluate("(el)=>document.activeElement===el && getComputedStyle(el,'::after').visibility==='visible' && Number(getComputedStyle(el,'::after').opacity)>0.95"),
+                   label+": "+lang+" archived achievement tooltip works on keyboard focus")
+            check_overflow(page,label+" "+lang+" open achievement archive")
+            page.reload()
+            verify(archive.evaluate("(el)=>el.open") and duality_badge.is_visible() and cc_badge.is_hidden(),
+                   label+": "+lang+" archived achievement survives direct event URL reload")
             archive.locator(":scope > summary").click()
-            verify(not archive.evaluate("(el)=>el.open"),
+            verify(not archive.evaluate("(el)=>el.open") and duality_badge.is_hidden(),
                    label+": "+lang+" closed event archive is keyboard accessible")
             check_overflow(page,label+" "+lang+" event archive")
         boss_cards=root.locator("[data-boss-choice]")
