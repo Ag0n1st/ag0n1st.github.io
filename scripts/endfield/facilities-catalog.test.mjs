@@ -25,3 +25,12 @@ test("Imported Facilities have canonical IDs, source, local WebPs and editable t
  assert.equal(category.officialId,"5");assert.equal(rows.length,category.count);assert.equal(rows.length,report.count);
  for(const row of rows){const a=report.assets.find(x=>x.id===row.id);assert.ok(a);assert.equal(row.iconPath,"/images/endfield/facilities/"+row.id+".webp");assert.equal(a.coverUrl,row.coverUrl);const bytes=readFileSync("public"+row.iconPath);assert.equal(bytes.toString("ascii",8,12),"WEBP");assert.equal(createHash("sha256").update(bytes).digest("hex"),a.sha256);assert.ok(terms.itemsById[row.id]?.de&&terms.itemsById[row.id]?.en);}
 });
+
+test("Quick tips refer to confirmed official machine IDs when Facilities are available",()=>{
+ const cat=read("src/data/endfield/catalog/items.json");
+ if(!cat.categories.some(x=>x.name==="Facilities"))return;
+ for(const [id,name] of [["815","Pipe"],["153","Fluid Pump"],["169","Refining Unit"],["750","Hydro Mining Rig"],["1082","Gas Extractor"]]){
+  const item=cat.items.find(x=>x.id===id);
+  assert.equal(item?.name,name);assert.ok(item.categories.includes("Facilities"));assert.ok(existsSync("public"+item.iconPath));
+ }
+});

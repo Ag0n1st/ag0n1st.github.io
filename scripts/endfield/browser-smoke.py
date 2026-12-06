@@ -815,6 +815,14 @@ def smoke_i18n(page, base_url, width):
         factory.locator('[data-factory-entry="tips"] > summary').click()
         factory.locator('[data-factory-entry="pipes"] > summary').click()
         verify(factory.locator(".factory-rate-row:visible").count()==5 and factory.locator(".factory-rate-total strong").all_inner_texts()==["1 × 120","2 × 60","4 × 30","6 × 20","12 × 10"] and factory.locator(".factory-rate-total span").all_inner_texts()==["= 120/min"]*5,label+": "+factory_lang+" pipe reference")
+        if factory.locator(".factory-facility-icons").count():
+            icons=factory.locator(".factory-facility-icons img")
+            verify(icons.count()==7 and icons.evaluate_all("(els)=>els.map(el=>el.dataset.facilityId)")==["815","153","169","750","1082","750","1082"],
+                   label+": "+factory_lang+" all pipe tips use official facility IDs")
+            for image in icons.all():
+                image.scroll_into_view_if_needed()
+                verify(image.evaluate("(im)=>im.decode().then(()=>im.naturalWidth>0).catch(()=>false)"),
+                       label+": "+factory_lang+" official facility image loads")
         check_overflow(page,label+" "+factory_lang+" factory pipes")
         factory.locator('[data-factory-entry="guides"] > summary').click()
         guides=factory.locator('[data-factory-list="factory"]')

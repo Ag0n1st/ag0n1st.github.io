@@ -9,6 +9,7 @@ const sourcePage="https://wiki.skport.com/endfield/catalog?mainTypeId=1&subTypeI
 const catalogueFile="src/data/endfield/catalog/items.json";
 const termsFile="src/data/endfield/terminology.json";
 const reportFile="src/data/endfield/catalog/facilities-sync-report.json";
+// Import remains repeatable for each game release; no historical snapshot counts are hardcoded.
 const safeCover=url=>{try{const u=new URL(url);return u.protocol==="https:"&&u.hostname==="static.skport.com"&&u.pathname.startsWith("/image/")?u.href:null;}catch{return null;}};
 export function parseFacilities(captures){
  const group=captures.filter(c=>String(c.params.typeMainId)==="1"&&String(c.params.typeSubId)==="5").flatMap(c=>c.catalog)
