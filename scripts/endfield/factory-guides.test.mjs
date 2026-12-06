@@ -39,3 +39,10 @@ test("Independent purity disclaimer explains double output and half the faciliti
  assert.match(page,/12 facilities for 120\/min/);assert.match(page,/6 facilities for 120\/min/);
  assert.match(page,/\+100 %/);assert.match(page,/\+100%/);
 });
+
+test("Personal factory approach does not carry a self-feature label",()=>{
+ const page=read("src/components/pages/EndfieldFactory.astro");
+ assert.doesNotMatch(page,/FEATURED · AG0N1ST/);
+ assert.match(page,/Meine Herangehensweise beim Fabrikausbau/);
+ assert.match(page,/FEATURED CREATOR<\/span><h2>KyoStinV/);
+});

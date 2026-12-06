@@ -1,7 +1,7 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.104 (Quick-Tipp: Reinheit der Rohstoffquelle)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
+> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.105 (Fabrik: Eigenwerbung im Video-Einstieg entfernt)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
@@ -3654,3 +3654,9 @@ Nutzerfreigabe zur dauerhaften Erweiterung der gemeinsamen Item-Datenbank um Fac
 ### 18.104 Quick-Tipp: Reinheit der Rohstoffquelle (06.12.2026)
 
 Nutzerwunsch: Reinheit als eigenständigen Disclaimer direkt unter dem bisherigen Wasser-/Raffinerie-Hinweis hervorheben. DE/EN in gemeinsamer Fabrikkomponente: farblich passende Low-/High-Purity-Vergleichsfelder, bestehende Referenzwerte 10 bzw. 20 Einheiten/min pro Anlage, +100 % Fördermenge, 12 bzw. 6 Anlagen für 120/min, Beispiel sechs Low-Purity-Anlagen = 60/min = 50 % Rohrkapazität. Hinweis auf Quellreinheit beim Nachbauen von Blueprints. Reine Ableitung der bestehenden Quick-Tipp-Daten, keine neuen Spielwerte, Assets oder Routen. Unit- und Browser-Regressionsprüfungen ergänzt, CI, Budgets, Merge und Deploy ausstehend.
+
+**Abschluss §18.104:** PR #119 gemergt (08937c6d429b033d0a6ea57987d83852a554e456), CI #47702409736 erfolgreich (304/304 Tests, DE/EN 1440/390 px bestätigt separaten Reinheits-Disclaimer). Pages-Deploy #47703966264 erfolgreich. Endfield 46.966.593 / 100.000.000 Byte, dist 49.029.950 / 1.000.000.000 Byte.
+
+### 18.105 Fabrik: Eigenwerbung im Video-Einstieg entfernt (06.12.2026)
+
+Nutzerwunsch: ausschließlich Kicker „FEATURED · AG0N1ST“ über „Meine Herangehensweise beim Fabrikausbau“ entfernen, da auf eigener Website überflüssig. Gemeinsame DE/EN-Komponente, Video/Überschrift/Anleitung unverändert; KyoStinV-Feature bleibt ausdrücklich erhalten. Keine Assets oder Navigationsänderung. Regressionstest ergänzt. CI und Deploy nach Commit noch zu bestätigen.

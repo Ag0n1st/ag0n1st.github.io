@@ -60,7 +60,7 @@ const steps=[
         <summary><span>{l("Fabrik-Guides","Factory guides")}</span><span class="factory-chevron" aria-hidden="true">⌄</span></summary>
         <div class="factory-entry-body">
           <section class="factory-card factory-featured">
-            <div class="factory-feature-copy"><span class="section-kicker">FEATURED · AG0N1ST</span><h2>{l("Meine Herangehensweise beim Fabrikausbau","How I approach factory upgrades")}</h2><ol class="factory-steps">{steps.map(step=><li>{step}</li>)}</ol></div>
+            <div class="factory-feature-copy"><h2>{l("Meine Herangehensweise beim Fabrikausbau","How I approach factory upgrades")}</h2><ol class="factory-steps">{steps.map(step=><li>{step}</li>)}</ol></div>
             <FactoryVideo video={data.featured} lang={lang} owner={true}/>
           </section>
           <div class="factory-important"><strong>{l("Wichtig: Die Guides bauen aufeinander auf.","Important: the guides build on each other.")}</strong><p>{l("Meine Fabrik ist Schritt für Schritt nach diesen Guides entstanden. Wenn du das Gesamtlayout übernehmen möchtest, beginne mit dem ersten passenden Guide und arbeite dich chronologisch vor. Ein aktueller Upgrade-Guide setzt voraus, dass die vorherigen Produktionslinien entsprechend eingerichtet wurden. Wenn du bereits auf dem passenden Stand bist, kannst du direkt mit dem nächsten Upgrade beginnen.","My factory was built step by step following these guides. If you want to adopt the full layout, start with the first relevant guide and work forward chronologically. A current upgrade assumes the previous production lines have been set up accordingly. If your factory already matches the required layout, continue with the next upgrade.")}</p></div>
