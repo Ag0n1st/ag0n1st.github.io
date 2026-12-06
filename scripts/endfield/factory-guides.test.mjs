@@ -24,3 +24,8 @@ test("Shared bilingual page, opt-in player and full budget coverage",()=>{
  assert.match(read("scripts/endfield/check-budget.mjs"),/src\/components\/pages\/EndfieldFactory\.astro/);
  assert.match(read("scripts/endfield/check-budget.mjs"),/src\/styles\/endfield-factory\.css/);
 });
+
+test("Community blueprint entries require explicit attribution, region and server metadata",()=>{
+ for(const bp of data.blueprints){assert.ok(bp.id&&bp.titleDe&&bp.titleEn&&bp.author&&bp.code&&bp.version&&bp.goalDe&&bp.goalEn);assert.ok(["NA/EU","Asia"].includes(bp.server));assert.ok(data.regions.some(r=>r.id===bp.region&&r.id!=="all"));assert.match(bp.image,/^\/images\/endfield\//);}
+ assert.match(read("src/components/endfield/factory-client.ts"),/navigator.clipboard.writeText/);
+});

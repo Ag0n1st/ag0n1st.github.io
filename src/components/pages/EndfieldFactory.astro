@@ -6,6 +6,8 @@ import data from "../../data/endfield/factory-guides.json";
 import "../../styles/endfield-factory.css";
 interface Props {lang?:"de"|"en"}
 const {lang="de"}=Astro.props;const en=lang==="en";const l=(de:string,eng:string)=>en?eng:de;
+interface Blueprint {id:string;titleDe:string;titleEn:string;region:string;server:"NA/EU"|"Asia";version:string;image:string;code:string;author:string;goalDe:string;goalEn:string;output?:string;setupDe?:string;setupEn?:string;tested?:boolean}
+const blueprints=data.blueprints as Blueprint[];
 const steps=[
  l("Prüfe, welche Maschinen und Erweiterungen neu hinzugekommen sind.","Check which machines and factory expansions have been added."),
  l("Löse verfügbare Ingame-Tutorials selbstständig.","Complete the available in-game tutorials yourself."),
@@ -21,7 +23,7 @@ const steps=[
     <p class="endfield-utility-intro">{l("Von der ersten Produktionslinie bis zum aktuellen Fabrikausbau: praktische Quick-Tipps, aufeinander aufbauende Guides und Area Defense.","From the first production line to the latest factory upgrades: practical quick tips, progressive guides and Area Defense.")}</p>
     <div class="factory-accordion">
       <details class="factory-entry" data-factory-entry="tips">
-        <summary><span>Quick-Tipps</span><span class="factory-chevron" aria-hidden="true">⌄</span></summary>
+        <summary><span>{l("Quick-Tipps","Quick tips")}</span><span class="factory-chevron" aria-hidden="true">⌄</span></summary>
         <div class="factory-entry-body">
           <details class="factory-entry factory-module" data-factory-entry="pipes">
             <summary><span>{l("Flüssigkeiten & Gase – Rohre und Kapazitäten","Fluids & gas – pipes and capacities")}</span><span class="factory-chevron" aria-hidden="true">⌄</span></summary>
@@ -71,7 +73,22 @@ const steps=[
         <div class="factory-entry-body"><section class="factory-card">
           <h2>{l("Blueprints aus der Community","Community blueprints")}</h2>
           <p>{l("Teile deine Fabriklösungen mit der Community. Achte beim Import darauf, den Code für deinen Server (NA/EU oder Asia) zu verwenden.","Share your factory solutions with the community. Use the code for your server (NA/EU or Asia) when importing.")}</p>
-          {data.blueprints.length===0&&<p class="factory-note">{l("Noch keine Blueprints eingetragen.","No blueprints have been submitted yet.")}</p>}
+          {blueprints.length===0?<p class="factory-note">{l("Noch keine Blueprints eingetragen.","No blueprints have been submitted yet.")}</p>:<div data-blueprint-list>
+            <div class="factory-list-controls">
+              <label class="factory-select">{l("Region","Region")}<select data-blueprint-region>{data.regions.map(region=><option value={region.id}>{en?region.en:region.de}</option>)}</select></label>
+              <label class="factory-select">Server<select data-blueprint-server><option value="all">{l("Alle","All")}</option><option>NA/EU</option><option>Asia</option></select></label>
+            </div>
+            <div class="factory-video-grid">{blueprints.map(bp=><article class="factory-video" data-blueprint-card data-region={bp.region} data-server={bp.server}>
+              <img class="factory-blueprint-image" src={bp.image} alt={en?bp.titleEn:bp.titleDe} loading="lazy" decoding="async"/>
+              <div class="factory-video-body"><div class="factory-video-meta"><span>{data.regions.find(r=>r.id===bp.region)?.[lang]} · {bp.server} · {bp.version}</span></div>
+              <h3>{en?bp.titleEn:bp.titleDe}</h3><p>{en?bp.goalEn:bp.goalDe}{bp.output?" · "+bp.output:""}</p>
+              <p>{l("Eingereicht von: ","Submitted by: ")}{bp.author} · {bp.tested?l("Geprüft","Tested"):l("Nicht selbst geprüft","Not independently tested")}</p>
+              {(en?bp.setupEn:bp.setupDe)&&<p>{en?bp.setupEn:bp.setupDe}</p>}
+              <code class="factory-blueprint-code">{bp.code}</code>
+              <button type="button" class="factory-more" data-copy-blueprint={bp.code} data-copied={l("Kopiert","Copied")} data-copy-failed={l("Code bitte manuell kopieren","Please copy the code manually")}>{l("Code kopieren","Copy code")}</button><span data-copy-status role="status"></span>
+              </div></article>)}</div>
+            <p data-blueprint-empty hidden>{l("Keine Blueprints für diese Auswahl.","No blueprints match this selection.")}</p>
+          </div>}
           <p>{l("Für eine Einreichung benötigen wir einen Screenshot der Maschinenaufstellung, den Blueprint-Code, Server, Spielregion, Version, Produktionsziel und deinen Discord-Namen. Bitte gib auch notwendige Anschlüsse oder Voraussetzungen an.","To submit a blueprint, include a screenshot of the layout, blueprint code, server, game region, version, production goal and Discord name. Include any required connections or prerequisites.")}</p>
           <a class="factory-playlist-link" href="https://discord.gg/v2h9KKT" target="_blank" rel="noopener noreferrer">{l("Zum Community-Discord","Open community Discord")} ↗</a>
         </section></div>

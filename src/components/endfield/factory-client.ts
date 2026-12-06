@@ -31,7 +31,22 @@ if(root){
     more.addEventListener("click",()=>{expanded=!expanded;render();});
     render();
   }
-  root.addEventListener("click",event=>{
+  for(const list of root.querySelectorAll<HTMLElement>("[data-blueprint-list]")){
+    const region=list.querySelector<HTMLSelectElement>("[data-blueprint-region]")!;
+    const server=list.querySelector<HTMLSelectElement>("[data-blueprint-server]")!;
+    const cards=[...list.querySelectorAll<HTMLElement>("[data-blueprint-card]")];
+    const empty=list.querySelector<HTMLElement>("[data-blueprint-empty]")!;
+    const render=()=>{for(const card of cards)card.hidden=!(region.value==="all"||card.dataset.region===region.value)||!(server.value==="all"||card.dataset.server===server.value);empty.hidden=cards.some(card=>!card.hidden);};
+    region.addEventListener("change",render);server.addEventListener("change",render);render();
+  }
+  root.addEventListener("click",async event=>{
+    const copy=(event.target as Element).closest<HTMLButtonElement>("[data-copy-blueprint]");
+    if(copy){
+      const status=copy.parentElement?.querySelector<HTMLElement>("[data-copy-status]");
+      try{await navigator.clipboard.writeText(copy.dataset.copyBlueprint!);if(status)status.textContent=copy.dataset.copied!;}
+      catch{if(status)status.textContent=copy.dataset.copyFailed!;}
+      return;
+    }
     const button=(event.target as Element).closest<HTMLButtonElement>("[data-load-video]");
     if(!button)return;
     const id=button.dataset.loadVideo;

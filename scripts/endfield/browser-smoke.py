@@ -814,7 +814,7 @@ def smoke_i18n(page, base_url, width):
         verify(factory.count()==1 and factory.locator(".factory-accordion > details[open]").count()==0,label+": "+factory_lang+" factory accordion defaults closed")
         factory.locator('[data-factory-entry="tips"] > summary').click()
         factory.locator('[data-factory-entry="pipes"] > summary').click()
-        verify(factory.locator(".factory-rate-row:visible").count()==5 and factory.locator(".factory-rate-total").all_inner_texts()==["1 × 120\n= 120/min","2 × 60\n= 120/min","4 × 30\n= 120/min","6 × 20\n= 120/min","12 × 10\n= 120/min"],label+": "+factory_lang+" pipe reference")
+        verify(factory.locator(".factory-rate-row:visible").count()==5 and factory.locator(".factory-rate-total strong").all_inner_texts()==["1 × 120","2 × 60","4 × 30","6 × 20","12 × 10"] and factory.locator(".factory-rate-total span").all_inner_texts()==["= 120/min"]*5,label+": "+factory_lang+" pipe reference")
         check_overflow(page,label+" "+factory_lang+" factory pipes")
         factory.locator('[data-factory-entry="guides"] > summary').click()
         guides=factory.locator('[data-factory-list="factory"]')
