@@ -1,0 +1,29 @@
+---
+import {existsSync} from "node:fs";
+import EndfieldPlaceholder from "../../layouts/EndfieldPlaceholder.astro";
+import LeaderboardEventPanel from "../endfield/LeaderboardEventPanel.astro";
+import {loadLeaderboardContent} from "../../lib/endfield/leaderboardContent";
+import {eventState} from "../../lib/endfield/eventLifecycle.mjs";
+import "../../styles/endfield-leaderboard.css";
+interface Props {lang?:"de"|"en"}
+const {lang="de"}=Astro.props;
+const en=lang==="en";
+const l=(de:string,eng:string)=>en?eng:de;
+const data=await loadLeaderboardContent();
+const event=data.events.find(x=>x.id==="tyranny");
+if(!event)throw new Error("Missing TYRANNY event");
+const state=eventState(event);
+const background=existsSync("public"+event.backgroundImage)?event.backgroundImage:"";
+---
+<EndfieldPlaceholder title="TYRANNY" kicker="ARKNIGHTS: ENDFIELD · EVENT LEADERBOARD" active="leaderboard" lang={lang} description={l("TYRANNY – Schattenmonument: Triaggelos und Nefarith, Phase VIII.","TYRANNY – Umbral Monument: Triaggelos and Nefarith, Phase VIII.")} image={background||undefined}>
+  <main class="endfield-utility-page section-wrap cl-page">
+    <a class="cl-event-detail-link" href={(en?"/en":"")+"/endfield/leaderboard/"}>{l("← Zurück zum Community Leaderboard","← Back to Community Leaderboard")}</a>
+    <h1>TYRANNY<span class="title-period">.</span></h1>
+    <section class="cl-container cl-event-container" data-event-leaderboard style={'--cl-event-background: '+(background?'url("'+background+'")':"none")}>
+      <LeaderboardEventPanel event={event} verifiedRuns={data.verifiedRuns} lang={lang} archived={state==="archived"} upcoming={state==="upcoming"} hidden={false} standalone={true}/>
+    </section>
+  </main>
+</EndfieldPlaceholder>
+<script>
+  import "../endfield/leaderboard-event-client";
+</script>
