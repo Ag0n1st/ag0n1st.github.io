@@ -187,7 +187,7 @@ try{
  for(const x of missing)if(x.group!=="Operators"&&!terms.itemsById[x.item.id])
   terms.itemsById[x.item.id]={category:x.group,en:x.item.name,de:x.item.name};
  old.items=[...byId.values()].sort((a,b)=>Number(a.id)-Number(b.id));
- old.categories=observed.map(x=>({name:x.name,officialId:x.id,count:x.items.length}));
+ old.categories=[...observed.map(x=>({name:x.name,officialId:x.id,count:x.items.length})),...old.categories.filter(x=>!catNames.includes(x.name))];
  old.source.snapshot=day;
  const priorReport=await readFile(reportFile,"utf8").then(JSON.parse).catch(error=>{
   if(error.code==="ENOENT")return {added:[],images:[],addedEquipment:[],equipmentNotYetPublished:[]};

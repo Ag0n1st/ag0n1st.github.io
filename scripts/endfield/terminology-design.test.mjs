@@ -41,7 +41,7 @@ test("all 35 current catalog operator names have owner-editable slots; only impo
 
 test("all official weapons gear materials and valuables and preview gear are indexed by stable ID",()=>{
  const catalog=JSON.parse(read("src/data/endfield/catalog/items.json"));
- const scoped=catalog.items.filter(item=>item.categories.some(c=>["Weapons","Gear","Item Files","Valuables Stash"].includes(c)));
+ const scoped=catalog.items.filter(item=>item.categories.some(c=>["Weapons","Gear","Item Files","Valuables Stash","Facilities"].includes(c)));
  const v16=JSON.parse(read("src/data/endfield/catalog/v16-gear.json")).items;
  for(const item of [...scoped,...v16]){
   const row=dict.itemsById[item.id];

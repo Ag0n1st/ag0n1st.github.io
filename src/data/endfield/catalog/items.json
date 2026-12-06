@@ -3,7 +3,8 @@
   "source": {
     "provider": "SKPORT Wiki",
     "language": "en",
-    "snapshot": "2026-11-29"
+    "snapshot": "2026-11-29",
+    "facilitiesSnapshot": "2026-12-06"
   },
   "categories": [
     {
@@ -30,6 +31,11 @@
       "name": "Valuables Stash",
       "officialId": "16",
       "count": 292
+    },
+    {
+      "name": "Facilities",
+      "officialId": "5",
+      "count": 121
     }
   ],
   "items": [
@@ -1524,6 +1530,566 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260110/7040428526148/696153fea3dc39acc04691ec.png"
     },
     {
+      "id": "150",
+      "name": "Portable Originium Rig",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/150.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260214/6743194780021/6990894ca933ce49244bff0c_f1525633.png"
+    },
+    {
+      "id": "151",
+      "name": "Electric Mining Rig",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/151.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260214/6743194780021/69908aa95d645acb0f8d307a_f1525633.png"
+    },
+    {
+      "id": "152",
+      "name": "Electric Mining Rig Mk II",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/152.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d4d1c15b3735df6b10017_db193eac.png"
+    },
+    {
+      "id": "153",
+      "name": "Fluid Pump",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/153.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260214/6743194780021/69908be28ba1e4906e7f4ec5_f1525633.png"
+    },
+    {
+      "id": "154",
+      "name": "Item Control Port",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/154.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d70178613ac7d7522bc47_f1525633.png"
+    },
+    {
+      "id": "155",
+      "name": "Splitter",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/155.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/699128870d0f69921e1ad200_6ad0f152.png"
+    },
+    {
+      "id": "156",
+      "name": "Belt Bridge",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/156.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/6991c70dd71f140f1b3bc3fd_56331367.png"
+    },
+    {
+      "id": "157",
+      "name": "Converger",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/157.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/6991c8e88ba1e4906e7f5335_db193eac.png"
+    },
+    {
+      "id": "158",
+      "name": "Pipe Control Port",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/158.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/6991ca25df4dfffc221db7e0_f1525633.png"
+    },
+    {
+      "id": "159",
+      "name": "Pipe Splitter",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/159.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/6991cb1d8ba1e4906e7f5342_3eac6ad0.png"
+    },
+    {
+      "id": "160",
+      "name": "Pipe Bridge",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/160.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/6991cbc05d645acb0f8d34f0_13673ac9.png"
+    },
+    {
+      "id": "161",
+      "name": "Pipe Converger",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/161.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260215/6743194780021/6991cc70df4dfffc221db7e8_3eac6ad0.png"
+    },
+    {
+      "id": "162",
+      "name": "Protocol Stash",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/162.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/69927c1e8ba1e4906e7f5574_13673ac9.png"
+    },
+    {
+      "id": "163",
+      "name": "Depot Loader",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/163.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/6992ccd515b3735df6b1157c_56331367.png"
+    },
+    {
+      "id": "164",
+      "name": "Depot Unloader",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/164.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/6992cdc35d645acb0f8d3803_db193eac.png"
+    },
+    {
+      "id": "165",
+      "name": "Fluid Tank",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/165.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/6992ceae5d645acb0f8d3806_56331367.png"
+    },
+    {
+      "id": "166",
+      "name": "Depot Bus Section",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/166.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d72688613ac7d7522bc57_13673ac9.png"
+    },
+    {
+      "id": "167",
+      "name": "Depot Bus Port",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/167.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/6992d1168ba1e4906e7f5656_6ad0f152.png"
+    },
+    {
+      "id": "168",
+      "name": "Buckflower Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/168.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a553fa4c7664b532e69b97_db193eac.png"
+    },
+    {
+      "id": "169",
+      "name": "Refining Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/169.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/8777262936189/69928c2f0d0f69921e1ad6d2_56331367.png"
+    },
+    {
+      "id": "170",
+      "name": "Citrome Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/170.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a557c9a933ce49244c3a51_2f76db19.png"
+    },
+    {
+      "id": "171",
+      "name": "Sandleaf Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/171.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a55959a933ce49244c3a54_56331367.png"
+    },
+    {
+      "id": "172",
+      "name": "Aketine Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/172.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a55b729b66001659039141_2f76db19.png"
+    },
+    {
+      "id": "173",
+      "name": "Jincao Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/173.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a560baa933ce49244c3a68_56331367.png"
+    },
+    {
+      "id": "174",
+      "name": "Yazhen Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/174.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a5619d4c7664b532e69bc6_f1525633.png"
+    },
+    {
+      "id": "175",
+      "name": "Shredding Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/175.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/8777262936189/699296438613ac7d7522d08a_db193eac.png"
+    },
+    {
+      "id": "176",
+      "name": "Reed Rye Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/176.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d938b9b660016590349ae_13673ac9.png"
+    },
+    {
+      "id": "177",
+      "name": "Fitting Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/177.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/8777262936189/699330bad71f140f1b3bc828_56331367.png"
+    },
+    {
+      "id": "178",
+      "name": "Tartpepper Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/178.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a55ce54c7664b532e69bb1_2f76db19.png"
+    },
+    {
+      "id": "179",
+      "name": "Redjade Ginseng Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/179.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a55ea34c7664b532e69bbd_13673ac9.png"
+    },
+    {
+      "id": "180",
+      "name": "Moulding Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/180.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/8777262936189/69933b1f8613ac7d7522d25e_56331367.png"
+    },
+    {
+      "id": "181",
+      "name": "Amber Rice Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/181.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a55f3d4c7664b532e69bc1_56331367.png"
+    },
+    {
+      "id": "182",
+      "name": "Planting Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/182.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d76325d645acb0f8d23be_db193eac.png"
+    },
+    {
+      "id": "183",
+      "name": "Seed-Picking Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/183.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/8777262936189/69933cd88ba1e4906e7f57ab_db193eac.png"
+    },
+    {
+      "id": "184",
+      "name": "Gearing Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/184.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260226/6743194780021/69a05de78ba1e4906e7f7921_f1525633.png"
+    },
+    {
+      "id": "185",
+      "name": "Filling Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/185.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260226/6743194780021/69a0600f8c771872392d3cc4_db193eac.png"
+    },
+    {
+      "id": "186",
+      "name": "Packaging Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/186.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260226/6743194780021/69a064a3df4dfffc221ddd8a_56331367.png"
+    },
+    {
+      "id": "187",
+      "name": "Grinding Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/187.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260227/6743194780021/69a1921f9b660016590383ca_3eac6ad0.png"
+    },
+    {
+      "id": "188",
+      "name": "Reactor Crucible",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/188.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260227/6743194780021/69a194d29b660016590383db_db193eac.png"
+    },
+    {
+      "id": "189",
+      "name": "Forge of the Sky",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/189.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d819edf4dfffc221da6a9_6ad0f152.png"
+    },
+    {
+      "id": "190",
+      "name": "Separating Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/190.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260227/6743194780021/69a19664a933ce49244c2d10_6ad0f152.png"
+    },
+    {
+      "id": "191",
+      "name": "Electric Pylon",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/191.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/699321d7d71f140f1b3bc7f1_f1525633.png"
+    },
+    {
+      "id": "192",
+      "name": "Xiranite Pylon",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/192.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/699325d58613ac7d7522d216_56331367.png"
+    },
+    {
+      "id": "193",
+      "name": "Relay Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/193.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/699327d015b3735df6b11663_db193eac.png"
+    },
+    {
+      "id": "194",
+      "name": "Xiranite Relay",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/194.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260216/6743194780021/69932972a933ce49244c078b_56331367.png"
+    },
+    {
+      "id": "195",
+      "name": "Thermal Bank",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/195.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d89ff5d645acb0f8d2411_2f76db19.png"
+    },
+    {
+      "id": "196",
+      "name": "Easy Stash",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/196.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260222/6743194780021/699a97158ba1e4906e7f69a3_3eac6ad0.png"
+    },
+    {
+      "id": "197",
+      "name": "Memo Beacon",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/197.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260222/6743194780021/699a982fdf4dfffc221dce1a_db193eac.png"
+    },
+    {
+      "id": "198",
+      "name": "Zipline Pylon",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/198.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260222/6743194780021/699a99468613ac7d7522e450_f1525633.png"
+    },
+    {
+      "id": "199",
+      "name": "Zipline Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/199.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d8e348ba1e4906e7f4237_f1525633.png"
+    },
+    {
+      "id": "200",
+      "name": "Sprinkler",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/200.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260223/6743194780021/699bb24c8613ac7d7522e76a_f1525633.png"
+    },
+    {
+      "id": "201",
+      "name": "Marsh Gas Mk I",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/201.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a5509ea933ce49244c3a3c_6ad0f152.png"
+    },
+    {
+      "id": "202",
+      "name": "Fluid Supply Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/202.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260223/6743194780021/699bb36b4c7664b532e67e2d_f1525633.png"
+    },
+    {
+      "id": "203",
+      "name": "HE Grenade Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/203.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260212/7887973031859/698d917ca933ce49244bf2d4_13673ac9.png"
+    },
+    {
+      "id": "204",
+      "name": "Sentry Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/204.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a54f604c7664b532e69b91_db193eac.png"
+    },
+    {
+      "id": "205",
+      "name": "Surge Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/205.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a54e64a933ce49244c3a30_56331367.png"
+    },
+    {
       "id": "206",
       "name": "Basic Armor",
       "categories": [
@@ -1532,6 +2098,16 @@
       "iconPath": "/images/endfield/gear/206.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260304/7040428526148/69a7e84e9b6600165903976b_f1525633.png"
+    },
+    {
+      "id": "207",
+      "name": "Beam Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/207.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a54d2e9b66001659039120_db193eac.png"
     },
     {
       "id": "208",
@@ -1544,6 +2120,26 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260304/7040428526148/69a7eabe9b6600165903976e_56331367.png"
     },
     {
+      "id": "209",
+      "name": "Omnidirectional Sonic Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/209.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a54b9ea933ce49244c3a29_f1525633.png"
+    },
+    {
+      "id": "210",
+      "name": "Heavy Gun Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/210.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a54a059b66001659039112_f1525633.png"
+    },
+    {
       "id": "211",
       "name": "Basic Gauntlets",
       "categories": [
@@ -1552,6 +2148,16 @@
       "iconPath": "/images/endfield/gear/211.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260304/7040428526148/69a7ebf1a933ce49244c4085_f1525633.png"
+    },
+    {
+      "id": "212",
+      "name": "LN Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/212.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260301/7040428526148/69a3a6044c7664b532e696f2_3eac6ad0.png"
     },
     {
       "id": "213",
@@ -1564,6 +2170,26 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260304/7040428526148/69a7ee214c7664b532e6a1f4_56331367.png"
     },
     {
+      "id": "214",
+      "name": "Grenade Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/214.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260301/7040428526148/69a3a1ef4c7664b532e696e8_6ad0f152.png"
+    },
+    {
+      "id": "215",
+      "name": "Medical Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/215.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260301/7040428526148/69a396219b66001659038c62_6ad0f152.png"
+    },
+    {
       "id": "216",
       "name": "Miner Armor",
       "categories": [
@@ -1572,6 +2198,16 @@
       "iconPath": "/images/endfield/gear/216.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260305/7040428526148/69a935354c7664b532e6a4fe_6ad0f152.png"
+    },
+    {
+      "id": "217",
+      "name": "Gun Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/217.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260301/7040428526148/69a36809a933ce49244c3516_13673ac9.png"
     },
     {
       "id": "218",
@@ -5604,6 +6240,16 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260402/6743194780021/69ce77437c2305399ff6ea4c_f1525633.png"
     },
     {
+      "id": "702",
+      "name": "Transport Belt",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/702.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260302/7040428526148/69a55a81a933ce49244c3a58_6ad0f152.png"
+    },
+    {
       "id": "704",
       "name": "Common Nodule [S]",
       "categories": [
@@ -5974,6 +6620,36 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260320/6743194780021/69bcf9e8c58d404e53cf53f0_56331367.png"
     },
     {
+      "id": "748",
+      "name": "Conduit Inlet",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/748.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260322/7040428526148/69bf3a7604c7f0cc11674903_6ad0f152.png"
+    },
+    {
+      "id": "749",
+      "name": "Conduit Outlet",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/749.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260322/7040428526148/69bf4047c58d404e53cf5a15_56331367.png"
+    },
+    {
+      "id": "750",
+      "name": "Hydro Mining Rig",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/750.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260322/7040428526148/69bf45dc7c2305399ff6c5a5_56331367.png"
+    },
+    {
       "id": "752",
       "name": "Mr. Rammu",
       "categories": [
@@ -6082,6 +6758,36 @@
       "iconPath": "/images/endfield/materials/762.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260322/6743194780021/69bf3b597c2305399ff6c590_f1525633.png"
+    },
+    {
+      "id": "763",
+      "name": "Water Treatment Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/763.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260324/6743194780021/69c283df7c2305399ff6cdae_6ad0f152.png"
+    },
+    {
+      "id": "764",
+      "name": "Deluge Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/764.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260322/7040428526148/69bf4923c58d404e53cf5a25_2f76db19.png"
+    },
+    {
+      "id": "765",
+      "name": "AF1 Armor Fragger",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/765.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260322/7040428526148/69bf4ac7c58d404e53cf5a29_3eac6ad0.png"
     },
     {
       "id": "766",
@@ -6434,6 +7140,16 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260330/7192618399447/69c9ae977c2305399ff6de05_f1525633.png"
     },
     {
+      "id": "815",
+      "name": "Pipe",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/815.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260424/6743194780021/69eb2b4f9650be73424ead37_2f76db19.png"
+    },
+    {
       "id": "816",
       "name": "Protocolized Weapon Pattern",
       "categories": [
@@ -6702,6 +7418,116 @@
       "iconPath": "/images/endfield/materials/854.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260424/6743194780021/69eb04529650be73424eac92_13673ac9.png"
+    },
+    {
+      "id": "855",
+      "name": "Expanded Crucible",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/855.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260424/6743194780021/69eb281e9650be73424ead2c_2f76db19.png"
+    },
+    {
+      "id": "856",
+      "name": "Purification Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/856.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260424/6743194780021/69eb25699650be73424ead24_13673ac9.png"
+    },
+    {
+      "id": "857",
+      "name": "Conduit Inlet Manifold",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/857.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260430/5377252742477/69f324c2337a110681957e99_3eac6ad0.png"
+    },
+    {
+      "id": "858",
+      "name": "Conduit Outlet Manifold",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/858.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260430/5377252742477/69f36e799650be73424ecc6b_6ad0f152.png"
+    },
+    {
+      "id": "859",
+      "name": "Acid Resistant Pump Mk II",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/859.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260430/5377252742477/69f379af9650be73424eccaf_db193eac.png"
+    },
+    {
+      "id": "860",
+      "name": "Hyper Beam Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/860.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260430/5377252742477/69f3705b337a110681957fad_2f76db19.png"
+    },
+    {
+      "id": "861",
+      "name": "Acid Soaker Mk I",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/861.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260430/5377252742477/69f376309650be73424ecc93_56331367.png"
+    },
+    {
+      "id": "862",
+      "name": "Sledgehammer Mortar",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/862.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260430/5377252742477/69f377f09650be73424ecc9e_2f76db19.png"
+    },
+    {
+      "id": "863",
+      "name": "Tube Professor",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/863.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260501/5377252742477/69f37c819650be73424eccbc_3eac6ad0.png"
+    },
+    {
+      "id": "864",
+      "name": "Chubby Lung Bollard",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/864.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260512/5377252742477/6a027636337a11068195aea4_6ad0f152.png"
+    },
+    {
+      "id": "865",
+      "name": "Miniature Tree on a Hill",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/865.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260512/5377252742477/6a0279f3337a11068195aeab_3eac6ad0.png"
     },
     {
       "id": "869",
@@ -7714,6 +8540,26 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260615/6743194780021/6a2fb1b3337a110681964003_db193eac.png"
     },
     {
+      "id": "1017",
+      "name": "Tiger Cage",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1017.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260621/6743194780021/6a378c43337a110681965ee7_f1525633.png"
+    },
+    {
+      "id": "1018",
+      "name": "Chubby Lung Balloon",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1018.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260621/6743194780021/6a37963b9650be73424fabd7_13673ac9.png"
+    },
+    {
       "id": "1019",
       "name": "Qingbo Positioning Kit T1",
       "categories": [
@@ -7852,6 +8698,16 @@
       "iconPath": "/images/endfield/valuables/1038.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260628/6743194780021/6a4117819650be73424fd058_13673ac9.png"
+    },
+    {
+      "id": "1039",
+      "name": "Sanguine Memories",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1039.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260705/6743194780021/6a49eb609650be73424febad_13673ac9.png"
     },
     {
       "id": "1040",
@@ -8224,6 +9080,96 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260722/6743194780021/6a60cb669650be7342503beb_f1525633.png"
     },
     {
+      "id": "1078",
+      "name": "Howlerbeast Playground",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1078.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7040428526148/6a718a73e9384335dcb1cadd_13673ac9.png"
+    },
+    {
+      "id": "1079",
+      "name": "Shockingly Delish!",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1079.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7040428526148/6a718eaae9384335dcb1caea_f1525633.png"
+    },
+    {
+      "id": "1080",
+      "name": "Electrocharger Model A-2",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1080.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260721/6743194780021/6a5f790c9650be7342503654_3eac6ad0.png"
+    },
+    {
+      "id": "1081",
+      "name": "Torrent Gun Tower",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1081.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260721/6743194780021/6a5f77c19650be7342503648_f1525633.png"
+    },
+    {
+      "id": "1082",
+      "name": "Gas Extractor",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1082.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260728/7887973031859/6a689ddfe9384335dcb1ac7f_2f76db19.png"
+    },
+    {
+      "id": "1083",
+      "name": "Gas Tank",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1083.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7887973031859/6a713633e9384335dcb1ca15_db193eac.png"
+    },
+    {
+      "id": "1084",
+      "name": "Gas Reactor Globe",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1084.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7887973031859/6a7154b0079faa160cf29f74_db193eac.png"
+    },
+    {
+      "id": "1085",
+      "name": "Fluid-Gas Transmuting Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1085.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7887973031859/6a716fc6079faa160cf29fc1_56331367.png"
+    },
+    {
+      "id": "1086",
+      "name": "Solid-Gas Transmuting Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1086.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7887973031859/6a71a6a7079faa160cf2a04c_56331367.png"
+    },
+    {
       "id": "1087",
       "name": "Weapon Supply: Awakening",
       "categories": [
@@ -8252,6 +9198,16 @@
       "iconPath": "/images/endfield/valuables/1089.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260722/7040428526148/6a608cfa9650be7342503a85_2f76db19.png"
+    },
+    {
+      "id": "1090",
+      "name": "Gas Dispersing Unit",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1090.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260804/7887973031859/6a7148de079faa160cf29f60_6ad0f152.png"
     },
     {
       "id": "1091",
@@ -8704,6 +9660,36 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260811/7040428526148/6a7a8dc2e9384335dcb20522_13673ac9.png"
     },
     {
+      "id": "1163",
+      "name": "\"Idol Pose\" Ad Stand",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1163.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260811/7040428526148/6a7a822d079faa160cf2d9c6_2f76db19.png"
+    },
+    {
+      "id": "1164",
+      "name": "\"Morning Star\" Companion-Type Figurine",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1164.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260811/7040428526148/6a7a8546e9384335dcb204d8_2f76db19.png"
+    },
+    {
+      "id": "1165",
+      "name": "\"Ribbon Voice\" Microphone",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1165.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260811/7040428526148/6a7a8639079faa160cf2d9e4_56331367.png"
+    },
+    {
       "id": "1173",
       "name": "Typhoeus",
       "categories": [
@@ -8932,6 +9918,46 @@
       "iconPath": "/images/endfield/valuables/1224.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20260909/7040428526148/6aa0a35b5e88149e6fd83d8b_6ad0f152.png"
+    },
+    {
+      "id": "1225",
+      "name": "Amma's Tender Love",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1225.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260909/7040428526148/6aa0edfce6c4787f27a26d2f_6ad0f152.png"
+    },
+    {
+      "id": "1226",
+      "name": "Rainbow",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1226.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260909/7040428526148/6aa0ef06e6c4787f27a26d33_3eac6ad0.png"
+    },
+    {
+      "id": "1227",
+      "name": "Hot Roast Party",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1227.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260909/7040428526148/6aa0efe6e6c4787f27a26d35_2f76db19.png"
+    },
+    {
+      "id": "1228",
+      "name": "Lucid Dream",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1228.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20260909/7040428526148/6aa0f0bee6c4787f27a26d3d_f1525633.png"
     },
     {
       "id": "1232",
@@ -10164,6 +11190,116 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261023/6743194780021/6adb673cbe8f5e2663684f30_db193eac.png"
     },
     {
+      "id": "1364",
+      "name": "Relishroom Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1364.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae72186a03f3aa857d253e0_56331367.png"
+    },
+    {
+      "id": "1365",
+      "name": "Pingtuber Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1365.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae713cfa03f3aa857d253a8_f1525633.png"
+    },
+    {
+      "id": "1366",
+      "name": "Ballpea Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1366.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae72199be8f5e2663687c20_6ad0f152.png"
+    },
+    {
+      "id": "1367",
+      "name": "Whitemelon Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1367.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae721acbe8f5e2663687c21_db193eac.png"
+    },
+    {
+      "id": "1368",
+      "name": "Oilseed Bloom Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1368.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae721bba03f3aa857d253e1_13673ac9.png"
+    },
+    {
+      "id": "1369",
+      "name": "Crunchcane Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1369.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae721eda03f3aa857d253e4_3eac6ad0.png"
+    },
+    {
+      "id": "1370",
+      "name": "Matoberry Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1370.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae71beca03f3aa857d253ca_13673ac9.png"
+    },
+    {
+      "id": "1371",
+      "name": "Cabbage Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1371.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae71de4be8f5e2663687c17_13673ac9.png"
+    },
+    {
+      "id": "1372",
+      "name": "Sourberry Plot",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1372.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261101/7887973031859/6ae72210a03f3aa857d253e5_db193eac.png"
+    },
+    {
+      "id": "1373",
+      "name": "Lung by the Lantern",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1373.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261027/7040428526148/6adf9e9abe8f5e266368611c_2f76db19.png"
+    },
+    {
+      "id": "1374",
+      "name": "Redistribution Made Manifest",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1374.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261027/7040428526148/6adf9fadbe8f5e2663686120_f1525633.png"
+    },
+    {
       "id": "1380",
       "name": "Type 50 Yinglung Beacon",
       "categories": [
@@ -10944,6 +12080,16 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af06727a03f3aa857d2799e_db193eac.png"
     },
     {
+      "id": "1569",
+      "name": "Rocking Nuli",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/1569.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261108/7040428526148/6af055d7e81005d4616eb9e5_f1525633.png"
+    },
+    {
       "id": "1993",
       "name": "Kay",
       "categories": [
@@ -10992,6 +12138,76 @@
       "iconPath": "/images/endfield/weapons/1997.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261125/7887973031859/6b068d16e81005d4616ef41f_6ad0f152.png"
+    },
+    {
+      "id": "2041",
+      "name": "Rebuilding Supply Port",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2041.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a4e9a03f3aa857d2c740_3eac6ad0.png"
+    },
+    {
+      "id": "2042",
+      "name": "Forge of Luminance",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2042.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dd6ba03f3aa857d2c89f_f1525633.png"
+    },
+    {
+      "id": "2043",
+      "name": "Bipolar Forge of Luminance",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2043.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dd50e81005d4616f0926_56331367.png"
+    },
+    {
+      "id": "2044",
+      "name": "Forge of Equilibrium",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2044.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a4a5e81005d4616f07bc_3eac6ad0.png"
+    },
+    {
+      "id": "2045",
+      "name": "Sweet Prayer",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2045.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a48ba03f3aa857d2c73e_db193eac.png"
+    },
+    {
+      "id": "2046",
+      "name": "Forge of Sweetness",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2046.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a474e81005d4616f07bb_6ad0f152.png"
+    },
+    {
+      "id": "2047",
+      "name": "Eukaryotic Prince",
+      "categories": [
+        "Facilities"
+      ],
+      "iconPath": "/images/endfield/facilities/2047.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a457a03f3aa857d2c73d_56331367.png"
     }
   ]
 }

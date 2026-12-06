@@ -1,0 +1,44 @@
+name: Refresh official SKPORT Facilities
+on:
+  push:
+    branches: [feat/skport-facilities-catalog]
+    paths:
+      - ".github/workflows/sync-skport-facilities.yml"
+      - "scripts/endfield/sync-skport-facilities.mjs"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.repository == 'Ag0n1st/ag0n1st.github.io' && github.ref_name != 'main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser and WebP encoder
+        run: |
+          npm ci
+          npm install --no-save --package-lock=false playwright sharp
+          npx playwright install --with-deps chromium
+      - name: Import official Facilities and cache bounded WebP assets
+        run: node scripts/endfield/sync-skport-facilities.mjs
+      - name: Verify catalogue and budget
+        run: |
+          npm run test:endfield
+          node scripts/endfield/check-budget.mjs
+          npm run build
+          node scripts/check-pages-budget.mjs
+      - name: Commit verified source data to the selected feature branch
+        run: |
+          git add src/data/endfield/catalog/items.json src/data/endfield/catalog/facilities-sync-report.json src/data/endfield/terminology.json public/images/endfield/facilities/
+          if git diff --cached --quiet; then
+            echo "No verified changes"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Import official SKPORT Facilities and local WebP icons"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

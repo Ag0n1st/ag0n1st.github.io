@@ -3,11 +3,15 @@ import EndfieldPlaceholder from "../../layouts/EndfieldPlaceholder.astro";
 import FactoryVideo from "../endfield/FactoryVideo.astro";
 import FactoryVideoList from "../endfield/FactoryVideoList.astro";
 import data from "../../data/endfield/factory-guides.json";
+import {getEndfieldFacility} from "../../lib/endfield/itemCatalog";
 import "../../styles/endfield-factory.css";
 interface Props {lang?:"de"|"en"}
 const {lang="de"}=Astro.props;const en=lang==="en";const l=(de:string,eng:string)=>en?eng:de;
 interface Blueprint {id:string;titleDe:string;titleEn:string;region:string;server:"NA/EU"|"Asia";version:string;image:string;code:string;author:string;goalDe:string;goalEn:string;output?:string;setupDe?:string;setupEn?:string;tested?:boolean}
 const blueprints=data.blueprints as Blueprint[];
+// Canonical numeric IDs confirmed in the official Facilities response (06.12.2026).
+const facilityIds:Record<string,string[]>={transfer:["815"],output:["153"],input:["169"],high:["750","1082"],low:["750","1082"]};
+const facilityIcons=(kind:string)=>(facilityIds[kind]??[]).map(id=>getEndfieldFacility(id)).filter(item=>item?.iconPath);
 const steps=[
  l("Prüfe, welche Maschinen und Erweiterungen neu hinzugekommen sind.","Check which machines and factory expansions have been added."),
  l("Löse verfügbare Ingame-Tutorials selbstständig.","Complete the available in-game tutorials yourself."),
@@ -32,7 +36,7 @@ const steps=[
               <p>{l("Eine Rohrleitung transportiert maximal 120 Einheiten pro Minute. Die folgenden Kombinationen entsprechen jeweils dieser Kapazität.","One pipe or conduit transfers up to 120 units per minute. Each combination below corresponds to that capacity.")}</p>
               <div class="factory-rate-list">
                 {data.pipeRates.map(row=><div class="factory-rate-row" data-pipe-kind={row.kind}>
-                  <div class="factory-rate-label"><strong class="factory-rate-count">{row.count}×</strong><div><strong>{en?row.en:row.de}</strong><small>{row.kind==="transfer"?l("Transport","Transfer"):row.kind==="input"?l("Verbrauch · bei den meisten Rezepten","Input · most recipes"):row.kind==="high"?l("Ausgabe · hohe Reinheit","Output · high purity"):row.kind==="low"?l("Ausgabe · niedrige Reinheit","Output · low purity"):l("Ausgabe","Output")}</small></div></div>
+                  <div class="factory-rate-label"><strong class="factory-rate-count">{row.count}×</strong>{facilityIcons(row.kind).length>0&&<span class="factory-facility-icons">{facilityIcons(row.kind).map(item=><img src={item!.iconPath!} alt="" data-facility-id={item!.id} width="48" height="48" loading="lazy" decoding="async"/>)}</span>}<div><strong>{en?row.en:row.de}</strong><small>{row.kind==="transfer"?l("Transport","Transfer"):row.kind==="input"?l("Verbrauch · bei den meisten Rezepten","Input · most recipes"):row.kind==="high"?l("Ausgabe · hohe Reinheit","Output · high purity"):row.kind==="low"?l("Ausgabe · niedrige Reinheit","Output · low purity"):l("Ausgabe","Output")}</small></div></div>
                   <div class="factory-rate-bar" data-color={row.color} style={`--segments:${row.count}`} aria-label={`${row.count} × ${row.rate} = 120 ${l("Einheiten/min","units/min")}`}>{Array.from({length:row.count},()=> <span aria-hidden="true">{row.rate}</span>)}</div>
                   <div class="factory-rate-total"><strong>{row.count} × {row.rate}</strong><span>= 120/min</span></div>
                 </div>)}

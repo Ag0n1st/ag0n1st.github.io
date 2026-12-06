@@ -12,11 +12,11 @@ const official=json("src/data/endfield/catalog/operator-official-artwork.json");
 const en=json("src/data/i18n/en-guide-content.json").guides;
 const byId=new Map(catalog.items.map(x=>[x.id,x]));
 
-test("2026-11-29 official SKPORT incremental catalog preserves five categories and all new items",()=>{
+test("2026-11-29 official SKPORT incremental catalog preserves the original five categories and all new items",()=>{
  assert.equal(catalog.source.provider,"SKPORT Wiki");
  assert.equal(catalog.source.snapshot,"2026-11-29");
- assert.equal(catalog.items.length,1096);
- assert.equal(byId.size,1096,"no numeric ID duplicated");
+ assert.equal(catalog.items.filter(x=>!x.categories.includes("Facilities")).length,1096);
+ assert.equal(byId.size,catalog.items.length,"no numeric ID duplicated");
  assert.deepEqual(report.officialCategoryTotals,{
   Operators:37,Weapons:87,Gear:276,"Item Files":404,"Valuables Stash":292
  });
