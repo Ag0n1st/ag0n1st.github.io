@@ -5,7 +5,7 @@ if(root){
   const archive=root.querySelector<HTMLSelectElement>("[data-archive-select]");
   const archiveDetails=root.querySelector<HTMLDetailsElement>("[data-event-archive]");
   const panels=[...root.querySelectorAll<HTMLElement>("[data-event-panel]")];
-  const achievementBadges=[...root.querySelectorAll<HTMLElement>("[data-event-achievement]")];
+  const achievementBadges=[...root.querySelectorAll<HTMLElement>(".cl-event-head [data-event-achievement]")];
   const activePanels=panels.filter(panel=>panel.dataset.eventArchived==="false");
   const archivedPanels=panels.filter(panel=>panel.dataset.eventArchived==="true");
   const defaultId=activePanels[0]?.dataset.eventPanel;

@@ -176,7 +176,8 @@
 .cl-event-archive-panel{position:relative;isolation:isolate;overflow:hidden;border:1px solid #4e4155;border-radius:12px;padding:clamp(13px,2vw,20px);background:#1c1923}
 .cl-event-archive-panel::before{content:"";position:absolute;z-index:0;inset:0;background-image:var(--cl-archive-background);background-size:cover;background-position:center center;background-repeat:no-repeat;opacity:.05;pointer-events:none}
 .cl-event-archive-panel>*{position:relative;z-index:1}
-.cl-archive-final-label{font-size:11px;letter-spacing:.04em;color:var(--cyan);font-weight:800;margin:0 0 13px}
+.cl-archive-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 13px}
+.cl-archive-final-label{font-size:11px;letter-spacing:.04em;color:var(--cyan);font-weight:800;margin:0}
 @media(max-width:760px){.cl-event-archive-content{padding:3px 10px 13px}.cl-event-archive-toggle{padding:12px}.cl-event-archive-panel{padding:12px}.cl-archive-selector{max-width:none}}
 
 
@@ -217,6 +218,8 @@
 .cl-event-achievement::after{content:attr(data-achievement-tooltip);position:absolute;right:0;top:calc(100% + 3px);width:230px;max-width:calc(100vw - 46px);box-sizing:border-box;padding:9px 12px;border-radius:9px;border:1px solid #71618a;background:#211d2b;color:#f5effa;box-shadow:0 9px 26px #000a;font-size:11px;font-weight:650;line-height:1.55;letter-spacing:0;text-align:left;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-4px);transition:opacity .12s ease,transform .12s ease}
 .cl-event-achievement:hover::after,.cl-event-achievement:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
 @media(max-width:760px){.cl-event-head{min-height:70px;padding-right:72px}.cl-event-achievement{width:63px;height:63px;top:0}.cl-event-achievement::after{width:200px}}
+.cl-archive-head .cl-event-achievement{position:relative;right:auto;top:auto;flex:0 0 auto;width:76px;height:76px}
+@media(max-width:760px){.cl-archive-head .cl-event-achievement{width:63px;height:63px}}
 
 /* Active event quick selection; archive deliberately retains its select. */
 .cl-event-choices{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}

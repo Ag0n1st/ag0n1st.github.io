@@ -271,3 +271,18 @@ test("Ag0n1st's four self-submitted runs retain supplied video links, team and v
  assert.match(page,/eventData\.verifiedRuns\.map\(run=>run\.version\)/);
  assert.match(page,/eligibleForCommunity===true/);
 });
+
+
+test("Archived event achievements reuse local artwork and remain independent of active selection",()=>{
+ const panel=read("src/components/endfield/LeaderboardEventPanel.astro");
+ const client=read("src/components/endfield/leaderboard-event-client.ts");
+ const css=read("src/styles/endfield-leaderboard.css");
+ assert.match(panel,/archived && <div class="cl-archive-head">/);
+ assert.match(panel,/event\.achievement&&<span class="cl-event-achievement"/);
+ assert.match(panel,/data-event-achievement=\{event\.id\}/);
+ assert.match(panel,/data-achievement-tooltip=\{l\(event\.achievement\.tooltipDe,event\.achievement\.tooltipEn\)\}/);
+ assert.match(panel,/aria-label=\{l\(event\.achievement\.tooltipDe,event\.achievement\.tooltipEn\)\}/);
+ assert.match(panel,/src=\{event\.achievement\.image\}/);
+ assert.match(client,/querySelectorAll<HTMLElement>\("\.cl-event-head \[data-event-achievement\]"\)/);
+ assert.match(css,/\.cl-archive-head \.cl-event-achievement\{position:relative/);
+});
