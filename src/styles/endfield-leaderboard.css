@@ -270,8 +270,6 @@
 .cl-event-banner-fallback{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;background:linear-gradient(140deg,#301a30,#17151e);color:#fff;text-align:center}
 .cl-event-banner-fallback strong{font-size:clamp(28px,6vw,65px);letter-spacing:.1em;color:#f2c5e0}
 .cl-event-banner-fallback span{font-size:12px;letter-spacing:.08em}
-.cl-event-detail-link{display:inline-block;margin:12px 0 0;color:#8ed5f1;font-size:12px;font-weight:800;text-decoration:none}
-.cl-event-detail-link:hover{text-decoration:underline}
 .cl-challenge-boss-switch{flex-wrap:nowrap;gap:8px}
 .cl-challenge-boss-choice{display:flex;align-items:center;justify-content:center;gap:8px;min-width:120px}
 .cl-challenge-boss-choice img{width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 3px 4px #0008)}

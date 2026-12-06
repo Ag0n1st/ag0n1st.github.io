@@ -7,8 +7,8 @@ import {rankVerifiedRuns,rankContingencyContractWeek,rankChallengeBossRuns,flagF
 import {berlinDayKey} from "../../lib/endfield/eventLifecycle.mjs";
 import type {loadLeaderboardContent} from "../../lib/endfield/leaderboardContent";
 type Content=Awaited<ReturnType<typeof loadLeaderboardContent>>;
-interface Props {lang?:"de"|"en";event:Content["events"][number];verifiedRuns:Content["verifiedRuns"];archived:boolean;hidden:boolean;upcoming?:boolean;standalone?:boolean}
-const {lang="de",event,verifiedRuns,archived,hidden,upcoming=false,standalone=false}=Astro.props;
+interface Props {lang?:"de"|"en";event:Content["events"][number];verifiedRuns:Content["verifiedRuns"];archived:boolean;hidden:boolean;upcoming?:boolean}
+const {lang="de",event,verifiedRuns,archived,hidden,upcoming=false}=Astro.props;
 const en=lang==="en";
 const l=(de:string,english:string)=>en?english:de;
 const isGermanFlag=(code?:string)=>code==="DEU"||code==="DE";
@@ -21,7 +21,6 @@ const initialBoss=challengeBosses[0]?.slug;
 const bannerAvailable=existsSync("public"+event.image);
 const background=existsSync("public"+event.backgroundImage)?event.backgroundImage:"";
 const phaseLabel=event.challengePhase===8?"VIII":String(event.challengePhase??"");
-const eventPath=(en?"/en":"")+"/endfield/leaderboard/event/"+event.id+"/";
 const weekTwoAvailable=isContract&&Boolean(event.weekTwoStartsOn)&&berlinDayKey()>=event.weekTwoStartsOn!;
 const defaultCcWeek=weekTwoAvailable?2:1;
 const verified=isContract?[]:
@@ -46,7 +45,6 @@ const demoOnly=defaultRows.length>0&&defaultRows.every(run=>run.status==="demo")
       <div class="cl-event-feature">
         {bannerAvailable?<img class="cl-event-banner" src={event.image} width={isChallenge?1536:800} height={isChallenge?614:320} alt={l(`${event.title} – Event-Banner`,`${event.title} – event banner`)} loading="eager" decoding="async" />:
           <div class="cl-event-banner cl-event-banner-fallback"><strong>{event.title}</strong><span>{event.startsOn} – {event.endsOn}</span></div>}
-        {isChallenge&&!standalone&&<a class="cl-event-detail-link" href={eventPath}>{l("Event-Seite öffnen ↗","Open event page ↗")}</a>}
       </div>
       <details class="cl-event-rules" data-event-rules>
         <summary class="cl-event-rules-toggle">

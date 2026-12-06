@@ -14,7 +14,6 @@ export const EN_PAGES=Object.freeze({
   "/endfield/essenzen/":"/en/endfield/essences/",
   "/endfield/speedruns/":"/en/endfield/speedruns/",
   "/endfield/leaderboard/":"/en/endfield/leaderboard/",
-  "/endfield/leaderboard/event/tyranny/":"/en/endfield/leaderboard/event/tyranny/",
   "/endfield/cheatsheets/":"/en/endfield/cheatsheets/",
   "/endfield/cheatsheets/rekrutierung/":"/en/endfield/cheatsheets/recruitment/",
   "/endfield/checkliste/":"/en/endfield/checklist/",

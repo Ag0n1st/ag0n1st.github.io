@@ -1457,12 +1457,22 @@ def smoke_i18n(page, base_url, width):
         verify(root.locator('.cl-main-container a[href*="t3lPZ8COQSs"]').count()==0,
                label+": "+lang+" TYRANNY placeholder never leaks into community ranks")
         check_overflow(page,label+" "+lang+" leaderboard")
-        page.goto(base_url+prefix+"/endfield/leaderboard/event/tyranny/")
-        challenge=page.locator('[data-event-panel="tyranny"]')
+        page.goto(base_url+prefix+"/endfield/leaderboard/?event=tyranny")
+        event=page.locator("[data-community-leaderboard] [data-event-leaderboard]")
+        challenge=event.locator('[data-event-panel="tyranny"]')
+        verify(event.locator('a[href*="/leaderboard/event/tyranny/"]').count()==0,
+               label+": "+lang+" no standalone event page link")
+        banner=challenge.locator('img[src="/images/endfield/leaderboard/tyranny.webp"]')
+        verify(banner.count()==1 and banner.evaluate("(im)=>im.complete && im.naturalWidth===1536 && im.naturalHeight===614") and
+               challenge.get_attribute("data-event-background")=="/images/endfield/leaderboard/tyranny-background.webp",
+               label+": "+lang+" TYRANNY original artwork and separate background retained")
+        background=challenge if challenge.get_attribute("data-event-archived")=="true" else event
+        verify(background.evaluate("(el)=>{const s=getComputedStyle(el,'::before');return s.opacity==='0.05' && s.backgroundImage.includes('tyranny-background.webp')}"),
+               label+": "+lang+" TYRANNY shared card background remains at 5 percent opacity")
         verify(challenge.count()==1 and challenge.is_visible() and
                [x.strip() for x in challenge.locator("[data-challenge-boss-choice]").all_inner_texts()]==["Triaggelos","Nefarith"] and
                "Phase VIII" in challenge.locator(".cl-event-results").inner_text(),
-               label+": "+lang+" dedicated TYRANNY page with phase VIII and ordered boss choices")
+               label+": "+lang+" integrated TYRANNY event with phase VIII and ordered boss choices")
         verify(challenge.locator('[data-challenge-boss-rows="triaggelos"]').is_visible() and
                challenge.locator('[data-challenge-boss-rows="nefarith"]').is_hidden() and
                challenge.locator(".cl-rank-table thead th").count()==6,
