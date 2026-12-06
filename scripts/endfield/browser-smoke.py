@@ -1217,6 +1217,8 @@ def smoke_i18n(page, base_url, width):
             tooltip_state=badge.evaluate("""el=>({focused:document.activeElement===el,visible:getComputedStyle(el,'::after').visibility==='visible',opacity:parseFloat(getComputedStyle(el,'::after').opacity)})""")
             verify(tooltip_state["focused"] and tooltip_state["visible"] and tooltip_state["opacity"]>0.95,
                    label+": "+lang+" achievement hint is accessible with keyboard focus: "+str(tooltip_state))
+            verify(badge.evaluate("(el)=>Number(getComputedStyle(el.closest('.cl-event-head')).zIndex)>Number(getComputedStyle(el.closest('[data-event-leaderboard]').querySelector('[data-event-panel]:not([hidden])')).zIndex)"),
+                   label+": "+lang+" active achievement header stacks above event content")
             event.locator("#cl-event-title").click()
             archive=event.locator("[data-event-archive]")
             verify(archive.count()==1 and
@@ -1382,6 +1384,29 @@ def smoke_i18n(page, base_url, width):
             page.wait_for_timeout(180)
             verify(duality_badge.evaluate("(el)=>document.activeElement===el && getComputedStyle(el,'::after').visibility==='visible' && Number(getComputedStyle(el,'::after').opacity)>0.95"),
                    label+": "+lang+" archived achievement tooltip works on keyboard focus")
+            # The pseudo-element was visible in computed styles but painted behind
+            # the later banner stacking context. Test the actual hit-test order
+            # at an overlapping point with temporary pointer events enabled.
+            tooltip_probe=page.add_style_tag(content=".cl-event-achievement::after{pointer-events:auto!important}")
+            for archived_badge in [duality_badge]:
+                archived_badge.hover()
+                page.wait_for_timeout(180)
+                stacking=archived_badge.evaluate("""el=>{
+                    const header=el.closest('.cl-archive-head');
+                    const feature=header.nextElementSibling;
+                    const banner=feature.querySelector('.cl-event-banner');
+                    const b=el.getBoundingClientRect(), r=banner.getBoundingClientRect();
+                    const s=getComputedStyle(el,'::after');
+                    const left=b.right-parseFloat(s.width), top=b.top+parseFloat(s.top);
+                    const x=(Math.max(left,r.left)+Math.min(b.right,r.right))/2;
+                    const y=(Math.max(top,r.top)+Math.min(top+parseFloat(s.height),r.bottom))/2;
+                    const overlap=Math.min(b.right,r.right)>Math.max(left,r.left)&&Math.min(top+parseFloat(s.height),r.bottom)>Math.max(top,r.top);
+                    const hit=overlap?document.elementFromPoint(x,y):null;
+                    return {raised:Number(getComputedStyle(header).zIndex)>Number(getComputedStyle(feature).zIndex),overlap,above:!overlap||hit===el||el.contains(hit)};
+                }""")
+                verify(stacking["raised"] and stacking["above"],
+                       label+": "+lang+" archived achievement tooltip paints above the banner: "+str(stacking))
+            tooltip_probe.evaluate("(el)=>el.remove()")
             check_overflow(page,label+" "+lang+" open achievement archive")
             page.reload()
             verify(archive.evaluate("(el)=>el.open") and duality_badge.is_visible() and cc_badge.is_hidden(),
