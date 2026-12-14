@@ -2138,6 +2138,37 @@ def smoke_i18n(page, base_url, width):
            label+": correct sitemap with newly published Liino")
 
 
+def smoke_kofi(page, base_url, width):
+    """Check our integration with a deterministic provider stub, not a live payment flow."""
+    label = str(width) + "px Ko-fi"
+    expected = {"profile": "ag0n1st", "options": {
+        "type": "floating-chat",
+        "floating-chat.donateButton.text": "Support me",
+        "floating-chat.donateButton.background-color": "#00b9fe",
+        "floating-chat.donateButton.text-color": "#fff",
+    }}
+    for route in ("/", "/en/", "/endfield/fabrik/", "/en/endfield/operators/liino/", "/about/", "/en/nte/"):
+        page.goto(base_url + route, wait_until="domcontentloaded")
+        page.wait_for_function("() => window.__kofiDrawCalls?.length === 1")
+        verify(page.evaluate("() => window.__kofiDrawCalls") == [expected] and
+               page.locator("#kofi-floating-widget-script").count() == 1,
+               label + " " + route + ": official widget configuration drawn exactly once")
+        verify(page.locator(".site-header .header-cta").get_attribute("href") ==
+               "https://twitch.tv/Ag0n1st" and
+               page.locator(".site-header #main-navigation").count() == 1,
+               label + " " + route + ": existing header and Twitch link unchanged")
+        check_overflow(page, label + " " + route)
+    # A missing provider script must not stop navigation or the page itself.
+    page.route("https://storage.ko-fi.com/cdn/scripts/overlay-widget.js", lambda route: route.abort())
+    try:
+        page.goto(base_url + "/endfield/fabrik/", wait_until="load")
+        verify(page.locator("[data-factory-page]").is_visible() and
+               page.evaluate("() => typeof window.__kofiDrawCalls === 'undefined'"),
+               label + ": website remains usable when provider script is blocked")
+    finally:
+        page.unroute("https://storage.ko-fi.com/cdn/scripts/overlay-widget.js")
+
+
 def main():
     if not (DIST / "index.html").is_file():
         raise SystemExit("Missing dist; run npm run build first")
@@ -2154,7 +2185,11 @@ def main():
                         viewport={"width": width, "height": 900},
                         reduced_motion="reduce")
                     try:
+                        context.route("https://storage.ko-fi.com/cdn/scripts/overlay-widget.js",
+                                      lambda route: route.fulfill(status=200, content_type="application/javascript",
+                                                                  body="window.__kofiDrawCalls = []; window.kofiWidgetOverlay = {draw: (profile, options) => window.__kofiDrawCalls.push({profile, options})};"))
                         page = context.new_page()
+                        smoke_kofi(page, base_url, width)
                         smoke(page, base_url, width)
                         smoke_typhoeus(page, base_url, width)
                         smoke_si(page, base_url, width)
