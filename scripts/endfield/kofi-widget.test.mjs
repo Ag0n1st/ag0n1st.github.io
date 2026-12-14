@@ -18,3 +18,13 @@ test("Official Ko-fi floating widget uses the requested account and colors, once
   assert.doesNotMatch(source,/overlay-widget\.js/,path);
  }
 });
+
+test("Only the floating Ko-fi launcher is scaled to 80 percent on mobile",()=>{
+ const widget=read("src/components/KoFiFloatingWidget.astro");
+ const css=widget.split("<style is:global>")[1];
+ assert.match(css,/@media \(max-width: 680px\)/);
+ assert.match(css,/\.floatingchat-container-wrap,\s*\.floatingchat-container-wrap-mobi\s*\{/);
+ assert.match(css,/scale: 0\.8 !important/);
+ assert.match(css,/transform-origin: left bottom !important/);
+ assert.doesNotMatch(css,/popup-iframe/);
+});
