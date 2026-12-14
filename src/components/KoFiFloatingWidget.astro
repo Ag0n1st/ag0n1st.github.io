@@ -23,3 +23,14 @@
     document.head.appendChild(script);
   })();
 </script>
+
+<style is:global>
+  /* Scale only the provider's floating launcher, not the payment overlay. */
+  @media (max-width: 680px) {
+    .floatingchat-container-wrap,
+    .floatingchat-container-wrap-mobi {
+      scale: 0.8 !important;
+      transform-origin: left bottom !important;
+    }
+  }
+</style>

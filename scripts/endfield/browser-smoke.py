@@ -2158,6 +2158,31 @@ def smoke_kofi(page, base_url, width):
                page.locator(".site-header #main-navigation").count() == 1,
                label + " " + route + ": existing header and Twitch link unchanged")
         check_overflow(page, label + " " + route)
+    # Use the known provider launcher classes in a local fixture; payment panel stays full size.
+    sizes = page.evaluate("""() => {
+      const result = {};
+      for (const cls of ['floatingchat-container-wrap', 'floatingchat-container-wrap-mobi',
+                         'floating-chat-kofi-popup-iframe-mobi']) {
+        const el = document.createElement('div');
+        el.className = cls;
+        el.style.cssText = 'position:fixed;left:16px;bottom:16px;width:200px;height:50px;pointer-events:none';
+        document.body.appendChild(el);
+        const box = el.getBoundingClientRect();
+        result[cls] = {width:box.width,height:box.height,left:box.left,bottom:box.bottom};
+        el.remove();
+      }
+      return result;
+    }""")
+    factor = 0.8 if width <= 680 else 1
+    for cls in ("floatingchat-container-wrap", "floatingchat-container-wrap-mobi"):
+        verify(abs(sizes[cls]["width"] - 200 * factor) < 1 and
+               abs(sizes[cls]["height"] - 50 * factor) < 1 and
+               abs(sizes[cls]["left"] - 16) < 1 and
+               abs(sizes[cls]["bottom"] - 884) < 1,
+               label + ": launcher scaled at bottom-left anchor " + cls)
+    verify(abs(sizes["floating-chat-kofi-popup-iframe-mobi"]["width"] - 200) < 1 and
+           abs(sizes["floating-chat-kofi-popup-iframe-mobi"]["height"] - 50) < 1,
+           label + ": support panel is not scaled")
     # A missing provider script must not stop navigation or the page itself.
     page.route("https://storage.ko-fi.com/cdn/scripts/overlay-widget.js", lambda route: route.abort())
     try:
