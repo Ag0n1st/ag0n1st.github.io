@@ -1,0 +1,25 @@
+<!-- Trial of the official Ko-fi floating support widget. Shared across DE/EN pages. -->
+<script is:inline>
+  (() => {
+    // The provider script is external. Keep loading asynchronous and independent of the site layout.
+    if (document.getElementById("kofi-floating-widget-script")) return;
+    const script = document.createElement("script");
+    script.id = "kofi-floating-widget-script";
+    script.src = "https://storage.ko-fi.com/cdn/scripts/overlay-widget.js";
+    script.async = true;
+    script.addEventListener("load", () => {
+      if (typeof kofiWidgetOverlay === "undefined" || typeof kofiWidgetOverlay.draw !== "function") return;
+      try {
+        kofiWidgetOverlay.draw("ag0n1st", {
+          "type": "floating-chat",
+          "floating-chat.donateButton.text": "Support me",
+          "floating-chat.donateButton.background-color": "#00b9fe",
+          "floating-chat.donateButton.text-color": "#fff"
+        });
+      } catch (error) {
+        console.warn("Ko-fi widget could not initialise.", error);
+      }
+    }, { once: true });
+    document.head.appendChild(script);
+  })();
+</script>

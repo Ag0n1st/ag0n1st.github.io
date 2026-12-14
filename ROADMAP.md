@@ -1,7 +1,7 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.105 (Fabrik: Eigenwerbung im Video-Einstieg entfernt)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
+> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.106 (Ko-fi Floating Widget – Testbetrieb)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
@@ -3660,3 +3660,9 @@ Nutzerwunsch: Reinheit als eigenständigen Disclaimer direkt unter dem bisherige
 ### 18.105 Fabrik: Eigenwerbung im Video-Einstieg entfernt (06.12.2026)
 
 Nutzerwunsch: ausschließlich Kicker „FEATURED · AG0N1ST“ über „Meine Herangehensweise beim Fabrikausbau“ entfernen, da auf eigener Website überflüssig. Gemeinsame DE/EN-Komponente, Video/Überschrift/Anleitung unverändert; KyoStinV-Feature bleibt ausdrücklich erhalten. Keine Assets oder Navigationsänderung. Regressionstest ergänzt. CI und Deploy nach Commit noch zu bestätigen.
+
+**Abschluss §18.105:** Commit 5d10ed366f6141931b1b3734da518d69cdea6b3e; Pages-Deploy #47705672002 erfolgreich.
+
+### 18.106 Ko-fi Floating Widget – Testbetrieb (14.12.2026)
+
+Nutzer möchte zunächst das offizielle Floating Widget live ausprobieren, nicht die zuvor diskutierte Navbar-Integration. Gemeinsame Komponente src/components/KoFiFloatingWidget.astro unmittelbar nach SiteFooter auf allen regulären DE/EN-Seiten. Original-Overlay-Script https://storage.ko-fi.com/cdn/scripts/overlay-widget.js asynchron laden, nach erfolgreichem Load genau einmal kofiWidgetOverlay.draw mit dem vom Nutzer gelieferten Profil ag0n1st, Typ floating-chat, Text Support me, Hintergrund #00b9fe und Text #fff. Offizielle Standardposition und Verhalten nicht überschrieben; keine Navbar-, Twitch-, Footer-Layout- oder Assetänderungen, kein zweiter Support-Button. Bei blockiertem Drittanbieter-Script bleibt Website normal nutzbar. Drittanbieter-Verbindung beim Seitenaufruf: externe Skript-/Overlay-Datenverarbeitung durch Ko-fi; keine eigene Zahlungsabwicklung, keine lokalen Zahlungsdaten. Vor dauerhaftem Betrieb Datenschutz-/Einwilligungsbedarf prüfen; Nutzer entscheidet nach Testbetrieb über endgültige Integration. Direkter Abruf des CDN-Scripts in der aktuellen Sitzung nicht möglich. Browser-QA prüft unsere Initialisierung mittels Stub, nicht tatsächliche externe Darstellung/Zahlungsablauf. Tests, Budgets, Merge und Pages-Deploy noch zu bestätigen. Rückbau durch Entfernen der Komponente im gemeinsamen SiteFooter.
