@@ -1,7 +1,7 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.107 (Ko-fi: mobile Button-Größe)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
+> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.108 (TYRANNY: Schokohase – Nefarith)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
@@ -3676,3 +3676,9 @@ Nutzer möchte zunächst das offizielle Floating Widget live ausprobieren, nicht
 Nutzerfreigabe: Floating-Launcher auf Mobilgeräten auf 80 % der bisherigen visuellen Breite und Höhe verkleinern, Desktop, untere linke Position, Farbe, Text und Supportfenster unverändert. Globaler CSS-Override ausschließlich bis bestehender mobiler Header-Breakpoint 680 px, für die bekannten Ko-fi-Hüllen floatingchat-container-wrap und floatingchat-container-wrap-mobi; separate scale-Eigenschaft (bestehende Provider-Transforms nicht überschrieben), Anker links unten. Öffnendes Supportfenster bewusst nicht selektiert. Keine neuen Assets, keine Navbar-Änderung. Provider-CSS-Klassen anhand öffentlich dokumentierter Integrationen geprüft (https://stackoverflow.com/questions/76042205/how-to-change-ko-fi-donation-widget-position); CDN-Script im direkten Webabruf nicht verfügbar. Browser-Fixture prüft 80 % auf Mobil, 100 % auf Desktop, unveränderte Position und Popup-Größe; tatsächliche Drittanbieter-Darstellung nach Deployment noch visuell zu bestätigen. CI/Budgets/PR/Merge/Deploy ausstehend.
 
 **Abschluss §18.107:** PR #121 gemergt (`93bcfbea640ef51314b08357006b668c56de60a5`); CI #49185544442 erfolgreich, 307/307 Tests. Browser-Fixture 1440/390 px bestätigt 100 % bzw. 80 % Skalierung beider Launcher-Klassen, unveränderte untere linke Verankerung und unskaliertes Supportfenster. Endfield 46.972.475 / 100.000.000 Byte, dist 49.071.992 / 1.000.000.000 Byte. Live-Deployment sowie tatsächliche Ko-fi-Darstellung noch zu bestätigen.
+
+**Live-Nachtrag §18.107:** Nutzer bestätigt die sichtbare, verbesserte mobile Darstellung des 80-%-Ko-fi-Buttons anhand seines Screenshots.
+
+### 18.108 TYRANNY: Schokohase – Nefarith (15.12.2026)
+
+Discord-Einreichung vom 11.12.2026, Aufnahme auf ausdrücklichen Betreiberwunsch. Schokohase, DE, Nefarith v1.7, gemeldet 04:44.35, gemäß bestehender MM:SS-Wertung 04:44 (Hundertstel im YAML-Kommentar erhalten). Team: Mi Fu P2, Argent Flow P0, Chen Qianyu P5, Pogranichnik P1; Video https://www.youtube.com/watch?v=UC80LFfbCk0. Zuordnung zum laufenden TYRANNY-Event (Phase VIII als Eventvorgabe, nicht separat anhand des Videos verifiziert), ausschließlich Event-Rangliste, kein Standard-Boss-Run, eligibleForCommunity false. Gemeinsamer Markdown-Datensatz src/content/leaderboard-runs/events/tyranny/schokohase-nefarith-0444.md für DE/EN; keine Assets, keine Regel- oder UI-Änderung. Deployment-Prüfung ausstehend.
