@@ -2927,14 +2927,14 @@
       "weapons": {
         "recommendations": [
           {
-            "weaponId": "1996",
-            "category": "bis",
-            "evaluation": "Sweet Deal is the best general buff weapon: up to 9.6% team ATK and 9.6% Arts DMG at R4, plus 28.8% Ultimate Gain Efficiency. Kay's Combo reliably triggers both buffs."
-          },
-          {
             "weaponId": "1995",
             "category": "bp",
-            "evaluation": "Raid Comet offers 46.4% Ultimate Gain Efficiency on its second stat. Smaller team buffs can be offset by an earlier Ultimate. Especially useful for tight energy thresholds; extra refinements are not essential."
+            "evaluation": "My main recommendation. Raid Comet is all Kay needs; higher Ultimate Gain Efficiency supports reliable rotations. The signature is not necessary."
+          },
+          {
+            "weaponId": "1996",
+            "category": "bis",
+            "evaluation": "Sweet Deal is a strong buff weapon with team ATK and Arts DMG, but it is not required for Kay. Use the signature setup if you already own it."
           },
           {
             "weaponId": "1032",
@@ -2947,7 +2947,7 @@
             "evaluation": "Chimeric Justice or Beacon of Duty are budget options when Energy Efficiency is the main concern. Team buffs are weaker; preserve Frontiers where possible."
           }
         ],
-        "generalNotes": "Raid Comet can be the better practical choice if Sweet Deal requires an additional skill or longer rotation. Official detailed tables for the new weapons are still missing.",
+        "generalNotes": "Raid Comet is all Kay needs and my main recommendation. Sweet Deal offers stronger team buffs but is not a necessary pull. Raid Comet's higher Ultimate Gain Efficiency can make rotations easier. The Datafield figures below are model-specific, not a universal pull recommendation.",
         "comparisons": [
           {
             "title": "Kay Support · Datafield",
@@ -2959,72 +2959,92 @@
         "builds": [
           {
             "id": "frontiers-energy",
-            "title": "Frontiers · Ultimate energy",
+            "title": "Battle Pass · All-rounder",
             "role": "support",
             "meta": true,
             "metaTag": "balanced",
-            "metaSummary": "High Ultimate Gain Efficiency while retaining Frontiers.",
+            "metaSummary": "Main recommendation with Raid Comet: balanced damage, attributes and Ultimate Gain Efficiency.",
             "items": [
-              "v17-frontiers-hvy-steel-plate",
-              "v17-frontiers-hvy-gauntlets",
-              "v17-frontiers-composite-rha",
+              "310",
+              "2055",
+              "2052",
               "1237"
             ],
             "availableFromLevel": 70,
-            "evaluation": "Default recommendation for reliable Ultimates and frequent Combos. Three Frontiers pieces plus Eternal Xiranite Heavy Slab."
+            "evaluation": "My main recommendation for most players. Raid Comet is all Kay needs. Frontiers Armor T1 and Composite RHA balance personal damage and attributes with Ultimate Gain Efficiency from the gloves and Xiranite kit. The three-piece Frontiers bonus remains active."
           },
           {
-            "id": "frontiers-rift",
-            "title": "Frontiers · Rift Trekker",
+            "id": "signature",
+            "title": "Signature · Sweet Deal",
             "role": "support",
             "meta": true,
-            "metaTag": "balanced",
-            "metaSummary": "Rift Trekker Silver Blade alternative for Ultimate energy.",
+            "metaSummary": "Recommended with Sweet Deal if you already own Kay's signature.",
             "items": [
-              "v17-frontiers-hvy-steel-plate",
-              "v17-frontiers-hvy-gauntlets",
-              "v17-frontiers-composite-rha",
-              "1384"
+              "2057",
+              "2055",
+              "2052",
+              "1237"
             ],
             "availableFromLevel": 70,
-            "evaluation": "Alternative from the transcripts. Silver Blade replaces the last kit while retaining three Frontiers pieces."
+            "evaluation": "The heavy steel plate adds Ultimate Gain Efficiency to compensate for the signature's lower energy efficiency compared with Raid Comet. Sweet Deal offers strong team buffs, but is not a requirement for Kay."
           },
           {
             "id": "frontiers-damage",
-            "title": "Frontiers · personal damage",
+            "title": "Battle Pass · DMG focus",
             "role": "support",
-            "meta": false,
+            "meta": true,
+            "metaTag": "max-dmg",
+            "metaSummary": "More Combo Skill damage with Raid Comet when the Ultimate is already reliably available.",
             "items": [
               "310",
-              "v17-frontiers-hvy-gauntlets",
-              "v17-frontiers-composite-rha",
+              "2055",
+              "302",
               "1237"
             ],
             "availableFromLevel": 70,
-            "evaluation": "Armor T1 replaces Steel Plate if the Ultimate is already ready in time. Check energy requirements first."
+            "evaluation": "The next recommendation after the all-rounder and signature setups. Frontiers Comm replaces Composite RHA to boost Combo Skill damage. Gear Ultimate Gain Efficiency remains the same as the all-rounder; use this when personal damage matters more than secondary attributes."
           },
           {
-            "id": "frontiers-double-rha",
-            "title": "Frontiers · double RHA",
+            "id": "frontiers-rift",
+            "title": "Battle Pass · Healing focus",
+            "role": "support",
+            "meta": true,
+            "metaSummary": "Situational Raid Comet alternative with more Agility for healing and a reliable Ultimate.",
+            "items": [
+              "2057",
+              "2055",
+              "2052",
+              "1384"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "When you rely more on Kay's healing, use Frontiers HVY Steel Plate and Rift Trekker Silver Blade. More Agility and Ultimate Gain Efficiency support healing and Ultimate availability while retaining the Frontiers set."
+          },
+          {
+            "id": "aic-transition",
+            "title": "Transitional setup · AIC Fieldwork",
             "role": "support",
             "meta": false,
             "items": [
-              "v17-frontiers-hvy-steel-plate",
-              "v17-frontiers-hvy-gauntlets",
-              "v17-frontiers-composite-rha",
-              "v17-frontiers-composite-rha"
+              "1117",
+              "1123",
+              "1120",
+              "1120"
             ],
-            "availableFromLevel": 70,
-            "evaluation": "Another option for personal attributes, particularly with a prefilled Ultimate. Lower energy efficiency than an energy kit."
+            "availableFromLevel": 60,
+            "evaluation": "Until the relevant Frontiers blueprints are unlocked: AIC Fieldwork Plate, Hands and two Embers. High Ultimate Gain Efficiency and the three-piece set bonus make this level-60 setup a strong transitional option."
           }
         ],
         "progression": [
           {
+            "stage": "late",
+            "note": "Use level-60 AIC Fieldwork until the Frontiers blueprints are unlocked."
+          },
+          {
             "stage": "endgame",
-            "note": "Use three Frontiers pieces for frequent Combos, then add as much Ultimate Gain Efficiency as the rotation requires."
+            "note": "Battle Pass all-rounder by default; signature, damage or healing focus depending on weapon and situation."
           }
         ],
-        "generalNotes": "Target build: Frontiers HVY Steel Plate, HVY Gauntlets, Composite RHA and Eternal Xiranite Heavy Slab. Strength and Agility suit Kay, but a timely Ultimate matters more than a little extra personal damage. Frontiers Analyzer is an alternative kit; Armor T1 can replace Steel Plate if energy is sufficient. New v1.7 gear uses provisional community values. Stats and unlocks remain subject to official SKPORT verification.\n\nEnergy guidance for typical rotations: up to 76.1% from Frontiers gear, reaching 104.9% with Sweet Deal or 122.5% with Raid Comet (103.6% and 121.2% with another kit). With six Battle and six Combo Skills, Raid Comet can reach the crucial threshold; seven Combos or an extra Battle Skill may make Sweet Deal sufficient. SP returns and team rotation alter these thresholds. Prioritise reliable energy over small personal damage gains."
+        "generalNotes": "Raid Comet is my main recommendation: Kay's signature is not necessary. Start with the Battle Pass all-rounder; Sweet Deal is a strong alternative if you already own it. Damage and healing focus follow for specific situations. Until the Frontiers blueprints are unlocked, use the AIC Fieldwork transitional setup. All four endgame variants retain the three-piece Frontiers bonus. Datafield's weapon comparison uses its own model and does not replace these practical build recommendations."
       },
       "potentials": {
         "entries": [
