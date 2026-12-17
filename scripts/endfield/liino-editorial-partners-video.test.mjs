@@ -63,7 +63,7 @@ test("Overview automatically displays readable partners and links to further Tea
 
 test("Meta and neutral role chips align together on the right, not separated", () => {
   assert.match(teamsView, /<div class="op-subtitle op-meta-team-heading">/);
-  assert.match(teamsView, /<div class="op-meta-team-labels"><span class="op-chip is-accent">Meta<\/span><span class="op-chip">\{roleLabels\[team\.role\]\}<\/span>\{team\.tags\?\.map/);
+  assert.match(teamsView, /<div class="op-meta-team-labels">\{team\.tags\?\.includes\("f2p"\) \? <span class="op-chip is-accent" data-team-tag="f2p">F2P<\/span> : <span class="op-chip is-accent">Meta<\/span>\}<span class="op-chip">\{roleLabels\[team\.role\]\}<\/span>\{team\.tags\?\.filter\(tag=>tag!=="f2p"\)\.map/);
   assert.match(css, /\.op-meta-team-labels\{[^\n]*margin-left:auto/);
 });
 
