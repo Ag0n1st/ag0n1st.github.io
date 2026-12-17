@@ -6,12 +6,12 @@
     "description": "Official public item/info widgets + rendered default gear Source; earlier records retain their individual capture dates; 18 verified v1.6 Gear items appended.; validated new public v1.7 delta on 2026-12-17"
   },
   "coverage": {
-    "requested": 377,
-    "parsed": 377,
-    "verified": 377,
+    "requested": 378,
+    "parsed": 378,
+    "verified": 378,
     "incomplete": 0,
     "errors": 0,
-    "weaponCount": 86,
+    "weaponCount": 87,
     "gearCount": 291,
     "standardRecipesVerified": 291,
     "recipeNeedsReview": 0,
@@ -51308,6 +51308,607 @@
           ],
           "texts": [
             "Flow: Sweetening Function"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1997",
+      "name": "Star of Tomorrow",
+      "category": "Weapons",
+      "iconPath": "/images/endfield/weapons/1997.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "1997",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "weapon",
+      "weaponType": "Handcannon",
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Star of Tomorrow",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "42",
+                    "",
+                    "411",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +16",
+                    "1/3",
+                    "Strength +124",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +4.8%",
+                    "1/3",
+                    "Ultimate Gain Efficiency +37.1%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Assault: Total Support",
+                    "Secondary Attribute +5.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack.",
+                    "1/4",
+                    "Secondary Attribute +14.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20s.\nThis effect cannot stack.",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "42",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +16",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +4.8%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "120",
+                    "",
+                    "120",
+                    "",
+                    "[item:122 x5][item:145 x3][item:642 x2200]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    },
+                    {
+                      "id": "642",
+                      "count": 2200
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +16",
+                    "1/3",
+                    "Strength +28",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +4.8%",
+                    "1/3",
+                    "Ultimate Gain Efficiency +4.8%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "203",
+                    "",
+                    "203",
+                    "",
+                    "[item:122 x18][item:142 x5][item:642 x8500]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 8500
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +28",
+                    "2/5",
+                    "Strength +28",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +4.8%",
+                    "1/4",
+                    "Ultimate Gain Efficiency +8.6%",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "286",
+                    "",
+                    "286",
+                    "",
+                    "[item:124 x20][item:138 x5][item:642 x25000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 25000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +28",
+                    "2/6",
+                    "Strength +41",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +8.6%",
+                    "2/6",
+                    "Ultimate Gain Efficiency +8.6%",
+                    "2/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "369",
+                    "",
+                    "369",
+                    "",
+                    "[item:124 x30][item:1289 x16][item:1050 x8][item:642 x90000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "1289",
+                      "count": 16
+                    },
+                    {
+                      "id": "1050",
+                      "count": 8
+                    },
+                    {
+                      "id": "642",
+                      "count": 90000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +41",
+                    "3/8",
+                    "Strength +41",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +8.6%",
+                    "2/7",
+                    "Ultimate Gain Efficiency +12.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "411",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [M]",
+                    "Strength +41",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [M]",
+                    "Ultimate Gain Efficiency +12.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Strength [M]",
+                "ULT Efficiency [M]",
+                "Assault: Total Support"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Strength +16",
+                    "Ultimate Gain Efficiency +4.8%",
+                    "Secondary Attribute +5.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Strength +28",
+                    "Ultimate Gain Efficiency +8.6%",
+                    "Secondary Attribute +6.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +7.8% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Strength +41",
+                    "Ultimate Gain Efficiency +12.4%",
+                    "Secondary Attribute +7.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +9.1% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Strength +54",
+                    "Ultimate Gain Efficiency +16.2%",
+                    "Secondary Attribute +8.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +10.4% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Strength +67",
+                    "Ultimate Gain Efficiency +20.0%",
+                    "Secondary Attribute +9.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +11.7% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Strength +80",
+                    "Ultimate Gain Efficiency +23.8%",
+                    "Secondary Attribute +10.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +13.0% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Strength +92",
+                    "Ultimate Gain Efficiency +27.6%",
+                    "Secondary Attribute +11.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +14.3% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Strength +105",
+                    "Ultimate Gain Efficiency +31.4%",
+                    "Secondary Attribute +12.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +15.6% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Strength +124",
+                    "Ultimate Gain Efficiency +37.1%",
+                    "Secondary Attribute +14.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Assault: Total Support"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "Secondary Attribute +5.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "Secondary Attribute +6.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +7.8% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "Secondary Attribute +7.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +9.1% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "Secondary Attribute +8.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +10.4% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "Secondary Attribute +9.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +11.7% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "Secondary Attribute +10.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +13.0% for 20s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "//Assault: Total Support"
           ]
         }
       ]

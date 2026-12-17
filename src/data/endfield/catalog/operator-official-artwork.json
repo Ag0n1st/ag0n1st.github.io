@@ -2643,6 +2643,61 @@
           "bytes": 46844
         }
       }
+    },
+    {
+      "operator": "Mimino",
+      "slug": "mimino",
+      "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+      "assets": {
+        "skport-cover": {
+          "path": "/images/endfield/operators/mimino/cover.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+          "sourceRecord": "src/data/endfield/operators/mimino.json",
+          "sourceField": "operator.coverUrl",
+          "status": "cached",
+          "bytes": 43414
+        },
+        "skport-illustration": {
+          "path": "/images/endfield/operators/mimino/illustration.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+          "sourceRecord": "src/data/endfield/operators/mimino.json",
+          "sourceField": "operator.illustrationUrl",
+          "status": "cached",
+          "bytes": 256816
+        },
+        "skport-skill-basic": {
+          "path": "/images/endfield/operators/mimino/skills/skill-basic.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+          "sourceRecord": "src/data/endfield/operators/mimino.json",
+          "sourceField": "skills.basic.iconUrl",
+          "status": "cached",
+          "bytes": 5240
+        },
+        "skport-skill-battle": {
+          "path": "/images/endfield/operators/mimino/skills/skill-battle.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+          "sourceRecord": "src/data/endfield/operators/mimino.json",
+          "sourceField": "skills.battle.iconUrl",
+          "status": "cached",
+          "bytes": 9882
+        },
+        "skport-skill-combo": {
+          "path": "/images/endfield/operators/mimino/skills/skill-combo.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+          "sourceRecord": "src/data/endfield/operators/mimino.json",
+          "sourceField": "skills.combo.iconUrl",
+          "status": "cached",
+          "bytes": 8330
+        },
+        "skport-skill-ultimate": {
+          "path": "/images/endfield/operators/mimino/skills/skill-ultimate.webp",
+          "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+          "sourceRecord": "src/data/endfield/operators/mimino.json",
+          "sourceField": "skills.ultimate.iconUrl",
+          "status": "cached",
+          "bytes": 2046
+        }
+      }
     }
   ]
 }

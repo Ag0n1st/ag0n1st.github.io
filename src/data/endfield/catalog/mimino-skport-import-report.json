@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "provider": "SKPORT Wiki",
+  "snapshot": "2026-12-17",
+  "operator": {
+    "id": "1994",
+    "status": "verified",
+    "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+    "skillRanks": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "talents": 5,
+    "potentials": 5,
+    "promotions": 7,
+    "assets": [
+      "skport-cover",
+      "skport-illustration",
+      "skport-skill-basic",
+      "skport-skill-battle",
+      "skport-skill-combo",
+      "skport-skill-ultimate"
+    ]
+  },
+  "weapon": {
+    "id": "1997",
+    "name": "Star of Tomorrow",
+    "status": "verified",
+    "reason": null,
+    "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=2&gameEntryId=1997"
+  }
+}

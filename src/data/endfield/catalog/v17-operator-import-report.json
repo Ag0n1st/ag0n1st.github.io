@@ -48,13 +48,30 @@
         "skills/skill-combo.webp",
         "skills/skill-ultimate.webp"
       ]
-    }
-  ],
-  "pending": [
+    },
     {
       "slug": "mimino",
       "id": "1994",
-      "reason": "SKPORT-Daten ungültig: Widget Combat Skills nicht eindeutig vorhanden"
+      "status": "imported",
+      "snapshot": "2026-12-17",
+      "skillRanks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "talents": 5,
+      "potentials": 5,
+      "promotions": 7,
+      "assets": [
+        "cover.webp",
+        "illustration.webp",
+        "skills/skill-basic.webp",
+        "skills/skill-battle.webp",
+        "skills/skill-combo.webp",
+        "skills/skill-ultimate.webp"
+      ]
     }
-  ]
+  ],
+  "pending": []
 }
