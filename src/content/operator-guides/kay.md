@@ -47,12 +47,13 @@ skills:
   shipTalents: []
 weapons:
   recommendations:
-    - weaponId: "1995"
-      category: "bp"
-      evaluation: "Meine Hauptempfehlung. Raid Comet ist für Kay vollkommen ausreichend; die höhere ULT-Effizienz unterstützt zuverlässige Rotationen. Die Signature ist nicht nötig."
     - weaponId: "1996"
       category: "bis"
-      evaluation: "Sweet Deal ist eine starke Buff-Waffe mit Team-ANG und Arts-Schaden, aber keine Voraussetzung für Kay. Wenn du sie bereits besitzt, nutze das Signature-Setup."
+      evaluation: "Sweet Deal ist Kays Best-in-Slot-Waffe mit Team-ANG und Arts-Schaden, aber keine Voraussetzung für Kay. Wenn du sie bereits besitzt, nutze das Signature-Setup."
+    - weaponId: "1995"
+      category: "bp"
+      speciallyRecommended: true
+      evaluation: "Besonders bei Kay lohnt sich Raid Comet: Die Battle-Pass-Waffe ist vollkommen ausreichend; die höhere ULT-Effizienz unterstützt zuverlässige Rotationen. Die Signature ist nicht nötig."
     - weaponId: "1032"
       category: "alternative"
       evaluation: "Camilles Signature Blessing of Lustrous Carmine bietet 28,8 % Ultimate-Energiegewinn und 9,6 % Team-ANG bei R4 ohne Buff-Aufbau. Der Hitze-Schadensbonus hilft Kay nicht, dennoch eine starke Option, falls verfügbar."

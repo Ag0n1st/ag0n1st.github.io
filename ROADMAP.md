@@ -1,7 +1,7 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.110 (Kay: fünf persönliche Ausrüstungs-Builds)**. [PR #122](https://github.com/Ag0n1st/ag0n1st.github.io/pull/122) gemergt, CI #50060077142 erfolgreich (307/307 Tests, Browser-QA und beide Budget-Gates); [Pages-Deploy #50115796499](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50115796499) erfolgreich.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.111 (Kay: BiS-Waffe zuerst, Battle Pass besonders empfohlen)**. PR #122 und Pages-Deploy #50115796499 erfolgreich; Korrektur der Waffenreihenfolge und dezente Kennzeichnung auf Featurebranch, CI/Deploy noch offen.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.110:** Kay-Builds und offizieller v1.7-Import live; offenen Quellenkonflikt Gear 1237 sowie Star of Tomorrow und Mimino-Profildaten separat verifizieren. Fabrik aktiv. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.111:** Kay-Waffenreihenfolge korrigieren, CI/Deploy bestätigen; offenen Quellenkonflikt Gear 1237 sowie Star of Tomorrow und Mimino-Profildaten separat verifizieren. Fabrik aktiv. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3708,3 +3708,7 @@ Nutzer liefert fünf Ingame-Screenshots und verbindliche Reihenfolge. Ersetzt vi
 Vier Endgame-Setups behalten 3er-Grenzgebiet; Allrounder und Schadensfokus zeigen beide 58,7 % ULT-Effizienz im gelieferten Screenshot, daher keine falsche direkte Energieeinbuße behauptet. Schadensfokus tauscht RHA gegen Funkgerät (Combo-SDN), Heilungsfokus priorisiert Beweglichkeit und ULT-Verfügbarkeit. Waffenempfehlungen Raid Comet zuerst, Sweet Deal danach, restliche Optionen erhalten. Bestehende Datafield-Waffenvergleichszahlen vom 29.11.2026 unverändert als modellgebundenen Vergleich belassen, keine neuen externen Vergleichswerte behauptet. Deutsche Item-Namen aus Nutzer-Screenshots in Terminologieregister ergänzt. **Quellenkonflikt:** Screenshot zu Ewiges-Xiranit „Schwerer Schutz“ (ID 1237) zeigt bei Veredelung +41 Stärke / +27 Wille; bisheriger SKPORT-Snapshot führt für 1237 +41 Wille / +27 Beweglichkeit (identisch mit 1236). Keine unbelegte Änderung der gemeinsamen offiziellen Detailtabelle; erneuter offizieller Einzelabruf erforderlich. Keine numerischen Build-Gesamtwerte im Frontend erfunden. Historische Tests für offizielle Katalogerweiterung angepasst, fünf exakte IDs je Build, DE/EN und Waffenreihenfolge geprüft. PR #122 geöffnet; CI #50060077142 läuft, noch nicht gemergt/live. Beide Budgets im finalen PR erneut prüfen.
 
 **Abschluss §18.110 (17.12.2026):** CI #50060077142 vollständig erfolgreich, 307/307 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates. PR #122 per Squash in main gemergt (`c71248b99c5034e345620b7c7492047f3b5a8dfc`). Pages-Deploy #50115796499 anhand beider Jobstatus (build und deploy) erfolgreich bestätigt. Produktionsbudget: Endfield 48.146.407 / 100.000.000 Byte, dist 51.095.243 / 1.000.000.000 Byte. Alle fünf Builds und aktualisierte Waffenempfehlung veröffentlicht; Quellenkonflikt ID 1237 bleibt offen. Der ausstehende Merge wurde beim erneuten Nutzerhinweis nachgeholt; künftig Abschlussstatus ausdrücklich anhand CI, Merge und erfolgreichem Deploy unterscheiden.
+
+### 18.111 Kay: Waffenreihenfolge und besondere Empfehlung (17.12.2026)
+
+Nutzerkorrektur: Die Hauptempfehlung Raid Comet rechtfertigt keine eigenmächtige Umsortierung der Waffen. Ursprüngliche Reihenfolge Sweet Deal (Best in Slot), Raid Comet (Battle Pass), Blessing of Lustrous Carmine, Chimeric Justice wiederhergestellt. Nur Raid Comet erhält optionalen, datengetriebenen Zusatz-Chip „Besonders empfohlen“ / „Especially recommended“ im bestehenden dezenten Cyan-Stil; kein neues Layout und keine weiteren Operatoren markiert. Bestehende fünf Ausrüstungs-Builds, deren Reihenfolge, Datafield-Vergleiche und übrige Waffen unverändert. DE/EN, Schema, Model, Waffenkomponente, Unit-/Browser-Regressionsprüfungen. Keine neuen Assets. CI, beide Budgets, Merge und Pages-Deploy noch zu bestätigen.

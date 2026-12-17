@@ -944,6 +944,14 @@ def smoke_i18n(page, base_url, width):
                        "Chimeric Justice" in page.locator("#waffen").inner_text() and
                        page.locator('#waffen [data-endfield-item-id="1996"]').count()>=1,
                        label+": "+lang+" Kay official v1.7 weapons and Datafield comparison")
+                weapon_cards=page.locator("#waffen .op-two").first.locator("article")
+                special=page.locator("#waffen [data-special-weapon-recommendation]")
+                verify(weapon_cards.nth(0).locator('[data-endfield-item-id="1996"]').count()==1 and
+                       weapon_cards.nth(1).locator('[data-endfield-item-id="1995"]').count()==1 and
+                       special.count()==1 and
+                       weapon_cards.nth(1).locator("[data-special-weapon-recommendation]").count()==1 and
+                       special.inner_text()==("Besonders empfohlen" if lang=="de" else "Especially recommended"),
+                       label+": "+lang+" Kay BiS first and only Raid Comet specially recommended")
             else:
                 verify("Lunar Calling" in page.locator("#waffen").inner_text() and
                        "Complexed Industry" in page.locator("#waffen").inner_text() and
