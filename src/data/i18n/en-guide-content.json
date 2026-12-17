@@ -2927,14 +2927,15 @@
       "weapons": {
         "recommendations": [
           {
-            "weaponId": "1995",
-            "category": "bp",
-            "evaluation": "My main recommendation. Raid Comet is all Kay needs; higher Ultimate Gain Efficiency supports reliable rotations. The signature is not necessary."
-          },
-          {
             "weaponId": "1996",
             "category": "bis",
-            "evaluation": "Sweet Deal is a strong buff weapon with team ATK and Arts DMG, but it is not required for Kay. Use the signature setup if you already own it."
+            "evaluation": "Sweet Deal is Kay's best-in-slot weapon, providing team ATK and Arts DMG, but it is not required. Use the signature setup if you already own it."
+          },
+          {
+            "weaponId": "1995",
+            "category": "bp",
+            "evaluation": "Raid Comet is particularly worthwhile on Kay: the Battle Pass weapon is all she needs, and higher Ultimate Gain Efficiency supports reliable rotations. The signature is not necessary.",
+            "speciallyRecommended": true
           },
           {
             "weaponId": "1032",

@@ -29,6 +29,7 @@ const skillPriority = z.object({
 const weaponRecommendation = z.object({
   weaponId: identifier,
   category: z.enum(["bis", "bp", "f2p", "alternative"]),
+  speciallyRecommended: z.boolean().default(false),
   evaluation: text.default(""),
   sourceNote: text.optional(),
   // Nur auf Basis nachvollziehbarer Vergleiche angeben!

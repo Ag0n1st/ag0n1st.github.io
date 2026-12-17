@@ -101,8 +101,13 @@ test("both new operator guides provide nine complete sections and bilingual sour
  assert.deepEqual(en.kay.equipment.builds.map(x=>x.items),expectedBuilds);
  assert.deepEqual([...kay.matchAll(/items: (\[[^\n]+\])/g)].slice(0,5).map(x=>JSON.parse(x[1])),expectedBuilds);
  assert.equal(en.kay.overview.featuredBuildId,"frontiers-energy");
- assert.equal(en.kay.weapons.recommendations[0].weaponId,"1995");
- assert.ok(kay.indexOf('weaponId: "1995"')<kay.indexOf('weaponId: "1996"'));
+ assert.deepEqual(en.kay.weapons.recommendations.map(x=>x.weaponId),["1996","1995","1032","93"]);
+ assert.equal(en.kay.weapons.recommendations[0].category,"bis");
+ assert.equal(en.kay.weapons.recommendations[1].speciallyRecommended,true);
+ assert.equal(en.kay.weapons.recommendations.filter(x=>x.speciallyRecommended).length,1);
+ assert.ok(kay.indexOf('weaponId: "1996"')<kay.indexOf('weaponId: "1995"'));
+ assert.match(kay,/weaponId: "1995"\s+category: "bp"\s+speciallyRecommended: true/);
+ assert.equal((kay.match(/speciallyRecommended: true/g)||[]).length,1);
  const equipment=json("src/data/endfield/catalog/equipment-details.json");
  for(const ids of expectedBuilds) for(const id of ids){const row=equipment.gear.find(x=>x.id===id);assert.equal(row?.status,"verified");assert.equal(row.recipeStatus,"verified");assert.ok(existsSync("public"+byId.get(id).iconPath));}
  assert.ok(flow.includes('items: ["1389", "1390", "338", "365"]'),"confirmed Pulser Labs setup");

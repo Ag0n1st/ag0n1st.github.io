@@ -81,15 +81,15 @@ const pullLabels: Record<string,string> = {
 
 const weapons = guide.weapons.recommendations.map((w,i) => ({
   id:"weapon-"+i, label:weaponLabels[w.category], name:w.weaponId,
-  source:w.sourceNote, evaluation:w.evaluation,
+  source:w.sourceNote, evaluation:w.evaluation, speciallyRecommended:w.speciallyRecommended,
   comparisonConditions:w.comparisonConditions,
   performancePercent:w.performancePercent
 }));
 const demoWeapons = [
-  {id:"demo-bis",label:"Best in Slot",name:"[BiS-Waffe]",source:"",evaluation:"",comparisonConditions:"",performancePercent:undefined},
-  {id:"demo-bp",label:"Battle Pass",name:"[BP-Waffe]",source:"",evaluation:"",comparisonConditions:"",performancePercent:undefined},
-  {id:"demo-f2p",label:"F2P",name:"[F2P-Waffe]",source:"",evaluation:"",comparisonConditions:"",performancePercent:undefined},
-  {id:"demo-alt",label:"Alternative",name:"[Alternative Waffe]",source:"",evaluation:"",comparisonConditions:"",performancePercent:undefined}
+  {id:"demo-bis",label:"Best in Slot",name:"[BiS-Waffe]",source:"",evaluation:"",speciallyRecommended:false,comparisonConditions:"",performancePercent:undefined},
+  {id:"demo-bp",label:"Battle Pass",name:"[BP-Waffe]",source:"",evaluation:"",speciallyRecommended:false,comparisonConditions:"",performancePercent:undefined},
+  {id:"demo-f2p",label:"F2P",name:"[F2P-Waffe]",source:"",evaluation:"",speciallyRecommended:false,comparisonConditions:"",performancePercent:undefined},
+  {id:"demo-alt",label:"Alternative",name:"[Alternative Waffe]",source:"",evaluation:"",speciallyRecommended:false,comparisonConditions:"",performancePercent:undefined}
 ];
 const shownWeapons = weapons.length ? weapons : preview ? demoWeapons : [];
 
