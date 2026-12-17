@@ -84,6 +84,14 @@ weapons:
   generalNotes: "Raid Comet ist für Kay vollkommen ausreichend und meine Hauptempfehlung. Sweet Deal bietet stärkere Team-Buffs, ist aber kein notwendiger Pull. Die höhere ULT-Effizienz von Raid Comet kann Rotationen erleichtern. Die Datafield-Werte unten sind modellabhängig und keine allgemeine Pull-Empfehlung."
 equipment:
   builds:
+    - id: "signature"
+      title: "Signature · Sweet Deal"
+      role: "support"
+      meta: true
+      metaSummary: "Empfehlung mit Sweet Deal, wenn du Kays Signature bereits besitzt."
+      items: ["2057","2055","2052","1237"]
+      availableFromLevel: 70
+      evaluation: "Die schwere Stahlplattenrüstung liefert zusätzliche ULT-Effizienz als Ausgleich für die geringere Energieeffizienz der Signature gegenüber Raid Comet. Sweet Deal ist eine starke Option für Team-Buffs, aber keine Voraussetzung für Kay."
     - id: "frontiers-energy"
       title: "Battle Pass · Allrounder"
       role: "support"
@@ -93,14 +101,6 @@ equipment:
       items: ["310","2055","2052","1237"]
       availableFromLevel: 70
       evaluation: "Meine Hauptempfehlung für die meisten Spieler. Raid Comet reicht für Kay vollkommen aus. Grenzgebiet-Rüstung S1 und Komposit-RHA verbinden Eigenschaden und Attribute mit der ULT-Effizienz der Handschuhe und des Xiranit-Kits. Das 3er-Grenzgebiet-Set bleibt aktiv."
-    - id: "signature"
-      title: "Signature · Sweet Deal"
-      role: "support"
-      meta: true
-      metaSummary: "Empfehlung mit Sweet Deal, wenn du Kays Signature bereits besitzt."
-      items: ["2057","2055","2052","1237"]
-      availableFromLevel: 70
-      evaluation: "Die schwere Stahlplattenrüstung liefert zusätzliche ULT-Effizienz als Ausgleich für die geringere Energieeffizienz der Signature gegenüber Raid Comet. Sweet Deal ist eine starke Option für Team-Buffs, aber keine Voraussetzung für Kay."
     - id: "frontiers-damage"
       title: "Battle Pass · Schadensfokus"
       role: "support"

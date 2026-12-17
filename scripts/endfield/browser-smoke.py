@@ -952,6 +952,13 @@ def smoke_i18n(page, base_url, width):
                        weapon_cards.nth(1).locator("[data-special-weapon-recommendation]").count()==1 and
                        special.inner_text()==("Besonders empfohlen" if lang=="de" else "Especially recommended"),
                        label+": "+lang+" Kay BiS first and only Raid Comet specially recommended")
+                gear_cards=page.locator("#ausruestung .op-meta-build-card")
+                verify(gear_cards.count()==4 and "Signature" in gear_cards.nth(0).locator("h4").inner_text() and
+                       "Battle Pass" in gear_cards.nth(1).locator("h4").inner_text() and
+                       "Balanced" in gear_cards.nth(1).inner_text() and
+                       "Max. DMG" in gear_cards.nth(2).inner_text() and
+                       page.locator('#build-finder [data-build-button]').first.get_attribute("data-build-button")=="signature",
+                       label+": "+lang+" Kay Signature gear first, BP focus labels retained")
             else:
                 verify("Lunar Calling" in page.locator("#waffen").inner_text() and
                        "Complexed Industry" in page.locator("#waffen").inner_text() and

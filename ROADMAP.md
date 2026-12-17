@@ -1,7 +1,7 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.111 (Kay: BiS-Waffe zuerst, Battle Pass besonders empfohlen)**. [PR #123](https://github.com/Ag0n1st/ag0n1st.github.io/pull/123) gemergt; CI #50118228488 und [Pages-Deploy #50118873755](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50118873755) erfolgreich.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.112 (Kay: Signature-Gear zuerst; Mimino-Datenimport)**. PR #123 live; Kay-Korrektur in Prüfung, Mimino-Import separat vorgesehen.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.111:** Kay-Waffenreihenfolge korrigiert und live; offenen Quellenkonflikt Gear 1237 sowie Star of Tomorrow und Mimino-Profildaten separat verifizieren. Fabrik aktiv. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.112:** Kay-Ausrüstungsreihenfolge abschließen; Mimino inklusive Star of Tomorrow offiziell importieren, noch keinen Guide veröffentlichen. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3714,3 +3714,7 @@ Vier Endgame-Setups behalten 3er-Grenzgebiet; Allrounder und Schadensfokus zeige
 Nutzerkorrektur: Die Hauptempfehlung Raid Comet rechtfertigt keine eigenmächtige Umsortierung der Waffen. Ursprüngliche Reihenfolge Sweet Deal (Best in Slot), Raid Comet (Battle Pass), Blessing of Lustrous Carmine, Chimeric Justice wiederhergestellt. Nur Raid Comet erhält optionalen, datengetriebenen Zusatz-Chip „Besonders empfohlen“ / „Especially recommended“ im bestehenden dezenten Cyan-Stil; kein neues Layout und keine weiteren Operatoren markiert. Bestehende fünf Ausrüstungs-Builds, deren Reihenfolge, Datafield-Vergleiche und übrige Waffen unverändert. DE/EN, Schema, Model, Waffenkomponente, Unit-/Browser-Regressionsprüfungen. Keine neuen Assets. CI, beide Budgets, Merge und Pages-Deploy noch zu bestätigen.
 
 **Abschluss §18.111:** CI #50118228488 erfolgreich, 307/307 Tests; spezifische Waffenreihenfolge und exklusiver Raid-Comet-Chip in DE/EN bei 1440/390 px bestätigt. Endfield 48.147.969 / 100.000.000 Byte, dist 51.096.618 / 1.000.000.000 Byte. PR #123 per Squash in main gemergt (`1678a9f294256965d39ef87782997f03ed35e61c`); Pages-Deploy #50118873755 mit erfolgreichen Build- und Deploy-Jobs bestätigt. Keine neuen Assets oder offenen Fehler aus dieser Korrektur.
+
+### 18.112 Kay: Signature-Gear zuerst; Mimino-Datenimport (17.12.2026)
+
+Nutzerkorrektur: Signature-Ausrüstungssetup zuerst, danach Battle Pass Allrounder (Balanced), Schadensfokus (Max. DMG), Heilungsfokus und Übergangssetup. Alle IDs, Texte, Meta-Tags, persönliche Hauptempfehlung/featuredBuildId frontiers-energy und Waffenreihenfolge unverändert. DE/EN, Regressionstests und Browser-QA. Mimino (Release 16.12.2026) und kostenlose Waffe Star of Tomorrow offiziell in die gemeinsame Datenbank aufnehmen, ausdrücklich noch keinen redaktionellen Guide anlegen; Team-/Ausrüstungsempfehlungen folgen vom Nutzer. Getrennte Branches zur unabhängigen Veröffentlichung von Kay. CI/Deploy noch offen.
