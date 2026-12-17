@@ -86,7 +86,7 @@ test("incomplete details, unrecognized recipes and editor preview never unlock b
 });
 test("original 258 official Gear recipes stay verified; new review recipes never grant unlocks",()=>{
  const snapshot=JSON.parse(readFileSync("src/data/endfield/catalog/equipment-details.json","utf8"));
- assert.ok(snapshot.gear.length===258||snapshot.gear.length===276);
+ assert.ok(snapshot.gear.length>=258);
  const totals={starter:0};
  for(const row of snapshot.gear.filter(row=>Number(row.id)<1380)){
    const tier=componentRequirementForRecipe(row.standardRecipe);

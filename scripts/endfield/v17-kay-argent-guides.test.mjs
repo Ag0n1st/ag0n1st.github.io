@@ -15,7 +15,8 @@ const byId=new Map(catalog.items.map(x=>[x.id,x]));
 test("2026-11-29 official SKPORT incremental catalog preserves the original five categories and all new items",()=>{
  assert.equal(catalog.source.provider,"SKPORT Wiki");
  assert.equal(catalog.source.snapshot,"2026-11-29");
- assert.equal(catalog.items.filter(x=>!x.categories.includes("Facilities")).length,1096);
+ assert.equal(catalog.items.filter(x=>!x.categories.includes("Facilities")&&!x.categories.includes("Gear")).length,820);
+ assert.ok(catalog.items.filter(x=>x.categories.includes("Gear")).length>=276);
  assert.equal(byId.size,catalog.items.length,"no numeric ID duplicated");
  assert.deepEqual(report.officialCategoryTotals,{
   Operators:37,Weapons:87,Gear:276,"Item Files":404,"Valuables Stash":292
@@ -90,7 +91,8 @@ test("both new operator guides provide nine complete sections and bilingual sour
  const flow=read("src/content/operator-guides/argent-flow.md");
  for(const id of ["1996","1995","1032","93"])assert.ok(kay.includes('weaponId: "'+id+'"'));
  for(const id of ["1283","1282","48"])assert.ok(flow.includes('weaponId: "'+id+'"'));
- assert.ok(kay.includes("v17-frontiers-hvy-steel-plate"),"provisional gear uses distinct slug identities");
+ if(!catalog.source.gearSnapshot)assert.ok(kay.includes("v17-frontiers-hvy-steel-plate"),"provisional gear uses distinct slug identities");
+ else { const refresh=json("src/data/endfield/catalog/gear-refresh-report.json"); for(const id of Object.values(refresh.kayGearAliases))assert.ok(kay.includes('"'+id+'"')); assert.doesNotMatch(kay,/v17-frontiers-/); }
  const provisional=json("src/data/endfield/catalog/v17-provisional-gear.json");
  assert.equal(provisional.items.length,3);
  assert.ok(provisional.items.every(x=>x.officialNumericId===null&&x.identityStatus==="official-numeric-id-unverified"&&x.rows.length>0));

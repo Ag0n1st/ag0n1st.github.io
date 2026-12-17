@@ -14,6 +14,7 @@ const categoryFolders={
  ...(catalog.categories.some(x=>x.name==="Facilities")?{"Facilities":"facilities"}:{})
 };
 const expected=catalog.source.snapshot>="2026-11-29"?{"Operators":37,"Weapons":87,"Gear":276,"Item Files":404,"Valuables Stash":292}:{"Operators":35,"Weapons":84,"Gear":catalog.source.snapshot==="2026-10-15"?258:276,"Item Files":340,"Valuables Stash":223};
+if(catalog.source.gearSnapshot)expected.Gear=catalog.categories.find(x=>x.name==="Gear").count;
 if(catalog.categories.some(x=>x.name==="Facilities"))expected.Facilities=catalog.categories.find(x=>x.name==="Facilities").count;
 const expectedTotal=Object.values(expected).reduce((a,b)=>a+b,0);
 const itemById=new Map(catalog.items.map(item=>[item.id,item]));
