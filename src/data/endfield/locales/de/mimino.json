@@ -1,0 +1,198 @@
+{
+  "operator": "mimino",
+  "locale": "de",
+  "sourceLanguage": "en",
+  "sourceSnapshot": "2026-12-17",
+  "status": "redaktionelle-uebersetzung",
+  "terminologyNote": "Deutsche Beschreibungen und Metrikbezeichnungen sind redaktionelle Übersetzungen der englischen SKPORT-Daten. Die englischen Fertigkeits-, Talent- und Potenzialnamen bleiben bis zur Bestätigung der deutschen Ingame-Namen erhalten.",
+  "operatorTerms": {
+    "Strength": "Stärke",
+    "Will": "Wille",
+    "Agility": "Beweglichkeit",
+    "Intellect": "Intellekt",
+    "Amp": "Verstärkung",
+    "Physical Susceptibility": "Physische Empfänglichkeit",
+    "Protect": "Schutz",
+    "Lift": "Hochwerfen"
+  },
+  "skills": {
+    "basic": {
+      "name": "CQB Tactics",
+      "description": "BASISANGRIFF:\nBis zu fünf Treffersequenzen verursachen physischen Schaden. Der Abschlussangriff fügt beim gesteuerten Operator zusätzlich 16 Taumel hinzu.\n\nSTURZANGRIFF:\nEin Basisangriff in der Luft verursacht physischen Flächenschaden.\n\nWUCHTSCHLAG:\nEin Basisangriff in der Nähe eines taumelnden Gegners verursacht hohen physischen Schaden und stellt FP wieder her."
+    },
+    "battle": {
+      "name": "Counter-Assault Tactic",
+      "description": "Erster Einsatz: Mimino wirft für 100 FP einen tragbaren Verteidiger, der vorübergehend am Ziel haftet. Sie erhält 50 FP zurück; die Kampffertigkeit wechselt zum zweiten Einsatz.\n\nWird die Kombofertigkeit auf einem markierten Ziel ausgelöst, verstärkt und detoniert sie den Verteidiger nach 1,5 s. Er erzeugt eine bewaffnete DEF-Zone, verursacht physischen Flächenschaden und fügt eine Anfälligkeitskumulierung hinzu.\n\nZweiter Einsatz: Für 50 FP detoniert Mimino den Verteidiger manuell, erzeugt eine temporäre DEF-Zone und fügt physischen Schaden sowie eine Anfälligkeitskumulierung im kleineren Wirkungsbereich hinzu. Beim Betreten beider Zonen erhalten Operatoren Schutz und physische Verstärkung. Verfehlt der Verteidiger einen Gegner, detoniert er frühzeitig und erzeugt die kleine Zone."
+    },
+    "combo": {
+      "name": "Concentrating Fusillade",
+      "description": "Auslöser: Hochwerfen, Niederschlagen, Erstarrung oder Bewegungsunfähigkeit bei einem Gegner, an dem der Verteidiger haftet. Mimino beschießt das Ziel mit ihren Rotationsgeschützen, verursacht physischen Schaden und löst die verstärkte Detonation aus."
+    },
+    "ultimate": {
+      "name": "Direct LoS Firing",
+      "description": "Mimino stürmt vorwärts, erzwingt Hochwerfen und fügt den getroffenen Gegnern vorübergehend physische Empfänglichkeit zu. Anschließend verursacht sie mit ihren Rotationsgeschützen physischen Schaden. Ihr Wille erhöht die Stärke der Empfänglichkeit."
+    }
+  },
+  "metricLabels": {
+    "BATK SEQ 1 Multiplier": "Basisangriff – Treffer 1",
+    "BATK SEQ 2 Multiplier": "Basisangriff – Treffer 2",
+    "BATK SEQ 3 Multiplier": "Basisangriff – Treffer 3",
+    "BATK SEQ 4 Multiplier": "Basisangriff – Treffer 4",
+    "BATK SEQ 5 Multiplier": "Basisangriff – Treffer 5",
+    "Finisher ATK Multiplier": "Wuchtschlag-Multiplikator",
+    "Dive ATK Multiplier": "Sturzangriff-Multiplikator",
+    "SP Cost": "FP-Kosten",
+    "Portable Defender DMG Multiplier": "Verteidiger – Schadensmultiplikator",
+    "Portable Defender Stagger": "Verteidiger – Taumel",
+    "Base Protection": "Grundwert Schutz",
+    "Base Physical Amp": "Grundwert physische Verstärkung",
+    "Enhanced Portable Defender DMG Multiplier": "Verstärkte Detonation – Schaden",
+    "Enhanced Portable Defender Protection": "Verstärkte DEF-Zone – Schutz",
+    "Enhanced Portable Defender Physical Amp": "Verstärkte DEF-Zone – physische Verstärkung",
+    "TEMP DEF-Zone Duration (s)": "Temporäre DEF-Zone (s)",
+    "Armed DEF-Zone Duration (s)": "Bewaffnete DEF-Zone (s)",
+    "Cooldown": "Abklingzeit",
+    "DMG Multiplier": "Schadensmultiplikator",
+    "Stagger": "Taumel",
+    "Ultimate Energy Gain": "Ultimate-Energiegewinn",
+    "Ultimate Energy Cost": "Ultimate-Energiekosten",
+    "Base Physical Susceptibility": "Grundwert physische Empfänglichkeit",
+    "Duration (s)": "Dauer (s)",
+    "Susceptibility Increase per Will": "Empfänglichkeit pro Wille",
+    "Max Susceptibility from Will": "Max. Empfänglichkeit durch Wille",
+    "Strength (Main)": "Stärke (Haupt)",
+    "Will (Secondary)": "Wille (Sekundär)",
+    "Agility": "Beweglichkeit",
+    "Intellect": "Intellekt",
+    "Base ATK": "Basis-ANG",
+    "Base HP": "Basis-LP"
+  },
+  "potentials": {
+    "1": {
+      "name": "Armament Prep",
+      "effect": "Ausdauerregeneration durch Pre-Ops Mobilization zusätzlich +5 %."
+    },
+    "2": {
+      "name": "Military Training",
+      "effect": "Stärke +15 und verursachter physischer Schaden +8 %."
+    },
+    "3": {
+      "name": "Parametric Correction",
+      "effect": "Kombofertigkeit: Abklingzeit −2 s. Schadensmultiplikator der verstärkten Detonation und Schutz der bewaffneten DEF-Zone ×1,25."
+    },
+    "4": {
+      "name": "Artillery Scheduling",
+      "effect": "Energiekosten der Ultimate −10 %."
+    },
+    "5": {
+      "name": "Continuous Suppression",
+      "effect": "Schadensmultiplikator und physische Empfänglichkeit der Ultimate ×1,1."
+    }
+  },
+  "talents": {
+    "forged": {
+      "name": "Forged",
+      "levelEffects": [
+        "Stärke des Operators +10.",
+        "Stärke des Operators +15.",
+        "Stärke des Operators +15.",
+        "Stärke des Operators +20."
+      ]
+    },
+    "pre-ops-mobilization": {
+      "name": "Pre-Ops Mobilization",
+      "levelEffects": [
+        "Beim Betreten der temporären oder bewaffneten DEF-Zone erhält der gesteuerte Operator zusätzlich 10 % Ausdauerregeneration.",
+        "Beim Betreten der temporären oder bewaffneten DEF-Zone erhält der gesteuerte Operator zusätzlich 25 % Ausdauerregeneration."
+      ]
+    },
+    "expertise-honing": {
+      "name": "Expertise Honing",
+      "levelEffects": [
+        "Beide DEF-Zonen gewähren zusätzlich 5 % Schutz. Beim Verlassen wirken die Zoneneffekte noch 0,5 s nach.",
+        "Beide DEF-Zonen gewähren zusätzlich 8 % Schutz. Beim Verlassen wirken die Zoneneffekte noch 1 s nach."
+      ]
+    },
+    "glorious-is-the-laborer": {
+      "name": "Glorious is the Laborer",
+      "levelEffects": [
+        "Bei Zuweisung zur Wachstumskammer sinkt der Stimmungsverlust aller dort eingesetzten Operatoren um 10 %.",
+        "Bei Zuweisung zur Wachstumskammer sinkt der Stimmungsverlust aller dort eingesetzten Operatoren um 14 %."
+      ]
+    },
+    "victory-through-unity": {
+      "name": "Victory Through Unity",
+      "levelEffects": [
+        "Bei Zuweisung zum Kontrollzentrum steigt die Stimmungsregeneration aller Operatoren um 12 %.",
+        "Bei Zuweisung zum Kontrollzentrum steigt die Stimmungsregeneration aller Operatoren um 16 %."
+      ]
+    }
+  },
+  "requirementLabels": {
+    "20% trust with the Operator": "20 % Vertrauen mit dem Operator",
+    "Promote to E1 to unlock": "Beförderung E1 erforderlich",
+    "50% trust with the Operator": "50 % Vertrauen mit dem Operator",
+    "Promote to E2 to unlock": "Beförderung E2 erforderlich",
+    "100% trust with the Operator": "100 % Vertrauen mit dem Operator",
+    "Promote to E3 to unlock": "Beförderung E3 erforderlich",
+    "Promote to E4 to unlock": "Beförderung E4 erforderlich",
+    "Operator Lv.20": "Operator Stufe 20",
+    "Operator Lv.40": "Operator Stufe 40",
+    "Operator Lv.60": "Operator Stufe 60",
+    "Operator Lv.80": "Operator Stufe 80"
+  },
+  "promotions": {
+    "Promotion I": {
+      "name": "Beförderung I",
+      "effect": "Erhöht das maximale Operatorlevel auf 40."
+    },
+    "Outfitting I": {
+      "name": "Ausrüstungsfreigabe I",
+      "effect": "Schaltet blaue Ausrüstung frei."
+    },
+    "Promotion II": {
+      "name": "Beförderung II",
+      "effect": "Erhöht das maximale Operatorlevel auf 60."
+    },
+    "Outfitting II": {
+      "name": "Ausrüstungsfreigabe II",
+      "effect": "Schaltet violette Ausrüstung frei."
+    },
+    "Promotion III": {
+      "name": "Beförderung III",
+      "effect": "Erhöht das maximale Operatorlevel auf 80."
+    },
+    "Outfitting III": {
+      "name": "Ausrüstungsfreigabe III",
+      "effect": "Schaltet goldene Ausrüstung frei."
+    },
+    "Promotion IV": {
+      "name": "Beförderung IV",
+      "effect": "Erhöht das maximale Operatorlevel auf 90."
+    }
+  },
+  "materials": {
+    "100": "Elementary Combat Record",
+    "101": "Intermediate Combat Record",
+    "102": "Advanced Combat Record",
+    "104": "Quadrant Fitting Fluid",
+    "105": "Elementary Cognitive Carrier",
+    "106": "Advanced Cognitive Carrier",
+    "107": "Protodisk",
+    "108": "Protoset",
+    "109": "Protoprism",
+    "110": "Protohedron",
+    "112": "Tachyon Screening Lattice",
+    "114": "Mark of Perseverance",
+    "128": "Pink Bolete",
+    "133": "Red Bolete",
+    "137": "Ruby Bolete",
+    "141": "Kalkodendra",
+    "146": "Vitrodendra",
+    "147": "Chrysodendra",
+    "642": "T-Creds",
+    "1048": "Talos Cap",
+    "1049": "Crimson Spearleaf",
+    "1289": "Warp Plasma-Coated Slide"
+  }
+}

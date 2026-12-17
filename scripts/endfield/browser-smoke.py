@@ -737,7 +737,7 @@ def smoke_i18n(page, base_url, width):
         verify(cards.count()==3,label+": "+locale+" homepage contains three newest guides")
         hrefs=cards.locator("a.guide-teaser-link").evaluate_all("(els)=>els.map(el=>new URL(el.href).pathname)")
         expected=([prefix+"/endfield/operatoren/" if locale=="de" else prefix+"/endfield/operators/"])
-        expected=[expected[0]+slug+"/" for slug in (["kay","minghe","si"] if locale=="de" else ["kay","argent-flow","si"])]
+        expected=[expected[0]+slug+"/" for slug in (["mimino","kay","minghe"] if locale=="de" else ["mimino","kay","argent-flow"])]
         verify(hrefs==expected,label+": "+locale+" latest guides in order with direct localized links")
         verify(cards.locator(".guide-teaser-category").count()==3,
                label+": every latest guide has right-side category tile")
@@ -749,7 +749,7 @@ def smoke_i18n(page, base_url, width):
                label+": category uses Character naming in "+locale)
         page.goto(base_url+("/en/endfield/operators/" if locale=="en" else "/endfield/operatoren/"))
         elements=page.locator(".op-grid .op-element-chip")
-        verify(elements.count()>=3 and elements.first.get_attribute("data-element") in ("cryo","electric","nature"),
+        verify(elements.count()>=3 and elements.first.get_attribute("data-element") in ("cryo","electric","nature","physical"),
                label+": "+locale+" operator index elements have source-keyed colored chips")
         verify("rgb" in elements.first.evaluate("(el)=>getComputedStyle(el).color"),
                label+": "+locale+" element colors are applied through the shared stylesheet")
@@ -757,14 +757,14 @@ def smoke_i18n(page, base_url, width):
         guide_cards=page.locator(".endfield-guide-teasers .guide-teaser-card")
         verify(guide_cards.count()==3,label+": "+locale+" Endfield overview lists three guides")
         verify(guide_cards.locator("a").first.get_attribute("href")==expected[0],
-               label+": "+locale+" Endfield overview newest Kay card opens same-locale guide")
+               label+": "+locale+" Endfield overview newest Mimino card opens same-locale guide")
         page.goto(base_url+expected[0])
         verify(page.locator("#ausruestung h2").first.inner_text()==
                ("Ausrüstung" if locale=="de" else "Gear"),
                label+": "+locale+" equipment/gear title matches terminology")
         verify("SKPORT-Item-IDs" not in page.locator("#ausruestung").inner_text(),
-               label+": "+locale+" Si gear contains no internal numeric item ID caveats")
-        check_overflow(page,label+" "+locale+" Si after guide feed changes")
+               label+": "+locale+" Mimino gear contains no internal numeric item ID caveats")
+        check_overflow(page,label+" "+locale+" Mimino after guide feed changes")
     page.goto(base_url+"/en/endfield/tierlist/")
     verify(page.locator("html").get_attribute("lang")=="en" and
            "Community Tier List" in page.locator("main").inner_text() and
@@ -923,11 +923,24 @@ def smoke_i18n(page, base_url, width):
         }""")
         verify(colors.get("electric",colors.get("electro"))=="rgb(255, 233, 133)" and heat_color=="rgb(255, 154, 159)",
                label+": "+lang+" Electro yellow and Heat red before hover")
-        verify(page.locator(".op-grid .op-card").count()==5 and
-               page.locator(".op-grid .op-card").nth(0).locator("h2").inner_text()=="Kay" and
-               page.locator(".op-grid .op-card").nth(1).locator("h2").inner_text()==("Silberfluss" if lang=="de" else "Argent Flow") and
-               page.locator(".op-grid .op-card").nth(1).get_attribute("href")==prefix+("/endfield/operatoren/minghe/" if lang=="de" else "/endfield/operators/argent-flow/"),
-               label+": "+lang+" newest Kay and Argent Flow guides have correct release order and localized slug")
+        verify(page.locator(".op-grid .op-card").count()==6 and
+               page.locator(".op-grid .op-card").nth(0).locator("h2").inner_text()=="Mimino" and
+               page.locator(".op-grid .op-card").nth(0).locator(".op-chip.is-five-star").inner_text()=="5★" and
+               page.locator(".op-grid .op-card").nth(1).locator("h2").inner_text()=="Kay" and
+               page.locator(".op-grid .op-card").nth(2).locator("h2").inner_text()==("Silberfluss" if lang=="de" else "Argent Flow") and
+               page.locator(".op-grid .op-card").nth(2).get_attribute("href")==prefix+("/endfield/operatoren/minghe/" if lang=="de" else "/endfield/operators/argent-flow/"),
+               label+": "+lang+" newest Mimino, Kay and Argent Flow guides have correct release order and localized slug")
+        page.goto(base_url+prefix+("/endfield/operatoren/mimino/" if lang=="de" else "/endfield/operators/mimino/"))
+        verify(page.locator("#uebersicht .op-chip.is-five-star").inner_text()=="5★" and
+               page.locator("#teams [data-team-tag='f2p']").count()==2 and
+               page.locator("#teams [data-team-tag='experimental']").count()==3 and
+               page.locator("#ausruestung .op-meta-build-card").count()==1 and
+               page.locator("#waffen .op-two").first.locator('[data-endfield-item-id="1997"]').count()==1,
+               label+": "+lang+" Mimino 5-star, F2P tags, seven teams and approved build")
+        verify(page.locator("#uebersicht .op-profile-art img").get_attribute("src")=="/images/endfield/operators/mimino/banner.webp" and
+               [x.locator("span").last.inner_text() for x in page.locator("#uebersicht .op-rating-header").all()]==["5 / 5","3 / 5","3 / 5"],
+               label+": "+lang+" Mimino verified banner and 5/3/3 rating")
+        check_overflow(page,label+" "+lang+" Mimino complete guide")
         for slug,name in [("kay","Kay"),("minghe" if lang=="de" else "argent-flow","Silberfluss" if lang=="de" else "Argent Flow")]:
             url=prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/")+slug+"/"
             response=page.goto(base_url+url)

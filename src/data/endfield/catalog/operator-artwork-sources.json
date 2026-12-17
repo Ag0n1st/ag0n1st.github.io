@@ -393,6 +393,24 @@
       "userUploadSha256": "d99661a2350a3b7101cb9f02cd9daefaf64da315db7da05b5c88b11b99bdb750",
       "perceptualDistance": 0,
       "note": "Public copy visually matched against supplied reference; not a byte-identical upload."
+    },
+    {
+      "operator": "Mimino",
+      "slug": "mimino",
+      "variant": "wiki-infobox-header",
+      "path": "/images/endfield/operators/mimino/banner.webp",
+      "source": "https://endfield.wiki.gg/wiki/Special:Redirect/file/Mimino_Banner.png",
+      "status": "cached",
+      "size": [
+        900,
+        352
+      ],
+      "sourceSize": [
+        900,
+        352
+      ],
+      "bytes": 95718,
+      "sha256": "827ce9f4efee0992f8ae1b3ef60e1208995abcb2820f7e075b487bb1e1c0482f"
     }
   ]
 }

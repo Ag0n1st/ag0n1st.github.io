@@ -70,8 +70,8 @@ test("full official Argent Flow, Kay and Mimino combat data is cached",()=>{
  assert.equal(mimino.race,"Feline");
  assert.equal(mimino.sourceQuality,"skport-import");
  assert.ok(existsSync("src/data/endfield/operators/mimino.json"));
- assert.ok(!existsSync("src/content/operator-guides/mimino.md"),"No editorial Mimino guide until explicitly approved");
- assert.equal(en.mimino,undefined);
+ assert.ok(existsSync("src/content/operator-guides/mimino.md"),"Published after editorial approval");
+ assert.ok(en.mimino);
 });
 
 test("both new operator guides provide nine complete sections and bilingual source-backed editing",()=>{
@@ -190,4 +190,36 @@ test("Mimino's official source capture includes all 12 skill ranks and the compl
  assert.ok(existsSync("public"+weapon.iconPath));
  assert.equal(equipment.coverage.weaponCount,87);
  assert.equal(equipment.coverage.verified,378);
+});
+
+test("Mimino guide preserves approved priorities, 5-star build and seven teams",()=>{
+ const g=en.mimino;
+ assert.deepEqual(g.skills.priority.order,["combo","battle","ultimate","basic"]);
+ assert.deepEqual(g.skills.priority.comparisons,[">","=",">"]);
+ assert.equal(g.skills.priority.targetLevels.basic,"1");
+ assert.deepEqual(g.overview.ratings,{difficulty:1,flexibility:3,accessibility:3});
+ assert.equal(g.overview.accessibilityOverride,true);
+ assert.deepEqual(g.equipment.builds[0].items,["1134","2051","1136","1136"]);
+ assert.equal(g.weapons.recommendations[0].weaponId,"1997");
+ assert.equal(g.teams.meta.length,4);assert.equal(g.teams.more.length,3);
+ assert.deepEqual(g.teams.meta.filter(x=>x.tags.includes("f2p")).map(x=>x.id),["endmin-pog","endmin-lifeng"]);
+ assert.ok(g.teams.more.every(x=>x.tags.includes("experimental")));
+ const de=read("src/content/operator-guides/mimino.md");
+ assert.match(de,/status: published/);assert.match(de,/releaseDate: 2026-12-16/);
+ assert.ok(de.includes("600 Wille")&&de.includes("24,2 %"));
+ for(const row of [...g.teams.meta,...g.teams.more]) for(const slug of row.members) assert.ok(roster.operators.some(x=>x.id===slug),slug);
+});
+
+test("Mimino has official portrait, square icon and horizontal banner",()=>{
+ const row=roster.operators.find(x=>x.id==='mimino');
+ const manifest=official.items.find(x=>x.slug==='mimino');
+ for(const field of ['icon','portrait','banner','cover','splash']) assert.ok(existsSync('public'+row.assets[field]),field);
+ for(const key of ['official-icon','official-portrait','skport-illustration']) assert.ok(manifest.assets[key]);
+});
+
+test("Mimino has German skill text and preserved English source metrics",()=>{
+ const loc=json('src/data/endfield/locales/de/mimino.json');
+ assert.equal(loc.sourceSnapshot,'2026-12-17');
+ assert.deepEqual(Object.keys(loc.skills),['basic','battle','combo','ultimate']);
+ assert.ok(Object.values(loc.skills).every(x=>x.description.length>100));
 });

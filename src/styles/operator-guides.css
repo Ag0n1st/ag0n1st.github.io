@@ -16,6 +16,7 @@
 .op-chip-row{display:flex;gap:6px;flex-wrap:wrap}
 .op-chip{display:inline-flex;align-items:center;min-height:24px;border:1px solid #3a3643;border-radius:999px;padding:4px 9px;background:#211e27;color:#dbd5df;font-size:10px;line-height:1.25}
 .op-chip.is-accent{color:var(--cyan);border-color:rgba(101,232,242,.3);background:rgba(101,232,242,.07)}
+.op-chip.is-five-star{color:#f7d69a;border-color:rgba(231,184,110,.36);background:rgba(231,184,110,.085)}
 .op-chip.is-pink{color:var(--pink);border-color:rgba(240,91,212,.33);background:rgba(240,91,212,.08)}
 .op-breadcrumb{display:flex;gap:9px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:0 0 23px}
 .op-breadcrumb a:hover{color:var(--cyan)}
@@ -326,7 +327,7 @@
 .op-partners-note{font-size:10px!important;color:var(--muted);line-height:1.6;margin:12px 0 0!important}
 .op-meta-team-heading{gap:10px}
 .op-meta-team-heading h3{min-width:0;flex:1;overflow-wrap:anywhere}
-.op-meta-team-labels{display:inline-flex;justify-content:flex-end;align-items:center;flex:0 0 auto;gap:6px;margin-left:auto}
+.op-meta-team-labels{display:inline-flex;justify-content:flex-end;align-items:center;flex:0 1 auto;flex-wrap:wrap;min-width:0;gap:6px;margin-left:auto}
 @media(max-width:680px){.op-partners-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.op-meta-team-labels{gap:4px}}
 
 /* Overview: avoid stretching the video card to match the taller profile.

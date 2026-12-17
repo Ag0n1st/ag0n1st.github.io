@@ -7,6 +7,7 @@ const { model } = Astro.props;
 const translateUi=(value:string)=>guideText(model.lang,value);
 const { guide, roleLabels, metaTeams, extraTeams, teamRoles, displayTeamMember, teamMemberCard } = model;
 import { guideText } from "../../../lib/i18n/guideUi";
+const tagLabels = {f2p:"F2P",casual:"Casual","damage-focus":model.lang==="en"?"Damage focus":"Schadensfokus",experimental:model.lang==="en"?"Experimental":"Experimentell"};
 ---
 <section class="op-section" id="teams">
         <h2>{translateUi("Teams")}</h2>
@@ -19,7 +20,7 @@ import { guideText } from "../../../lib/i18n/guideUi";
           <h3>{translateUi("Empfohlene Meta-Teams")}</h3>
 
           {metaTeams.length ? <div class="op-two">{metaTeams.map(team=><article class:list={{"op-cardlet":true,"op-si-main-team":guide.operator==="si"&&team.role==="main-dps"}}>
-            <div class="op-subtitle op-meta-team-heading"><h3 style="margin:0">{team.title}</h3><div class="op-meta-team-labels"><span class="op-chip is-accent">Meta</span><span class="op-chip">{roleLabels[team.role]}</span></div></div>
+            <div class="op-subtitle op-meta-team-heading"><h3 style="margin:0">{team.title}</h3><div class="op-meta-team-labels"><span class="op-chip is-accent">Meta</span><span class="op-chip">{roleLabels[team.role]}</span>{team.tags?.map(tag=><span class:list={{"op-chip":true,"is-accent":tag==="f2p","is-pink":tag==="damage-focus"}} data-team-tag={tag}>{tagLabels[tag]}</span>)}</div></div>
             <div class="op-team-operators">{team.members.map(member=>{
               const art=teamMemberCard(member);
               return <div class="op-team-slot"><span class="op-team-art">{art.image ? <img src={art.image} loading="lazy" decoding="async" alt="" /> : <span aria-hidden="true">{art.initials}</span>}</span><span class="op-team-name">{displayTeamMember(member)}</span></div>;
@@ -38,7 +39,7 @@ import { guideText } from "../../../lib/i18n/guideUi";
               {teamRoles.map(role=><button type="button" class="op-pill-button" data-team-filter={role} aria-pressed="false">{roleLabels[role]}</button>)}
             </div>}
             <div class="op-team-scroll" style="margin-top:12px">{extraTeams.map(team=><article class="op-cardlet op-compact-team" data-team-role={team.role}>
-              <div class="op-subtitle"><strong style="font-size:13px">{team.title}</strong><span class="op-chip">{roleLabels[team.role]}</span></div>
+              <div class="op-subtitle"><strong style="font-size:13px">{team.title}</strong><div class="op-chip-row"><span class="op-chip">{roleLabels[team.role]}</span>{team.tags?.map(tag=><span class="op-chip" data-team-tag={tag}>{tagLabels[tag]}</span>)}</div></div>
               <div class="op-team-operators">{team.members.map(member=>{
               const art=teamMemberCard(member);
               return <div class="op-team-slot"><span class="op-team-art">{art.image ? <img src={art.image} loading="lazy" decoding="async" alt="" /> : <span aria-hidden="true">{art.initials}</span>}</span><span class="op-team-name">{displayTeamMember(member)}</span></div>;

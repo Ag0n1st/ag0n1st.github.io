@@ -49,8 +49,8 @@ test("important at-a-glance content remains outside secondary disclosures",()=>{
   assert.match(sections.potentials,/data-potential-button=\{n\}/);
 });
 
-test("meta team labels are separate pills and only Meta is accented",()=>{
-  assert.match(sections.teams,/<div class="op-meta-team-labels"><span class="op-chip is-accent">Meta<\/span><span class="op-chip">\{roleLabels\[team\.role\]\}<\/span><\/div>/);
+test("meta team labels preserve the neutral role and allow optional team tags",()=>{
+  assert.match(sections.teams,/<div class="op-meta-team-labels"><span class="op-chip is-accent">Meta<\/span><span class="op-chip">\{roleLabels\[team\.role\]\}<\/span>\{team\.tags\?\.map/);
   assert.doesNotMatch(sections.teams,/Meta · \{roleLabels/);
   assert.match(sections.teams,/data-team-role=\{team\.role\}/);
   assert.match(sections.teams,/data-team-filter="all"/);

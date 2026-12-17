@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceType": "official-GRYPHLINE-public-assets",
   "verifiedAt": "2026-11-29",
-  "notes": "The official card image and detail icon are different assets; Endministrator has two separately keyed variants. Argent Flow and Kay full public SKPORT item/info and six bounded local WebP assets added 29 November 2026; upcoming Mimino remains catalogue-only.",
+  "notes": "The official card image and detail icon are different assets; Endministrator has two separately keyed variants. Argent Flow and Kay full public SKPORT item/info and six bounded local WebP assets added 29 November 2026; Mimino full SKPORT data added 17 December 2026; official square icon and vertical portrait cached from GRYPHLINE.",
   "items": [
     {
       "operator": "Si",
@@ -2647,7 +2647,7 @@
     {
       "operator": "Mimino",
       "slug": "mimino",
-      "sourcePage": "https://wiki.skport.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1994",
+      "sourcePage": "https://endfield.gryphline.com/en-us/operator",
       "assets": {
         "skport-cover": {
           "path": "/images/endfield/operators/mimino/cover.webp",
@@ -2696,8 +2696,39 @@
           "sourceField": "skills.ultimate.iconUrl",
           "status": "cached",
           "bytes": 2046
+        },
+        "official-icon": {
+          "path": "/images/endfield/operators/mimino/official-icon.webp",
+          "source": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/mimino.d0c0155f.png",
+          "status": "cached",
+          "size": [
+            120,
+            120
+          ],
+          "sourceSize": [
+            120,
+            120
+          ],
+          "sha256": "47bce4667d0e10c0bfd7bd664d363f09a9820ccf84132bc68c863924ab0c0cf6",
+          "bytes": 9506
+        },
+        "official-portrait": {
+          "path": "/images/endfield/operators/mimino/official-portrait.webp",
+          "source": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/mimino.ccea0d7a.png",
+          "status": "cached",
+          "size": [
+            303,
+            386
+          ],
+          "sourceSize": [
+            303,
+            386
+          ],
+          "sha256": "79ca53f9b02acd75108e8892eb71b26655580563a5db609d1f09fdf3f3de5f64",
+          "bytes": 43348
         }
-      }
+      },
+      "siteKey": "mimino"
     }
   ]
 }

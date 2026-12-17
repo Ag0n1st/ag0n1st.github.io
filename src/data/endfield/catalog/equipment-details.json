@@ -51374,9 +51374,9 @@
                 {
                   "cells": [
                     "Assault: Total Support",
-                    "Secondary Attribute +5.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack.",
+                    "Secondary Attribute +5.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack.",
                     "1/4",
-                    "Secondary Attribute +14.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20s.\nThis effect cannot stack.",
+                    "Secondary Attribute +14.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20s.\nThis effect cannot stack.",
                     "9/9"
                   ],
                   "costs": []
@@ -51759,7 +51759,7 @@
                     "RANK 1",
                     "Strength +16",
                     "Ultimate Gain Efficiency +4.8%",
-                    "Secondary Attribute +5.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +5.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51768,7 +51768,7 @@
                     "RANK 2",
                     "Strength +28",
                     "Ultimate Gain Efficiency +8.6%",
-                    "Secondary Attribute +6.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +7.8% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +6.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +7.8% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51777,7 +51777,7 @@
                     "RANK 3",
                     "Strength +41",
                     "Ultimate Gain Efficiency +12.4%",
-                    "Secondary Attribute +7.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +9.1% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +7.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +9.1% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51786,7 +51786,7 @@
                     "RANK 4",
                     "Strength +54",
                     "Ultimate Gain Efficiency +16.2%",
-                    "Secondary Attribute +8.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +10.4% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +8.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +10.4% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51795,7 +51795,7 @@
                     "RANK 5",
                     "Strength +67",
                     "Ultimate Gain Efficiency +20.0%",
-                    "Secondary Attribute +9.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +11.7% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +9.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +11.7% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51804,7 +51804,7 @@
                     "RANK 6",
                     "Strength +80",
                     "Ultimate Gain Efficiency +23.8%",
-                    "Secondary Attribute +10.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +13.0% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +10.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +13.0% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51813,7 +51813,7 @@
                     "RANK 7",
                     "Strength +92",
                     "Ultimate Gain Efficiency +27.6%",
-                    "Secondary Attribute +11.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +14.3% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +11.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +14.3% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51822,7 +51822,7 @@
                     "RANK 8",
                     "Strength +105",
                     "Ultimate Gain Efficiency +31.4%",
-                    "Secondary Attribute +12.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +15.6% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +12.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +15.6% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51831,7 +51831,7 @@
                     "RANK 9",
                     "Strength +124",
                     "Ultimate Gain Efficiency +37.1%",
-                    "Secondary Attribute +14.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +14.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 }
@@ -51860,7 +51860,7 @@
                   "cells": [
                     "Potential 1",
                     "1/4",
-                    "Secondary Attribute +5.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +5.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51868,7 +51868,7 @@
                   "cells": [
                     "Potential 2",
                     "2/5",
-                    "Secondary Attribute +6.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +7.8% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +6.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +7.8% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51876,7 +51876,7 @@
                   "cells": [
                     "Potential 3",
                     "3/6",
-                    "Secondary Attribute +7.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +9.1% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +7.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +9.1% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51884,7 +51884,7 @@
                   "cells": [
                     "Potential 4",
                     "4/7",
-                    "Secondary Attribute +8.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +10.4% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +8.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +10.4% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51892,7 +51892,7 @@
                   "cells": [
                     "Potential 5",
                     "5/8",
-                    "Secondary Attribute +9.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +11.7% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +9.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +11.7% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 },
@@ -51900,7 +51900,7 @@
                   "cells": [
                     "Potential 6",
                     "6/9",
-                    "Secondary Attribute +10.0%.\nWhen the wielder applies  or  on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +13.0% for 20s.\nThis effect cannot stack."
+                    "Secondary Attribute +10.0%.\nWhen the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +13.0% for 20s.\nThis effect cannot stack."
                   ],
                   "costs": []
                 }
@@ -51911,7 +51911,12 @@
             "//Assault: Total Support"
           ]
         }
-      ]
+      ],
+      "textRestoration": {
+        "note": "Missing inline trigger tokens restored; numeric values unchanged.",
+        "source": "https://www.icy-veins.com/arknights-endfield/weapons/star-of-tomorrow",
+        "originalTrigger": "applies  or  on the enemy"
+      }
     }
   ],
   "gear": [

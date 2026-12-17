@@ -20,6 +20,7 @@ export const EN_PAGES=Object.freeze({
   "/endfield/endfieldle/":"/en/endfield/endfieldle/",
   "/endfield/countdown/":"/en/endfield/countdown/",
   "/endfield/operatoren/minghe/":"/en/endfield/operators/argent-flow/",
+  "/endfield/operatoren/mimino/":"/en/endfield/operators/mimino/",
   "/endfield/operatoren/kay/":"/en/endfield/operators/kay/",
   "/endfield/operatoren/si/":"/en/endfield/operators/si/",
   "/endfield/operatoren/typhoeus/":"/en/endfield/operators/typhoeus/",

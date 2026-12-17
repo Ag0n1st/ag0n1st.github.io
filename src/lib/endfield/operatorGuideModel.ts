@@ -182,12 +182,12 @@ const ratingValues={
     ? undefined : 6-guide.overview.ratings.difficulty,
   // When newly released Meta gear lacks verified recipes, allow an explicitly
   // documented provisional editorial score rather than hiding accessibility.
-  accessibility:metaAccessibility?.score ?? guide.overview.ratings.accessibility,
+  accessibility:guide.overview.accessibilityOverride ? guide.overview.ratings.accessibility : metaAccessibility?.score ?? guide.overview.ratings.accessibility,
 };
 const ratingRows = lang==="en"?[
   ["Beginner friendliness","beginnerFriendliness","How easy is the operator to play reliably? More bars mean easier."],
   ["Flexibility","flexibility","How easily does the operator fit into different teams?"],
-  ["Accessibility","accessibility",metaAccessibility
+  ["Accessibility","accessibility",guide.overview.accessibilityOverride && guide.overview.accessibilityNote ? guide.overview.accessibilityNote : metaAccessibility
     ? "Automatically determined from the earliest fully verified Meta build (level "+
       metaAccessibility.requiredLevel+" / "+metaAccessibility.phase+"). Check blueprint ownership separately."
     : guide.overview.accessibilityNote
@@ -199,7 +199,7 @@ const ratingRows = lang==="en"?[
 
   ["Einsteigerfreundlichkeit","beginnerFriendliness","Wie einfach lässt sich der Operator sicher spielen? Mehr Balken = leichter."],
   ["Flexibilität","flexibility","Wie leicht lässt sich der Operator in Teams einbauen?"],
-  ["Zugänglichkeit","accessibility",metaAccessibility
+  ["Zugänglichkeit","accessibility",guide.overview.accessibilityOverride && guide.overview.accessibilityNote ? guide.overview.accessibilityNote : metaAccessibility
     ? "Automatisch: frühester vollständig geprüfter Meta-Build ("+
       "Lv. "+metaAccessibility.requiredLevel+" / "+
       metaAccessibility.phase+"). Blaupausenbesitz separat prüfen."
