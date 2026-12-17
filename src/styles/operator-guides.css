@@ -327,7 +327,7 @@
 .op-partners-note{font-size:10px!important;color:var(--muted);line-height:1.6;margin:12px 0 0!important}
 .op-meta-team-heading{gap:10px}
 .op-meta-team-heading h3{min-width:0;flex:1;overflow-wrap:anywhere}
-.op-meta-team-labels{display:inline-flex;justify-content:flex-end;align-items:center;flex:0 0 auto;gap:6px;margin-left:auto}
+.op-meta-team-labels{display:inline-flex;justify-content:flex-end;align-items:center;flex:0 1 auto;flex-wrap:wrap;min-width:0;gap:6px;margin-left:auto}
 @media(max-width:680px){.op-partners-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.op-meta-team-labels{gap:4px}}
 
 /* Overview: avoid stretching the video card to match the taller profile.

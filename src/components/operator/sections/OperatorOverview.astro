@@ -49,10 +49,10 @@ import { guideText } from "../../../lib/i18n/guideUi";
             <article class="op-cardlet op-video-card">
               {videoEmbed ?
                 <iframe class="op-video-embed" loading="lazy" src={videoEmbed} title={guide.guideVideo.title || "Videoguide zu "+operatorName} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> :
-                <div class="op-video-placeholder"><div><span aria-hidden="true">▶</span><br />{translateUi("[YouTube-Videoguide]")}</div></div>
+                <div class="op-video-placeholder"><div><span aria-hidden="true">▶</span><br />{guide.operator==="mimino"&&!preview?(model.lang==="en"?"Video guide not linked yet":"Videoguide noch nicht verlinkt"):translateUi("[YouTube-Videoguide]")}</div></div>
               }
               <div class="op-video-meta">
-                <strong>{guide.guideVideo.title || "[Video-Guide zu "+operatorName+"]"}</strong>
+                <strong>{guide.guideVideo.title || (guide.operator==="mimino"&&!preview?(model.lang==="en"?"Mimino video guide":"Mimino Videoguide"):"[Video-Guide zu "+operatorName+"]")}</strong>
                 <p class="op-muted">Ag0n1st</p>
               </div>
               {guide.guideVideo.url && <p><a class="op-link" href={guide.guideVideo.url} target="_blank" rel="noopener noreferrer">{translateUi("Video auf YouTube / extern öffnen ↗")}</a></p>}

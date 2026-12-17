@@ -749,7 +749,7 @@ def smoke_i18n(page, base_url, width):
                label+": category uses Character naming in "+locale)
         page.goto(base_url+("/en/endfield/operators/" if locale=="en" else "/endfield/operatoren/"))
         elements=page.locator(".op-grid .op-element-chip")
-        verify(elements.count()>=3 and elements.first.get_attribute("data-element") in ("cryo","electric","nature"),
+        verify(elements.count()>=3 and elements.first.get_attribute("data-element") in ("cryo","electric","nature","physical"),
                label+": "+locale+" operator index elements have source-keyed colored chips")
         verify("rgb" in elements.first.evaluate("(el)=>getComputedStyle(el).color"),
                label+": "+locale+" element colors are applied through the shared stylesheet")
@@ -763,8 +763,8 @@ def smoke_i18n(page, base_url, width):
                ("Ausrüstung" if locale=="de" else "Gear"),
                label+": "+locale+" equipment/gear title matches terminology")
         verify("SKPORT-Item-IDs" not in page.locator("#ausruestung").inner_text(),
-               label+": "+locale+" Si gear contains no internal numeric item ID caveats")
-        check_overflow(page,label+" "+locale+" Si after guide feed changes")
+               label+": "+locale+" Mimino gear contains no internal numeric item ID caveats")
+        check_overflow(page,label+" "+locale+" Mimino after guide feed changes")
     page.goto(base_url+"/en/endfield/tierlist/")
     verify(page.locator("html").get_attribute("lang")=="en" and
            "Community Tier List" in page.locator("main").inner_text() and
@@ -937,6 +937,9 @@ def smoke_i18n(page, base_url, width):
                page.locator("#ausruestung .op-meta-build-card").count()==1 and
                page.locator("#waffen .op-two").first.locator('[data-endfield-item-id="1997"]').count()==1,
                label+": "+lang+" Mimino 5-star, F2P tags, seven teams and approved build")
+        verify(page.locator("#uebersicht .op-profile-art img").get_attribute("src")=="/images/endfield/operators/mimino/banner.webp" and
+               [x.locator("span").last.inner_text() for x in page.locator("#uebersicht .op-rating-header").all()]==["5 / 5","3 / 5","3 / 5"],
+               label+": "+lang+" Mimino verified banner and 5/3/3 rating")
         check_overflow(page,label+" "+lang+" Mimino complete guide")
         for slug,name in [("kay","Kay"),("minghe" if lang=="de" else "argent-flow","Silberfluss" if lang=="de" else "Argent Flow")]:
             url=prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/")+slug+"/"

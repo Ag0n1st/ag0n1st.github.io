@@ -209,3 +209,10 @@ test("Mimino guide preserves approved priorities, 5-star build and seven teams",
  assert.ok(de.includes("600 Wille")&&de.includes("24,2 %"));
  for(const row of [...g.teams.meta,...g.teams.more]) for(const slug of row.members) assert.ok(roster.operators.some(x=>x.id===slug),slug);
 });
+
+test("Mimino has official portrait, square icon and horizontal banner",()=>{
+ const row=roster.operators.find(x=>x.id==='mimino');
+ const manifest=official.items.find(x=>x.slug==='mimino');
+ for(const field of ['icon','portrait','banner','cover','splash']) assert.ok(existsSync('public'+row.assets[field]),field);
+ for(const key of ['official-icon','official-portrait','skport-illustration']) assert.ok(manifest.assets[key]);
+});

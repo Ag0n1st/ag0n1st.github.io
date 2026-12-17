@@ -3185,7 +3185,7 @@
         "strengths": [
           "Both Mimino and her signature weapon can be claimed at P5 for free during the giveaway.",
           "Physical Amp, Susceptibility, Protection and additional Vulnerability stacks in one slot.",
-          "Combo detonation costs effectively only 50 SP and reliably activates the weapon and Xiranite team buffs.",
+          "Marking followed by Combo detonation costs effectively only 50 SP and reliably activates the weapon and Xiranite team buffs.",
           "Easy to learn and strong synergy with Endministrator, Chen and Mi Fu; the weapon is useful on other operators too."
         ],
         "weaknesses": [
@@ -3277,7 +3277,7 @@
               "1136"
             ],
             "availableFromLevel": 70,
-            "evaluation": "Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets and two Eternal Xiranite Bracing Slabs. Prioritise artificing for Will, Secondary Attribute and Ultimate Gain Efficiency. A later test reached 602 Will before fully upgrading the weapon; the earlier screenshots show 582. Exact stats depend on operator level, weapon rank and artificing. Aim for at least 600 Will to cap her Ultimate's Susceptibility. More Will beyond that is unnecessary for this effect."
+            "evaluation": "Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets and two Eternal Xiranite Bracing Slabs. Prioritise artificing for Will, Secondary Attribute and Ultimate Gain Efficiency. In my test with the weapon at P4, I reached 602 Will. Exact stats depend on operator level, weapon rank and artificing. Aim for at least 600 Will to cap her Ultimate's Susceptibility. More Will beyond that is unnecessary for this effect."
           }
         ],
         "progression": [
