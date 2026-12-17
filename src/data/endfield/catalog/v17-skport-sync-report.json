@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "provider": "SKPORT Wiki",
-  "snapshot": "2026-11-29",
+  "snapshot": "2026-12-17",
   "officialCategoryTotals": {
     "Operators": 37,
     "Weapons": 87,
-    "Gear": 276,
-    "Item Files": 404,
-    "Valuables Stash": 292
+    "Gear": 291,
+    "Item Files": 432,
+    "Valuables Stash": 302
   },
   "added": [
     {
@@ -837,25 +837,440 @@
       "name": "Arsenal Defense Crate α: Omnipresence",
       "category": "Valuables Stash",
       "status": "cached"
+    },
+    {
+      "id": "2062",
+      "name": "Rift Trekker LITE Armor",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2061",
+      "name": "Rift Trekker HVY Plate",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2060",
+      "name": "Rift Trekker LITE Wraps",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2059",
+      "name": "Rift Trekker HVY Gauntlets",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2058",
+      "name": "Rift Trekker Rock Pick",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2057",
+      "name": "Frontiers HVY Steel Plate",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2056",
+      "name": "Frontiers LITE Armor",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2055",
+      "name": "Frontiers HVY Gauntlets",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2054",
+      "name": "Frontiers LITE Gloves",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2053",
+      "name": "Frontiers Compressed Slab",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2052",
+      "name": "Frontiers Composite RHA",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2051",
+      "name": "Eternal Xiranite HVY Gauntlets",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2050",
+      "name": "AIC Fieldwork Mecha-Slab",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2049",
+      "name": "AIC Fieldwork Mecha-Armor",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2048",
+      "name": "AIC Fieldwork Mecha-Gloves",
+      "category": "Gear",
+      "status": "cached"
+    },
+    {
+      "id": "2030",
+      "name": "The Unicity",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2029",
+      "name": "WOW-FFLE: Fusion Event",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2028",
+      "name": "Furious Mushroom",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2027",
+      "name": "Angry Mushroom",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2026",
+      "name": "Brooding Mushroom",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2025",
+      "name": "Fungal King's Blood",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2024",
+      "name": "Usurper's Waffle",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2023",
+      "name": "Lucidolite Energy Brick",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2022",
+      "name": "CuPKG Heavy IC",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2021",
+      "name": "CuPKG Luminarite Component",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2020",
+      "name": "HC Wuling Battery",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2019",
+      "name": "Lucidolite Part",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2018",
+      "name": "T-Cuprium Part",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2017",
+      "name": "L-Cuprium Part",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2016",
+      "name": "Equiranite",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2015",
+      "name": "Turbidarite",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2014",
+      "name": "Luminarite",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2013",
+      "name": "Lucidolite",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2012",
+      "name": "Equprium",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2011",
+      "name": "T-Cuprium",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2010",
+      "name": "L-Cuprium",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2009",
+      "name": "Clean Lucidolite Gas",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2008",
+      "name": "Turbid Lucidolite Gas",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2007",
+      "name": "Equiragen",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2006",
+      "name": "Equprium Gas",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2005",
+      "name": "Shiny Mycelial Mass",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2004",
+      "name": "Fungal King's Dust",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2003",
+      "name": "Loquacious Shroom",
+      "category": "Item Files",
+      "status": "cached"
+    },
+    {
+      "id": "2040",
+      "name": "Mound of Waffles",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2039",
+      "name": "Kay's Token",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2038",
+      "name": "Romantic Mushroom",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2037",
+      "name": "Test Fertilizer Sample",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2036",
+      "name": "Roaming Wilderpaw HH Permit",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2035",
+      "name": "Arms OC: Floaty Traveler",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2034",
+      "name": "Arms OC: Casual Roamer",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2033",
+      "name": "Weapon Supply: Shroom World",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2032",
+      "name": "Arsenal Defense Crate α: Wild Roamer",
+      "category": "Valuables Stash",
+      "status": "cached"
+    },
+    {
+      "id": "2031",
+      "name": "Origo-Artificing Fluid Mk Ⅰ",
+      "category": "Valuables Stash",
+      "status": "cached"
     }
   ],
   "kayId": "1993",
-  "addedEquipment": [],
-  "equipmentNotYetPublished": [
-    {
-      "id": "1997",
-      "name": "Star of Tomorrow",
-      "reason": "Error: Official detail incomplete"
-    },
+  "miminoId": "1994",
+  "addedEquipment": [
     {
       "id": "1996",
       "name": "Sweet Deal",
-      "reason": "Error: Official detail incomplete"
+      "kind": "weapon"
     },
     {
       "id": "1995",
       "name": "Raid Comet",
-      "reason": "Error: Official detail incomplete"
+      "kind": "weapon"
+    },
+    {
+      "id": "1283",
+      "name": "Lunar Calling",
+      "kind": "weapon"
+    },
+    {
+      "id": "1282",
+      "name": "Complexed Industry",
+      "kind": "weapon"
+    },
+    {
+      "id": "1281",
+      "name": "Long Heritage",
+      "kind": "weapon"
+    },
+    {
+      "id": "1280",
+      "name": "Jade Vessel",
+      "kind": "weapon"
+    },
+    {
+      "id": "2062",
+      "name": "Rift Trekker LITE Armor",
+      "kind": "gear"
+    },
+    {
+      "id": "2061",
+      "name": "Rift Trekker HVY Plate",
+      "kind": "gear"
+    },
+    {
+      "id": "2060",
+      "name": "Rift Trekker LITE Wraps",
+      "kind": "gear"
+    },
+    {
+      "id": "2059",
+      "name": "Rift Trekker HVY Gauntlets",
+      "kind": "gear"
+    },
+    {
+      "id": "2058",
+      "name": "Rift Trekker Rock Pick",
+      "kind": "gear"
+    },
+    {
+      "id": "2057",
+      "name": "Frontiers HVY Steel Plate",
+      "kind": "gear"
+    },
+    {
+      "id": "2056",
+      "name": "Frontiers LITE Armor",
+      "kind": "gear"
+    },
+    {
+      "id": "2055",
+      "name": "Frontiers HVY Gauntlets",
+      "kind": "gear"
+    },
+    {
+      "id": "2054",
+      "name": "Frontiers LITE Gloves",
+      "kind": "gear"
+    },
+    {
+      "id": "2053",
+      "name": "Frontiers Compressed Slab",
+      "kind": "gear"
+    },
+    {
+      "id": "2052",
+      "name": "Frontiers Composite RHA",
+      "kind": "gear"
+    },
+    {
+      "id": "2051",
+      "name": "Eternal Xiranite HVY Gauntlets",
+      "kind": "gear"
+    },
+    {
+      "id": "2050",
+      "name": "AIC Fieldwork Mecha-Slab",
+      "kind": "gear"
+    },
+    {
+      "id": "2049",
+      "name": "AIC Fieldwork Mecha-Armor",
+      "kind": "gear"
+    },
+    {
+      "id": "2048",
+      "name": "AIC Fieldwork Mecha-Gloves",
+      "kind": "gear"
+    }
+  ],
+  "equipmentNotYetPublished": [
+    {
+      "id": "1997",
+      "name": "Star of Tomorrow",
+      "reason": "Error: Public item/info response missing"
     }
   ],
   "images": [
@@ -1686,8 +2101,325 @@
       "group": "Valuables Stash",
       "status": "saved",
       "bytes": 17222
+    },
+    {
+      "id": "2062",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 13258
+    },
+    {
+      "id": "2061",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 13648
+    },
+    {
+      "id": "2060",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 11230
+    },
+    {
+      "id": "2059",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 12308
+    },
+    {
+      "id": "2058",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 8784
+    },
+    {
+      "id": "2057",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 16364
+    },
+    {
+      "id": "2056",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 13340
+    },
+    {
+      "id": "2055",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 15358
+    },
+    {
+      "id": "2054",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 12788
+    },
+    {
+      "id": "2053",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 13178
+    },
+    {
+      "id": "2052",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 7984
+    },
+    {
+      "id": "2051",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 9790
+    },
+    {
+      "id": "2050",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 6688
+    },
+    {
+      "id": "2049",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 12158
+    },
+    {
+      "id": "2048",
+      "group": "Gear",
+      "status": "saved",
+      "bytes": 15002
+    },
+    {
+      "id": "2030",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 12070
+    },
+    {
+      "id": "2029",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 11232
+    },
+    {
+      "id": "2028",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 25952
+    },
+    {
+      "id": "2027",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 21392
+    },
+    {
+      "id": "2026",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 14694
+    },
+    {
+      "id": "2025",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 10580
+    },
+    {
+      "id": "2024",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 9472
+    },
+    {
+      "id": "2023",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 14200
+    },
+    {
+      "id": "2022",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 16124
+    },
+    {
+      "id": "2021",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 12062
+    },
+    {
+      "id": "2020",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 14708
+    },
+    {
+      "id": "2019",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 23360
+    },
+    {
+      "id": "2018",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 12802
+    },
+    {
+      "id": "2017",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 13402
+    },
+    {
+      "id": "2016",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 40126
+    },
+    {
+      "id": "2015",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 34218
+    },
+    {
+      "id": "2014",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 39950
+    },
+    {
+      "id": "2013",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 25904
+    },
+    {
+      "id": "2012",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 29072
+    },
+    {
+      "id": "2011",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 24288
+    },
+    {
+      "id": "2010",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 28428
+    },
+    {
+      "id": "2009",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 31408
+    },
+    {
+      "id": "2008",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 28782
+    },
+    {
+      "id": "2007",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 36344
+    },
+    {
+      "id": "2006",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 32374
+    },
+    {
+      "id": "2005",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 12650
+    },
+    {
+      "id": "2004",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 12516
+    },
+    {
+      "id": "2003",
+      "group": "Item Files",
+      "status": "saved",
+      "bytes": 9022
+    },
+    {
+      "id": "2040",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 15716
+    },
+    {
+      "id": "2039",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 20656
+    },
+    {
+      "id": "2038",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 27966
+    },
+    {
+      "id": "2037",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 11992
+    },
+    {
+      "id": "2036",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 13956
+    },
+    {
+      "id": "2035",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 14304
+    },
+    {
+      "id": "2034",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 16576
+    },
+    {
+      "id": "2033",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 20756
+    },
+    {
+      "id": "2032",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 14628
+    },
+    {
+      "id": "2031",
+      "group": "Valuables Stash",
+      "status": "saved",
+      "bytes": 24612
     }
   ],
-  "note": "Only public catalogue/info data; all earlier material, operator and gear snapshots preserved.",
-  "miminoId": "1994"
+  "note": "Only public catalogue/info data; all earlier material, operator and gear snapshots preserved."
 }

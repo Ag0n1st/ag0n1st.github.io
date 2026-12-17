@@ -3,7 +3,7 @@
   "source": {
     "provider": "SKPORT Wiki",
     "language": "en",
-    "snapshot": "2026-11-29",
+    "snapshot": "2026-12-17",
     "facilitiesSnapshot": "2026-12-06"
   },
   "categories": [
@@ -20,17 +20,17 @@
     {
       "name": "Gear",
       "officialId": "4",
-      "count": 276
+      "count": 291
     },
     {
       "name": "Item Files",
       "officialId": "6",
-      "count": 404
+      "count": 432
     },
     {
       "name": "Valuables Stash",
       "officialId": "16",
-      "count": 292
+      "count": 302
     },
     {
       "name": "Facilities",
@@ -12140,6 +12140,386 @@
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261125/7887973031859/6b068d16e81005d4616ef41f_6ad0f152.png"
     },
     {
+      "id": "2003",
+      "name": "Loquacious Shroom",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2003.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261214/6743194780021/6b1fb1f9e81005d4616f5925_13673ac9.png"
+    },
+    {
+      "id": "2004",
+      "name": "Fungal King's Dust",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2004.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261214/6743194780021/6b1fb4a7a03f3aa857d318f3_3eac6ad0.png"
+    },
+    {
+      "id": "2005",
+      "name": "Shiny Mycelial Mass",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2005.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261214/6743194780021/6b1fb5e0e81005d4616f5939_3eac6ad0.png"
+    },
+    {
+      "id": "2006",
+      "name": "Equprium Gas",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2006.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a3e3a03f3aa857d2c73a_db193eac.png"
+    },
+    {
+      "id": "2007",
+      "name": "Equiragen",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2007.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dcb3e81005d4616f0922_f1525633.png"
+    },
+    {
+      "id": "2008",
+      "name": "Turbid Lucidolite Gas",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2008.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dd32e81005d4616f0924_3eac6ad0.png"
+    },
+    {
+      "id": "2009",
+      "name": "Clean Lucidolite Gas",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2009.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dcd7a03f3aa857d2c89b_3eac6ad0.png"
+    },
+    {
+      "id": "2010",
+      "name": "L-Cuprium",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2010.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dcf9a03f3aa857d2c89c_2f76db19.png"
+    },
+    {
+      "id": "2011",
+      "name": "T-Cuprium",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2011.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261128/6743194780021/6b09dd16a03f3aa857d2c89d_6ad0f152.png"
+    },
+    {
+      "id": "2012",
+      "name": "Equprium",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2012.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a25ca03f3aa857d2c72e_2f76db19.png"
+    },
+    {
+      "id": "2013",
+      "name": "Lucidolite",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2013.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a241a03f3aa857d2c72a_f1525633.png"
+    },
+    {
+      "id": "2014",
+      "name": "Luminarite",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2014.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a229e81005d4616f07a7_6ad0f152.png"
+    },
+    {
+      "id": "2015",
+      "name": "Turbidarite",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2015.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a210a03f3aa857d2c728_6ad0f152.png"
+    },
+    {
+      "id": "2016",
+      "name": "Equiranite",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2016.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a1f5e81005d4616f07a4_6ad0f152.png"
+    },
+    {
+      "id": "2017",
+      "name": "L-Cuprium Part",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2017.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a1d3e81005d4616f07a0_13673ac9.png"
+    },
+    {
+      "id": "2018",
+      "name": "T-Cuprium Part",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2018.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a1b5e81005d4616f079f_13673ac9.png"
+    },
+    {
+      "id": "2019",
+      "name": "Lucidolite Part",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2019.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a199e81005d4616f079d_db193eac.png"
+    },
+    {
+      "id": "2020",
+      "name": "HC Wuling Battery",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2020.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a17aa03f3aa857d2c71c_db193eac.png"
+    },
+    {
+      "id": "2021",
+      "name": "CuPKG Luminarite Component",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2021.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a15ae81005d4616f0798_56331367.png"
+    },
+    {
+      "id": "2022",
+      "name": "CuPKG Heavy IC",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2022.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a133e81005d4616f0797_6ad0f152.png"
+    },
+    {
+      "id": "2023",
+      "name": "Lucidolite Energy Brick",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2023.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261214/6743194780021/6b1fb7c9e81005d4616f593e_56331367.png"
+    },
+    {
+      "id": "2024",
+      "name": "Usurper's Waffle",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2024.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261214/6743194780021/6b1faf6ca03f3aa857d318d8_13673ac9.png"
+    },
+    {
+      "id": "2025",
+      "name": "Fungal King's Blood",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2025.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261213/6743194780021/6b1e74b2e81005d4616f5607_2f76db19.png"
+    },
+    {
+      "id": "2026",
+      "name": "Brooding Mushroom",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2026.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261213/6743194780021/6b1e7224e81005d4616f55f2_56331367.png"
+    },
+    {
+      "id": "2027",
+      "name": "Angry Mushroom",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2027.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261213/6743194780021/6b1e72dca03f3aa857d3158b_6ad0f152.png"
+    },
+    {
+      "id": "2028",
+      "name": "Furious Mushroom",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2028.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261213/6743194780021/6b1e735ea03f3aa857d3158f_db193eac.png"
+    },
+    {
+      "id": "2029",
+      "name": "WOW-FFLE: Fusion Event",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2029.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261212/6743194780021/6b1d4deea03f3aa857d3121c_db193eac.png"
+    },
+    {
+      "id": "2030",
+      "name": "The Unicity",
+      "categories": [
+        "Item Files"
+      ],
+      "iconPath": "/images/endfield/materials/2030.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261212/6743194780021/6b1d4d19a03f3aa857d3121b_56331367.png"
+    },
+    {
+      "id": "2031",
+      "name": "Origo-Artificing Fluid Mk Ⅰ",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2031.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b102e47a03f3aa857d2e535_3eac6ad0.png"
+    },
+    {
+      "id": "2032",
+      "name": "Arsenal Defense Crate α: Wild Roamer",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2032.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b102cbae81005d4616f258a_6ad0f152.png"
+    },
+    {
+      "id": "2033",
+      "name": "Weapon Supply: Shroom World",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2033.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b102bd9a03f3aa857d2e518_13673ac9.png"
+    },
+    {
+      "id": "2034",
+      "name": "Arms OC: Casual Roamer",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2034.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b102af3a03f3aa857d2e513_56331367.png"
+    },
+    {
+      "id": "2035",
+      "name": "Arms OC: Floaty Traveler",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2035.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b102a15a03f3aa857d2e4ff_6ad0f152.png"
+    },
+    {
+      "id": "2036",
+      "name": "Roaming Wilderpaw HH Permit",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2036.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b10290ee81005d4616f255e_2f76db19.png"
+    },
+    {
+      "id": "2037",
+      "name": "Test Fertilizer Sample",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2037.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b1027abe81005d4616f254f_13673ac9.png"
+    },
+    {
+      "id": "2038",
+      "name": "Romantic Mushroom",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2038.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261202/6743194780021/6b1026fee81005d4616f254b_2f76db19.png"
+    },
+    {
+      "id": "2039",
+      "name": "Kay's Token",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2039.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261201/6743194780021/6b0e0c25a03f3aa857d2dcc1_f1525633.png"
+    },
+    {
+      "id": "2040",
+      "name": "Mound of Waffles",
+      "categories": [
+        "Valuables Stash"
+      ],
+      "iconPath": "/images/endfield/valuables/2040.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261201/6743194780021/6b0e0bbbe81005d4616f1d3a_3eac6ad0.png"
+    },
+    {
       "id": "2041",
       "name": "Rebuilding Supply Port",
       "categories": [
@@ -12208,6 +12588,156 @@
       "iconPath": "/images/endfield/facilities/2047.webp",
       "cacheStatus": "cached",
       "coverUrl": "https://static.skport.com/image/rm42wiki/20261127/6743194780021/6b09a457a03f3aa857d2c73d_56331367.png"
+    },
+    {
+      "id": "2048",
+      "name": "AIC Fieldwork Mecha-Gloves",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2048.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261208/6743194780021/6b181502e81005d4616f40be_2f76db19.png"
+    },
+    {
+      "id": "2049",
+      "name": "AIC Fieldwork Mecha-Armor",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2049.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261208/6743194780021/6b181420a03f3aa857d30005_f1525633.png"
+    },
+    {
+      "id": "2050",
+      "name": "AIC Fieldwork Mecha-Slab",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2050.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261208/6743194780021/6b1812c1e81005d4616f40ae_db193eac.png"
+    },
+    {
+      "id": "2051",
+      "name": "Eternal Xiranite HVY Gauntlets",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2051.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261208/6743194780021/6b180b5ee81005d4616f4097_56331367.png"
+    },
+    {
+      "id": "2052",
+      "name": "Frontiers Composite RHA",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2052.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261207/6743194780021/6b16b1f5a03f3aa857d2fbae_f1525633.png"
+    },
+    {
+      "id": "2053",
+      "name": "Frontiers Compressed Slab",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2053.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261207/6743194780021/6b16b130a03f3aa857d2fbac_6ad0f152.png"
+    },
+    {
+      "id": "2054",
+      "name": "Frontiers LITE Gloves",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2054.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261207/6743194780021/6b16b04be81005d4616f3c43_f1525633.png"
+    },
+    {
+      "id": "2055",
+      "name": "Frontiers HVY Gauntlets",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2055.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261207/6743194780021/6b16af4fe81005d4616f3c40_f1525633.png"
+    },
+    {
+      "id": "2056",
+      "name": "Frontiers LITE Armor",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2056.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261207/6743194780021/6b16ae66e81005d4616f3c37_56331367.png"
+    },
+    {
+      "id": "2057",
+      "name": "Frontiers HVY Steel Plate",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2057.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261207/6743194780021/6b16ac99a03f3aa857d2fb91_f1525633.png"
+    },
+    {
+      "id": "2058",
+      "name": "Rift Trekker Rock Pick",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2058.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261205/6743194780021/6b1428bea03f3aa857d2f363_13673ac9.png"
+    },
+    {
+      "id": "2059",
+      "name": "Rift Trekker HVY Gauntlets",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2059.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261205/6743194780021/6b14281ea03f3aa857d2f359_13673ac9.png"
+    },
+    {
+      "id": "2060",
+      "name": "Rift Trekker LITE Wraps",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2060.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261205/6743194780021/6b14273aa03f3aa857d2f358_56331367.png"
+    },
+    {
+      "id": "2061",
+      "name": "Rift Trekker HVY Plate",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2061.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261205/6743194780021/6b142601e81005d4616f3418_db193eac.png"
+    },
+    {
+      "id": "2062",
+      "name": "Rift Trekker LITE Armor",
+      "categories": [
+        "Gear"
+      ],
+      "iconPath": "/images/endfield/gear/2062.webp",
+      "cacheStatus": "cached",
+      "coverUrl": "https://static.skport.com/image/rm42wiki/20261205/6743194780021/6b14248ca03f3aa857d2f352_3eac6ad0.png"
     }
   ]
 }
