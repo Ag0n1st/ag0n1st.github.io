@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.114 (Mimino-Guide)**. [PR #126](https://github.com/Ag0n1st/ag0n1st.github.io/pull/126) gemergt; CI #50140550468 und [Pages-Deploy #50141267785](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50141267785) erfolgreich.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.115 (Mimino-Korrekturen)**. [PR #127](https://github.com/Ag0n1st/ag0n1st.github.io/pull/127) gemergt; CI #50147392351 und [Pages-Deploy #50152687251](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50152687251) erfolgreich.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge PR #126 (`6d980f574a14d40084c1388d10481f2f7a6cad3a`).
+> **Hauptbranch:** `main`; letzter Feature-Merge PR #127 (`78128b165e1bda6436aed5de0e6a16576e7ecc69`).
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.114:** Mimino-Guide DE/EN live; konkretes Übergangsset, bestätigte deutsche Fertigkeitsnamen und eigener Videolink bei Nutzervorgabe ergänzen. Quellenkonflikt Gear 1237 separat. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.115:** Mimino-Guide DE/EN mit korrigiertem 3+1-Build und F2P-Chips live; konkretes Übergangsset, bestätigte deutsche Fertigkeitsnamen und eigener Videolink bei Nutzervorgabe ergänzen. Quellenkonflikt Gear 1237 separat. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3742,3 +3742,5 @@ Deutsche Beschreibungen/Metric-Labels und Potenzial-/Talent-Übersetzung ergänz
 Nutzerkorrektur zu §18.114: Der empfohlene Build besteht aus 1134/2051/1136/1388 (drei Ewiges-Xiranit-Teile und Pulser Labs Armor Slab, Kit). Offizieller bestehender SKPORT-Datensatz ID 1388 geprüft: Wille +32 bis +41, Stärke +21 bis +27 und ULT-Effizienz 24,6 % bis 32,0 % je Veredelung; keine neuen Assets oder Gamedaten. Laut Nutzer mit entsprechendem Ausbau über 600 Wille bei höherer ULT-Effizienz, ohne den 3er-Setbonus zu verlieren; keine unbestätigten exakten Gesamtwerte. DE/EN-Hauptempfehlung, Auswertung und Set-Hinweise entsprechend korrigiert, bisherige situative Einstufung entfernt. Bei Endmin · Casual und Endmin · Schadensfokus ersetzt der F2P-Chip den führenden Meta-Chip, statt zusätzlich hinter der Rolle zu erscheinen; Rollen-/Fokus-Tags, Teamreihenfolge und alle übrigen Teams bleiben unverändert. Datengetriebene Darstellung über vorhandenen f2p-Tag; aktuell nur diese beiden Teams. Regressionen für Ausrüstungs-IDs, Kit und Chip-Reihenfolge in DE/EN Desktop/Mobil ergänzt. Projektübernahme: main b472f6efd4b3ac29b38ceb42281f43706c4d76b2, keine offenen PRs vor Beginn, GitHub-Schreibrechte bestätigt. Letzte bestätigte Budgets laut §18.114: Endfield 48.739.497 / 100.000.000 Byte, dist 52.087.718 / 1.000.000.000 Byte. CI, beide aktuelle Budget-Gates, Merge und Pages-Deploy noch zu bestätigen. Übrige offene Punkte aus §18.114 bleiben bestehen.
 
 **CI-Nachtrag §18.115:** PR #127, erster Lauf #50147175502: 308/311 Tests erfolgreich; drei statische, bisher auf zwingenden Meta-Chip festgelegte Assertions in Liino-/Layout-Tests auf die neue bedingte F2P-/Meta-Darstellung aktualisiert (neutrale Rolle und Gruppierung unverändert, zusätzliche Tags erhalten). Neue Mimino-Datenregression erfolgreich. Vollständiger erneuter Lauf einschließlich Budgets und Browser-QA erforderlich.
+
+**Abschluss §18.115:** CI #50147392351 vollständig erfolgreich: 311/311 Tests, beide Budget-Gates, Astro-Build und Browser-QA bei 1440/390 px in DE/EN (Pulser-Labs-Kit im vierten Slot, F2P statt Meta bei beiden Endmin-Teams, übrige Teams unverändert). PR #127 per Squash in main gemergt (`78128b165e1bda6436aed5de0e6a16576e7ecc69`); Pages-Deploy #50152687251 anhand beider erfolgreicher Jobs bestätigt. Produktionsbudget: Endfield 48.741.184 / 100.000.000 Byte, dist 52.086.232 / 1.000.000.000 Byte. Keine offenen Implementierungsfehler dieser Korrektur; ausstehende Inhalte aus §18.114 bleiben offen.
