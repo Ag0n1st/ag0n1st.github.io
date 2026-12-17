@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "provider": "SKPORT Wiki",
+  "snapshot": "2026-12-17",
+  "captureMethod": "anonymous public browser /web/v1/wiki/item/info responses",
+  "fullImportsBefore": 35,
+  "attempted": 1,
+  "imported": 1,
+  "results": [
+    {
+      "slug": "mimino",
+      "id": "1994",
+      "status": "imported",
+      "skillRanks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "talents": 5,
+      "potentials": 5,
+      "promotions": 7,
+      "materialNames": 22,
+      "images": [
+        {
+          "type": "cover.webp",
+          "status": "saved",
+          "bytes": 43414
+        },
+        {
+          "type": "illustration.webp",
+          "status": "saved",
+          "bytes": 256816
+        },
+        {
+          "type": "skills/skill-basic.webp",
+          "status": "saved",
+          "bytes": 5240
+        },
+        {
+          "type": "skills/skill-battle.webp",
+          "status": "saved",
+          "bytes": 9882
+        },
+        {
+          "type": "skills/skill-combo.webp",
+          "status": "saved",
+          "bytes": 8330
+        },
+        {
+          "type": "skills/skill-ultimate.webp",
+          "status": "saved",
+          "bytes": 2046
+        }
+      ]
+    }
+  ]
+}

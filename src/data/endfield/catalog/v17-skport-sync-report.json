@@ -1264,15 +1264,14 @@
       "id": "2048",
       "name": "AIC Fieldwork Mecha-Gloves",
       "kind": "gear"
-    }
-  ],
-  "equipmentNotYetPublished": [
+    },
     {
       "id": "1997",
       "name": "Star of Tomorrow",
-      "reason": "Error: Public item/info response missing"
+      "kind": "weapon"
     }
   ],
+  "equipmentNotYetPublished": [],
   "images": [
     {
       "id": "1993",

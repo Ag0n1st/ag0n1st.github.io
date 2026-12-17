@@ -51,7 +51,7 @@ test("all official SKPORT IDs resolve to unique local WebPs in their categories"
  }
 });
 test("all weapon and gear detail records share the canonical icon path",()=>{
- assert.equal(details.weapons.length,catalog.source.snapshot>="2026-12-17"?86:catalog.source.snapshot>="2026-11-29"?84:expected.Weapons); // 3 official v1.7 weapons have catalog icons but no verified public detail widgets yet
+ assert.equal(details.weapons.length,catalog.source.snapshot>="2026-12-17"?87:catalog.source.snapshot>="2026-11-29"?84:expected.Weapons); // All 87 weapon detail records verified after the released Mimino import
  assert.equal(details.gear.length,expected.Gear);
  for(const entry of [...details.weapons,...details.gear]){
    const target=itemById.get(entry.id);

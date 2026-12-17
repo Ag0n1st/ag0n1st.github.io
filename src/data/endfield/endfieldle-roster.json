@@ -10,7 +10,7 @@
     "purrchena": "https://endfield.wiki.gg/wiki/Purrchena",
     "argentRelease": "https://enfieldbuild.com/characters/argent-flow"
   },
-  "notes": "Release versions are owner-approved curated Endfieldle metadata. On 29 Nov 2026 the public SKPORT catalogue contained 37 operator records. Complete public SKPORT item/info data with 12-rank skills, potentials, promotions and local WebP artwork is cached for 35/36 locally eligible roster identities, including newly released Argent Flow (1279) and Kay (1993). Mimino (1994, Physical Supporter, free 5-star) is announced for 16 Dec 2026: only the official catalogue icon/identity is available; her public Combat Skills widgets are not yet complete. Do not invent her combat data or release her to daily solutions before availableFrom. Endministrator P4/P5 remain undisclosed. Arcane's WILL skill variants have independent official icons. sourceQuality describes the historical provenance of seven-column trivia, not complete SKPORT profile status.",
+  "notes": "Release versions are owner-approved curated Endfieldle metadata. The public SKPORT catalogue contains 37 operator records. Official public item/info captures are cached for 36/36 locally eligible roster identities, including Mimino (1994, released 16 Dec 2026). Endministrator P4/P5 remain undisclosed. Arcane's WILL skill variants have independent official icons. sourceQuality describes the historical provenance of seven-column trivia, not complete SKPORT profile status.",
   "operators": [
     {
       "id": "endministrator",
@@ -790,7 +790,7 @@
       "name": "Mimino",
       "rarity": 5,
       "gender": "Female",
-      "race": "Undisclosed",
+      "race": "Feline",
       "faction": "United Workers' Syndicates of Talos II",
       "factionCode": "uwst",
       "element": "Physical",
@@ -799,9 +799,11 @@
       "releaseVersion": "v1.7",
       "assets": {
         "icon": "/images/endfield/operators/icons/1994.webp",
-        "portrait": "/images/endfield/operators/icons/1994.webp"
+        "portrait": "/images/endfield/operators/mimino/cover.webp",
+        "cover": "/images/endfield/operators/mimino/cover.webp",
+        "splash": "/images/endfield/operators/mimino/illustration.webp"
       },
-      "sourceQuality": "skport-catalogue-only",
+      "sourceQuality": "skport-import",
       "availableFrom": "2026-12-16"
     }
   ]

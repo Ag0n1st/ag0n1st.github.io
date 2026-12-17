@@ -34,16 +34,16 @@ test("2026-11-29 official SKPORT incremental catalog preserves the original five
   assert.ok(item.categories.includes(cat));
   assert.ok(item.iconPath&&existsSync("public"+item.iconPath),"verified local SKPORT icon "+id);
  }
- assert.equal(report.addedEquipment.length,21);
+ assert.equal(report.addedEquipment.length,22);
  assert.deepEqual(report.addedEquipment.filter(x=>x.kind==="gear").map(x=>Number(x.id)).sort((a,b)=>a-b),Array.from({length:15},(_,i)=>2048+i));
- assert.deepEqual(report.equipmentNotYetPublished.map(x=>x.id),["1997"]);
- assert.equal(imported.confirmedNew.length,2);
- assert.deepEqual(imported.confirmedNew.map(x=>x.slug).sort(),["argent-flow","kay"]);
- assert.deepEqual(imported.pending.map(x=>x.slug),["mimino"]);
+ assert.deepEqual(report.equipmentNotYetPublished,[]);
+ assert.equal(imported.confirmedNew.length,3);
+ assert.deepEqual(imported.confirmedNew.map(x=>x.slug).sort(),["argent-flow","kay","mimino"]);
+ assert.deepEqual(imported.pending,[]);
 });
 
-test("full official Argent Flow and Kay combat data is cached while future Mimino remains gated",()=>{
- for(const [slug,id] of [["argent-flow","1279"],["kay","1993"]]){
+test("full official Argent Flow, Kay and Mimino combat data is cached",()=>{
+ for(const [slug,id] of [["argent-flow","1279"],["kay","1993"],["mimino","1994"]]){
   const data=json("src/data/endfield/operators/"+slug+".json");
   const extra=json("src/data/endfield/operators/"+slug+".extra.json");
   assert.equal(data.source.itemId,id);
@@ -67,9 +67,11 @@ test("full official Argent Flow and Kay combat data is cached while future Mimin
  assert.equal(kay.availableFrom,"2026-11-25");
  assert.equal(mimino.itemId,"1994");
  assert.equal(mimino.availableFrom,"2026-12-16");
- assert.equal(mimino.race,"Undisclosed");
- assert.equal(mimino.sourceQuality,"skport-catalogue-only");
- assert.ok(!existsSync("src/data/endfield/operators/mimino.json"));
+ assert.equal(mimino.race,"Feline");
+ assert.equal(mimino.sourceQuality,"skport-import");
+ assert.ok(existsSync("src/data/endfield/operators/mimino.json"));
+ assert.ok(!existsSync("src/content/operator-guides/mimino.md"),"No editorial Mimino guide until explicitly approved");
+ assert.equal(en.mimino,undefined);
 });
 
 test("both new operator guides provide nine complete sections and bilingual source-backed editing",()=>{
@@ -158,4 +160,34 @@ test("Kay and Silberfluss have genuine GRYPHLINE square icons and common team re
  const resolver=read("src/lib/endfield/operatorAssets.ts");
  assert.ok(resolver.includes('getOperatorImageUrl(slug,"official-icon")'));
  assert.ok(resolver.includes("roster.operators.find(row=>row.id===slug)?.assets.icon"));
+});
+
+test("Mimino's official source capture includes all 12 skill ranks and the complete Star of Tomorrow weapon",()=>{
+ const main=json("src/data/endfield/operators/mimino.json");
+ const extra=json("src/data/endfield/operators/mimino.extra.json");
+ const proof=json("src/data/endfield/catalog/mimino-skport-import-report.json");
+ const equipment=json("src/data/endfield/catalog/equipment-details.json");
+ const weapon=equipment.weapons.find(x=>x.id==="1997");
+ assert.equal(main.operator.rarity,5);
+ assert.equal(main.operator.element,"Physical");
+ assert.equal(main.operator.class,"Supporter");
+ assert.equal(main.operator.weaponType,"Handcannon");
+ assert.equal(main.operator.faction,"UWST");
+ assert.equal(extra.profile.Faction,"UWST");
+ assert.equal(roster.operators.find(x=>x.id==="mimino").factionCode,"uwst");
+ assert.ok(main.skills.every(x=>x.metrics.every(m=>m.length===13)));
+ assert.deepEqual(proof.operator.skillRanks,[12,12,12,12]);
+ assert.equal(proof.operator.status,"verified");
+ assert.equal(proof.weapon.status,"verified");
+ assert.equal(proof.weapon.reason,null);
+ assert.equal(weapon.name,"Star of Tomorrow");
+ assert.equal(weapon.weaponType,"Handcannon");
+ assert.equal(weapon.rarity,"5★");
+ assert.equal(weapon.status,"verified");
+ assert.equal(weapon.source.itemId,"1997");
+ assert.equal(weapon.source.provider,"SKPORT Wiki");
+ assert.ok(weapon.attributes.length&&weapon.tuning.length===6&&weapon.details.length&&weapon.potentials.length);
+ assert.ok(existsSync("public"+weapon.iconPath));
+ assert.equal(equipment.coverage.weaponCount,87);
+ assert.equal(equipment.coverage.verified,378);
 });

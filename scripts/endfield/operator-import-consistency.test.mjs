@@ -13,14 +13,14 @@ const officialTypes=[
  "skport-skill-battle","skport-skill-combo","skport-skill-ultimate"
 ];
 
-test("36 operator identities with 35 official profiles preserve the original 2026 import audit",()=>{
+test("36 operator identities with 36 official captures preserve the original 2026 import audit",()=>{
  const coverage=getOperatorImportCoverage();
  assert.equal(roster.operators.length,36);
  assert.equal(coverage.total,36);
- assert.equal(coverage.skportCaptured,35);
- assert.equal(coverage.skportFull,34);
+ assert.equal(coverage.skportCaptured,36);
+ assert.equal(coverage.skportFull,35);
  assert.equal(coverage.skportPartial,1);
- assert.deepEqual(coverage.missingSkport,["mimino"]);
+ assert.deepEqual(coverage.missingSkport,[]);
  assert.deepEqual(coverage.pendingDisclosure,["endministrator"]);
  assert.deepEqual(report.priorOfficialImports.slice().sort(),["liino","si","typhoeus"].sort());
  assert.equal(report.newOfficialCaptures,30);
@@ -30,10 +30,10 @@ test("36 operator identities with 35 official profiles preserve the original 202
  assert.equal(report.results.length,30);
  assert.equal(new Set(report.results.map(row=>row.slug)).size,30);
  assert.deepEqual(report.results.map(row=>row.slug).sort(),
-  coverage.rows.filter(row=>row.skportCaptured&&!report.priorOfficialImports.includes(row.id) && !["argent-flow","kay"].includes(row.id)).map(row=>row.id).sort());
+  coverage.rows.filter(row=>row.skportCaptured&&!report.priorOfficialImports.includes(row.id) && !["argent-flow","kay","mimino"].includes(row.id)).map(row=>row.id).sort());
  const now=readJson("src/data/endfield/catalog/v17-operator-import-report.json");
- assert.deepEqual(now.confirmedNew.map(row=>row.slug).sort(),["argent-flow","kay"]);
- assert.deepEqual(now.pending.map(row=>row.slug),["mimino"]);
+ assert.deepEqual(now.confirmedNew.map(row=>row.slug).sort(),["argent-flow","kay","mimino"]);
+ assert.deepEqual(now.pending,[]);
  assert.ok(report.results.every(row=>row.status==="imported"),"Only confirmed captures belong in the report");
 });
 
@@ -64,10 +64,10 @@ test("every published SKPORT profile is paired with its official record and loca
   assert.equal(op.assets.cover,item.assets["skport-cover"].path,row.id+" cover mismatch");
   assert.equal(op.assets.splash,item.assets["skport-illustration"].path,row.id+" illustration mismatch");
  }
- assert.equal(captured.length,35);
+ assert.equal(captured.length,36);
 });
 
-test("now-released Argent Flow and Kay have verified SKPORT data, while Mimino is unreleased",()=>{
+test("released Argent Flow, Kay and Mimino have verified SKPORT data",()=>{
  const argent=roster.operators.find(row=>row.id==="argent-flow");
  assert.equal(argent.availableFrom,"2026-11-05");
  assert.equal(argent.assets.cover,"/images/endfield/operators/argent-flow/cover.webp");
@@ -78,7 +78,8 @@ test("now-released Argent Flow and Kay have verified SKPORT data, while Mimino i
  assert.ok(existsSync("src/data/endfield/operators/kay.extra.json"));
  const mimino=roster.operators.find(row=>row.id==="mimino");
  assert.equal(mimino.availableFrom,"2026-12-16");
- assert.equal(existsSync("src/data/endfield/operators/mimino.json"),false);
+ assert.ok(existsSync("src/data/endfield/operators/mimino.json"));
+ assert.ok(existsSync("src/data/endfield/operators/mimino.extra.json"));
  const end=readJson("src/data/endfield/operators/endministrator.extra.json");
  assert.deepEqual(end.potentials.slice(3).map(row=>row.status),["undisclosed","undisclosed"]);
  assert.deepEqual(end.potentials.slice(3).map(row=>row.effect),["",""]);
@@ -93,7 +94,7 @@ test("now-released Argent Flow and Kay have verified SKPORT data, while Mimino i
 });
 
 test("roster notes correctly distinguish official profile coverage from curated trivia provenance",()=>{
- assert.match(roster.notes,/35\/36/);
+ assert.match(roster.notes,/36\/36/);
  assert.match(roster.notes,/Mimino/);
  assert.match(roster.notes,/sourceQuality/);
  assert.doesNotMatch(roster.notes,/Three complete SKPORT imports are authoritative/);
