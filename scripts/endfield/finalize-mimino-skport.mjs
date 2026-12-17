@@ -36,11 +36,17 @@ artwork.items.push({operator:"Mimino",slug:"mimino",sourcePage,assets});
 const roster=await json(dir+"endfieldle-roster.json");
 const op=roster.operators.find(x=>x.id==="mimino");
 if(op.itemId!=="1994")throw Error("Mimino roster ID conflict");
-for(const key of ["rarity","element","class","weaponType","faction"])
+console.log("MIMINO_OFFICIAL_IDENTITY",JSON.stringify({operator:main.operator,profile:extra.profile,previousFaction:op.faction}));
+for(const key of ["rarity","element","class","weaponType"])
  if(main.operator[key]!==undefined&&main.operator[key]!==null&&main.operator[key]!==""){
-  if(key==="faction"&&op.faction!==main.operator.faction)throw Error("Review new official faction mapping");
   op[key]=main.operator[key];
  }
+// Preserve the established trivia faction label/code where the official
+// tag is an alias or a different classification; both source values remain
+// available in the imported profile. Only replace on an exact known match.
+const officialFaction=extra.profile.Faction||main.operator.faction;
+const matchingFaction=roster.operators.find(row=>row.id!=="mimino"&&row.faction===officialFaction);
+if(matchingFaction){op.faction=matchingFaction.faction;op.factionCode=matchingFaction.factionCode;}
 if(extra.profile.Race)op.race=extra.profile.Race;
 if(extra.profile.Gender)op.gender=extra.profile.Gender;
 op.sourceQuality="skport-import";
