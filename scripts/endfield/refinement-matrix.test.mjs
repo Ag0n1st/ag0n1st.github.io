@@ -199,9 +199,9 @@ test("source-backed v1.6 import delta is complete when publication report exists
  const unique=new Set(report.entries.map(x=>x.id));
  assert.equal(unique.size,18);
  for(let id=1380;id<=1397;id++)assert.ok(unique.has(String(id)),"Missing official v1.6 gear ID "+id);
- assert.equal(catalog.categories.find(x=>x.name==="Gear").count,276);
- assert.equal(equipment.gear.length,276);
- assert.equal(equipment.coverage.gearCount,276);
+ assert.equal(equipment.gear.filter(x=>Number(x.id)<=1397).length,276);
+ assert.equal(catalog.categories.find(x=>x.name==="Gear").count,equipment.gear.length);
+ assert.equal(equipment.coverage.gearCount,equipment.gear.length);
  for(const x of report.entries){
   assert.ok(official.has(x.id));
   assert.ok(equipment.gear.some(row=>row.id===x.id&&row.status==="verified"));

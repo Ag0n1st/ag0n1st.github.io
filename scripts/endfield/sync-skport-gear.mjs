@@ -29,7 +29,7 @@ export function identifyDelta(catalog,rows){
  const old=new Map(catalog.items.map(x=>[x.id,x]));
  const live=new Map(rows.map(x=>[x.id,x]));
  for(const x of old.values())if(x.categories.includes("Gear")&&!live.has(x.id))throw Error("Gear catalogue would remove existing ID "+x.id);
- for(const x of rows){const prior=old.get(x.id);if(prior&&(!prior.categories.includes("Gear")||prior.name!==x.name))throw Error("Gear ID/name conflict "+x.id);}
+ for(const x of rows){const prior=old.get(x.id);if(prior&&!prior.categories.includes("Gear"))throw Error("Gear ID/category conflict "+x.id);}
  return rows.filter(x=>!old.has(x.id));
 }
 export function matchKayGear(provisional,gear){
@@ -48,7 +48,7 @@ async function main(){
  const [catalog,details,terms,provisional]=await Promise.all([read(catalogPath),read(detailPath),read(termPath),read(provisionalPath)]);
  const captures=[];
  const browser=await chromium.launch({headless:true,args:["--no-sandbox","--disable-dev-shm-usage"]});
- let rows,delta,parsed=[],assets=[];
+ let rows,delta,parsed=[],assets=[],nameDifferences=[];
  const oldReport=await read(reportPath).catch(e=>{if(e.code==="ENOENT")return null;throw e;});
  try{
   const context=await browser.newContext({locale:"en-US",viewport:{width:1440,height:900}});
@@ -67,6 +67,9 @@ async function main(){
    await page.waitForTimeout(4500);
   }
   rows=parseGearCatalogue(captures);delta=identifyDelta(catalog,rows);
+  const cachedById=new Map(catalog.items.map(x=>[x.id,x]));
+  nameDifferences=rows.filter(x=>cachedById.has(x.id)&&cachedById.get(x.id).name!==x.name).map(x=>({id:x.id,cached:cachedById.get(x.id).name,live:x.name}));
+  console.log("GEAR_HISTORICAL_NAME_DIFFERENCES",JSON.stringify(nameDifferences));
   console.log("GEAR_CATALOGUE_DELTA",JSON.stringify({official:rows.length,cached:rows.length-delta.length,added:delta.map(({id,name})=>({id,name}))}));
   const known=[...catalog.items,...delta].map(x=>({id:x.id,name:x.name}));
   for(const row of delta){
@@ -134,7 +137,7 @@ async function main(){
  kay=kay.replace("Die neuen v1.7-Ausrüstungsteile sind vorläufig mit Community-Werten hinterlegt. Werte und Freischaltungen stehen bis zum offiziellen SKPORT-Abgleich unter Vorbehalt.","Die v1.7-Ausrüstungsteile sind mit den offiziellen SKPORT-Werten hinterlegt. Herstellungs- und Freischaltungsdaten werden nur angezeigt, soweit sie offiziell bestätigt sind.");
  en=en.replace("New v1.7 gear uses provisional community values. Stats and unlocks remain subject to official SKPORT verification.","The v1.7 gear uses official SKPORT stats. Crafting and unlock information is shown only where officially confirmed.");
  if(/"v17-frontiers-[^"]+"/.test(kay)||/"v17-frontiers-[^"]+"/.test(en))throw Error("Unresolved Kay build references");
- const report={schemaVersion:1,provider:"SKPORT Wiki",snapshot:day,sourcePage:root+"/catalog?mainTypeId=1&subTypeId=4",officialGearCount:rows.length,previousGearCount:oldReport?.previousGearCount??rows.length-delta.length,added:[...new Map([...(oldReport?.added??[]),...assets].map(x=>[x.id,x])).values()],kayGearAliases:aliases,details:parsed.map(g=>({id:g.id,name:g.name,slot:g.gearSlot,level:g.level,set:g.setName,artificing:g.artificingStatus,recipe:g.recipeStatus}))};
+ const report={schemaVersion:1,provider:"SKPORT Wiki",snapshot:day,sourcePage:root+"/catalog?mainTypeId=1&subTypeId=4",officialGearCount:rows.length,previousGearCount:oldReport?.previousGearCount??rows.length-delta.length,added:[...new Map([...(oldReport?.added??[]),...assets].map(x=>[x.id,x])).values()],kayGearAliases:aliases,nameDifferences,details:parsed.map(g=>({id:g.id,name:g.name,slot:g.gearSlot,level:g.level,set:g.setName,artificing:g.artificingStatus,recipe:g.recipeStatus}))};
  await save(catalogPath,catalog);await save(detailPath,details);await save(termPath,terms);await save(reportPath,report);
  await writeFile(kayPath,kay);await writeFile(enPath,en);
  const budget=await endfieldBudget();if(budget.remainingBytes<0)throw Error("Endfield budget exceeded");

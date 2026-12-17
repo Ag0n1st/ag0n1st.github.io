@@ -11,7 +11,8 @@ test("Official gear refresh is additive and rejects missing or conflicting ident
  const captures=[{params:{typeMainId:"1",typeSubId:"4"},catalog:[{id:1,typeSub:[{id:4,name:"Gear",items:[{itemId:42,name:row.name,brief:{cover}}]}]}]}];
  assert.deepEqual(parseGearCatalogue(captures),[row]);assert.throws(()=>parseGearCatalogue([]));
  assert.deepEqual(identifyDelta({items:[]},[row]),[row]);
- assert.throws(()=>identifyDelta({items:[{id:"42",name:"Other",categories:["Gear"]}]},[row]),/conflict/);
+ assert.throws(()=>identifyDelta({items:[{id:"42",name:"Other",categories:["Weapons"]}]},[row]),/conflict/);
+ assert.deepEqual(identifyDelta({items:[{id:"42",name:"Old name",categories:["Gear"]}]},[row]),[],"Existing names stay unchanged pending separate verification");
  assert.throws(()=>identifyDelta({items:[{id:"42",name:row.name,categories:["Gear"]}]},[]),/remove/);
 });
 test("Kay provisional identities resolve only to unique official detail matches",()=>{
