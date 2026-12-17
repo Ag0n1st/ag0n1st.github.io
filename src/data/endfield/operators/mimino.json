@@ -369,7 +369,7 @@
       "name": "Counter-Assault Tactic",
       "type": "Battle Skill",
       "iconUrl": "https://static.skport.com/image/rm42wiki/20261216/6743194780021/6b228a0ce81005d4616f68fc_3eac6ad0.png",
-      "description": "The battle skill has 2 different moves when cast consecutively. Battle Skill MOVE 1 is Zone Marking.\n\nMOVE 1 - Zone Marking: Costs 100 SP. Mimino throws a Portable Defender that temporarily sticks to the target. Casting this skill returns 50 SP and temporarily changes the battle skill to MOVE 2 - Zone Purging.\n\nWhen the Portable Defender sticks to a target, casting the combo skill Concentrating Fusillade can enhance and set off the Portable Defender. The enhanced Portable Defender then explodes after a 1.5s delay to create an Armed DEF-Zone and deals massive Physical DMG and applies 1 stack of  on enemies in a large area of effect (AOE).\n\nMOVE 2 - Zone Purging: Costs 50 SP. Mimino detonates the Portable Defender to create a Temp DEF-Zone, and deals Physical DMG and applies 1 stack of  on enemies in a small AOE.\n\nOperators entering a Temp DEF-Zone or Armed DEF-Zone gain  and .\n\nIf the Portable Defender fails to hit an enemy, it will detonate quickly to deal Physical DMG and apply 1 stack of  on enemies in a small AOE, and create a Temp DEF-Zone.",
+      "description": "The battle skill has 2 different moves when cast consecutively. Battle Skill MOVE 1 is Zone Marking.\n\nMOVE 1 - Zone Marking: Costs 100 SP. Mimino throws a Portable Defender that temporarily sticks to the target. Casting this skill returns 50 SP and temporarily changes the battle skill to MOVE 2 - Zone Purging.\n\nWhen the Portable Defender sticks to a target, casting the combo skill Concentrating Fusillade can enhance and set off the Portable Defender. The enhanced Portable Defender then explodes after a 1.5s delay to create an Armed DEF-Zone and deals massive Physical DMG and applies 1 stack of Vulnerability on enemies in a large area of effect (AOE).\n\nMOVE 2 - Zone Purging: Costs 50 SP. Mimino detonates the Portable Defender to create a Temp DEF-Zone, and deals Physical DMG and applies 1 stack of Vulnerability on enemies in a small AOE.\n\nOperators entering a Temp DEF-Zone or Armed DEF-Zone gain Protection and Physical Amp.\n\nIf the Portable Defender fails to hit an enemy, it will detonate quickly to deal Physical DMG and apply 1 stack of Vulnerability on enemies in a small AOE, and create a Temp DEF-Zone.",
       "metrics": [
         [
           "SP Cost",
@@ -745,7 +745,7 @@
       "name": "Concentrating Fusillade",
       "type": "Combo Skill",
       "iconUrl": "https://static.skport.com/image/rm42wiki/20261216/6743194780021/6b228a0ee81005d4616f68fe_56331367.png",
-      "description": "COMBO TRIGGER: When applying , , , or  on an enemy with a Portable Defender sticking on them.\n\nMimino lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG, then enhances and shoots down the Portable Defender sticking to the enemy.",
+      "description": "COMBO TRIGGER: When applying Lift, Knock Down, Solidification, or Immobilization on an enemy with a Portable Defender sticking on them.\n\nMimino lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG, then enhances and shoots down the Portable Defender sticking to the enemy.",
       "metrics": [
         [
           "Cooldown",
@@ -1031,7 +1031,7 @@
       "name": "Direct LoS Firing",
       "type": "Ultimate",
       "iconUrl": "https://static.skport.com/image/rm42wiki/20261216/6743194780021/6b228a12a03f3aa857d32857_f1525633.png",
-      "description": "Mimino charges forward and applies Force  and temporary  to targets in front of her. She then lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG. The attribute of Will increases the effect of the said .",
+      "description": "Mimino charges forward and applies Force Lift and temporary Physical Susceptibility to targets in front of her. She then lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG. The attribute of Will increases the effect of the said Physical Susceptibility.",
       "metrics": [
         [
           "Ultimate Energy Cost",
@@ -1372,5 +1372,14 @@
         }
       ]
     }
-  ]
+  ],
+  "textRestoration": {
+    "note": "Missing inline status tokens from normalized SKPORT capture restored using corroborating public skill text; all numeric metrics and costs unchanged.",
+    "source": "https://www.prydwen.gg/arknights-endfield/characters/mimino",
+    "originalDescriptions": {
+      "battle": "The battle skill has 2 different moves when cast consecutively. Battle Skill MOVE 1 is Zone Marking.\n\nMOVE 1 - Zone Marking: Costs 100 SP. Mimino throws a Portable Defender that temporarily sticks to the target. Casting this skill returns 50 SP and temporarily changes the battle skill to MOVE 2 - Zone Purging.\n\nWhen the Portable Defender sticks to a target, casting the combo skill Concentrating Fusillade can enhance and set off the Portable Defender. The enhanced Portable Defender then explodes after a 1.5s delay to create an Armed DEF-Zone and deals massive Physical DMG and applies 1 stack of  on enemies in a large area of effect (AOE).\n\nMOVE 2 - Zone Purging: Costs 50 SP. Mimino detonates the Portable Defender to create a Temp DEF-Zone, and deals Physical DMG and applies 1 stack of  on enemies in a small AOE.\n\nOperators entering a Temp DEF-Zone or Armed DEF-Zone gain  and .\n\nIf the Portable Defender fails to hit an enemy, it will detonate quickly to deal Physical DMG and apply 1 stack of  on enemies in a small AOE, and create a Temp DEF-Zone.",
+      "combo": "COMBO TRIGGER: When applying , , , or  on an enemy with a Portable Defender sticking on them.\n\nMimino lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG, then enhances and shoots down the Portable Defender sticking to the enemy.",
+      "ultimate": "Mimino charges forward and applies Force  and temporary  to targets in front of her. She then lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG. The attribute of Will increases the effect of the said ."
+    }
+  }
 }

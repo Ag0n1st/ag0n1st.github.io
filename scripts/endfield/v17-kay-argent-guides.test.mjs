@@ -216,3 +216,10 @@ test("Mimino has official portrait, square icon and horizontal banner",()=>{
  for(const field of ['icon','portrait','banner','cover','splash']) assert.ok(existsSync('public'+row.assets[field]),field);
  for(const key of ['official-icon','official-portrait','skport-illustration']) assert.ok(manifest.assets[key]);
 });
+
+test("Mimino has German skill text and preserved English source metrics",()=>{
+ const loc=json('src/data/endfield/locales/de/mimino.json');
+ assert.equal(loc.sourceSnapshot,'2026-12-17');
+ assert.deepEqual(Object.keys(loc.skills),['basic','battle','combo','ultimate']);
+ assert.ok(Object.values(loc.skills).every(x=>x.description.length>100));
+});

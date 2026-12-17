@@ -334,7 +334,7 @@
       "levels": [
         {
           "name": "Expertise Honing 1",
-          "effect": "Temp DEF-Zone and Armed DEF-Zone grant  with +5% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 0.5s.",
+          "effect": "Temp DEF-Zone and Armed DEF-Zone grant Protection with +5% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 0.5s.",
           "requirements": [
             "Promote to E2 to unlock"
           ],
@@ -351,7 +351,7 @@
         },
         {
           "name": "Expertise Honing 2",
-          "effect": "Temp DEF-Zone and Armed DEF-Zone grant  with +8% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 1.0s.",
+          "effect": "Temp DEF-Zone and Armed DEF-Zone grant Protection with +8% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 1.0s.",
           "requirements": [
             "Promote to E3 to unlock"
           ],
@@ -580,7 +580,7 @@
     {
       "level": 3,
       "name": "Parametric Correction",
-      "effect": "Combo skill Concentrating Fusillade improved: Length of cooldown -2s. Enhanced Portable Defender DMG Multiplier and Armed DEF-Zone  effects are increased to 1.25 times the original."
+      "effect": "Combo skill Concentrating Fusillade improved: Length of cooldown -2s. Enhanced Portable Defender DMG Multiplier and Armed DEF-Zone Protection effects are increased to 1.25 times the original."
     },
     {
       "level": 4,
@@ -590,7 +590,7 @@
     {
       "level": 5,
       "name": "Continuous Suppression",
-      "effect": "Ultimate Direct LoS Firing improved: DMG Multiplier and  effects applied are increased to 1.1 times the original."
+      "effect": "Ultimate Direct LoS Firing improved: DMG Multiplier and Physical Susceptibility effects applied are increased to 1.1 times the original."
     }
   ],
   "materials": {
@@ -674,5 +674,17 @@
         "An Idle Moment Post-Training\nIllustrator: a0ri\nEven a stern, hardworking, and serious-minded elite of the Workers' Guards would get her idle moment after a session of grueling training."
       ]
     ]
-  ]
+  ],
+  "textRestoration": {
+    "note": "Missing inline status tokens restored; numeric effects unchanged.",
+    "source": "https://www.prydwen.gg/arknights-endfield/characters/mimino",
+    "originalEffects": {
+      "talent": [
+        "Temp DEF-Zone and Armed DEF-Zone grant  with +5% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 0.5s.",
+        "Temp DEF-Zone and Armed DEF-Zone grant  with +8% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 1.0s."
+      ],
+      "p3": "Combo skill Concentrating Fusillade improved: Length of cooldown -2s. Enhanced Portable Defender DMG Multiplier and Armed DEF-Zone  effects are increased to 1.25 times the original.",
+      "p5": "Ultimate Direct LoS Firing improved: DMG Multiplier and  effects applied are increased to 1.1 times the original."
+    }
+  }
 }
