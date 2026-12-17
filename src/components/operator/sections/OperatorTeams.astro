@@ -20,7 +20,7 @@ const tagLabels = {f2p:"F2P",casual:"Casual","damage-focus":model.lang==="en"?"D
           <h3>{translateUi("Empfohlene Meta-Teams")}</h3>
 
           {metaTeams.length ? <div class="op-two">{metaTeams.map(team=><article class:list={{"op-cardlet":true,"op-si-main-team":guide.operator==="si"&&team.role==="main-dps"}}>
-            <div class="op-subtitle op-meta-team-heading"><h3 style="margin:0">{team.title}</h3><div class="op-meta-team-labels"><span class="op-chip is-accent">Meta</span><span class="op-chip">{roleLabels[team.role]}</span>{team.tags?.map(tag=><span class:list={{"op-chip":true,"is-accent":tag==="f2p","is-pink":tag==="damage-focus"}} data-team-tag={tag}>{tagLabels[tag]}</span>)}</div></div>
+            <div class="op-subtitle op-meta-team-heading"><h3 style="margin:0">{team.title}</h3><div class="op-meta-team-labels">{team.tags?.includes("f2p") ? <span class="op-chip is-accent" data-team-tag="f2p">F2P</span> : <span class="op-chip is-accent">Meta</span>}<span class="op-chip">{roleLabels[team.role]}</span>{team.tags?.filter(tag=>tag!=="f2p").map(tag=><span class:list={{"op-chip":true,"is-accent":tag==="f2p","is-pink":tag==="damage-focus"}} data-team-tag={tag}>{tagLabels[tag]}</span>)}</div></div>
             <div class="op-team-operators">{team.members.map(member=>{
               const art=teamMemberCard(member);
               return <div class="op-team-slot"><span class="op-team-art">{art.image ? <img src={art.image} loading="lazy" decoding="async" alt="" /> : <span aria-hidden="true">{art.initials}</span>}</span><span class="op-team-name">{displayTeamMember(member)}</span></div>;
