@@ -21,7 +21,7 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Import official released Mimino profile and images
         run: node scripts/endfield/import-public-skport-all.mjs --include-announced
-      - name: Validate provenance and retry Star of Tomorrow public details
+      - name: Validate official profile, retain faction provenance and retry Star of Tomorrow
         run: node scripts/endfield/finalize-mimino-skport.mjs
       - name: Endfield budget
         run: node scripts/endfield/check-budget.mjs
