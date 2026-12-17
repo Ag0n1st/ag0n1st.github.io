@@ -97,8 +97,11 @@ test("both new operator guides provide nine complete sections and bilingual sour
  assert.ok(provisional.items.every(x=>x.officialNumericId===null&&x.identityStatus==="official-numeric-id-unverified"&&x.rows.length>0));
  assert.ok(!provisional.items.some(x=>byId.has(x.id)));
  assert.equal(en.kay.equipment.builds.length,5);
- const expectedBuilds=[["310","2055","2052","1237"],["2057","2055","2052","1237"],["310","2055","302","1237"],["2057","2055","2052","1384"],["1117","1123","1120","1120"]];
+ const expectedBuilds=[["2057","2055","2052","1237"],["310","2055","2052","1237"],["310","2055","302","1237"],["2057","2055","2052","1384"],["1117","1123","1120","1120"]];
  assert.deepEqual(en.kay.equipment.builds.map(x=>x.items),expectedBuilds);
+ assert.deepEqual(en.kay.equipment.builds.map(x=>x.id),["signature","frontiers-energy","frontiers-damage","frontiers-rift","aic-transition"]);
+ assert.equal(en.kay.equipment.builds[1].metaTag,"balanced");
+ assert.equal(en.kay.equipment.builds[2].metaTag,"max-dmg");
  assert.deepEqual([...kay.matchAll(/items: (\[[^\n]+\])/g)].slice(0,5).map(x=>JSON.parse(x[1])),expectedBuilds);
  assert.equal(en.kay.overview.featuredBuildId,"frontiers-energy");
  assert.deepEqual(en.kay.weapons.recommendations.map(x=>x.weaponId),["1996","1995","1032","93"]);
