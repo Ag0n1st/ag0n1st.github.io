@@ -2,7 +2,7 @@
 operator: kay
 displayName: Kay
 status: published
-updatedAt: 2026-11-29
+updatedAt: 2026-12-17
 listing:
   releaseDate: 2026-11-25
   listedAt: 2026-11-29
@@ -47,12 +47,12 @@ skills:
   shipTalents: []
 weapons:
   recommendations:
-    - weaponId: "1996"
-      category: "bis"
-      evaluation: "Sweet Deal ist die beste allgemeine Buff-Waffe: bis zu 9,6 % Team-ANG und 9,6 % Arts-Schaden bei R4 sowie 28,8 % Ultimate-Energiegewinn. Beide Buffs werden durch Kays Combo zuverlässig aktiviert."
     - weaponId: "1995"
       category: "bp"
-      evaluation: "Raid Comet bietet 46,4 % Ultimate-Energiegewinn über das zweite Waffenattribut. Die Team-Buffs sind kleiner, aber eine frühere Ultimate kann den Unterschied ausgleichen. Besonders sinnvoll bei knappen Energie-Breakpoints; zusätzliche Veredelungen sind kein Muss."
+      evaluation: "Meine Hauptempfehlung. Raid Comet ist für Kay vollkommen ausreichend; die höhere ULT-Effizienz unterstützt zuverlässige Rotationen. Die Signature ist nicht nötig."
+    - weaponId: "1996"
+      category: "bis"
+      evaluation: "Sweet Deal ist eine starke Buff-Waffe mit Team-ANG und Arts-Schaden, aber keine Voraussetzung für Kay. Wenn du sie bereits besitzt, nutze das Signature-Setup."
     - weaponId: "1032"
       category: "alternative"
       evaluation: "Camilles Signature Blessing of Lustrous Carmine bietet 28,8 % Ultimate-Energiegewinn und 9,6 % Team-ANG bei R4 ohne Buff-Aufbau. Der Hitze-Schadensbonus hilft Kay nicht, dennoch eine starke Option, falls verfügbar."
@@ -80,45 +80,56 @@ weapons:
         - {weaponId: "1032", rank: 4, performancePercent: 93.8}
         - {weaponId: "1995", rank: 4, performancePercent: 92}
         - {weaponId: "93", rank: 9, performancePercent: 88}
-  generalNotes: "Raid Comet kann trotz kleinerem Buff die praktisch bessere Wahl sein, wenn Sweet Deal eine zusätzliche Fertigkeit oder längere Rotation erzwingt. Offizielle Detailtabellen der neuen Waffen fehlen noch."
+  generalNotes: "Raid Comet ist für Kay vollkommen ausreichend und meine Hauptempfehlung. Sweet Deal bietet stärkere Team-Buffs, ist aber kein notwendiger Pull. Die höhere ULT-Effizienz von Raid Comet kann Rotationen erleichtern. Die Datafield-Werte unten sind modellabhängig und keine allgemeine Pull-Empfehlung."
 equipment:
   builds:
     - id: "frontiers-energy"
-      title: "Frontiers · Ultimate-Energie"
+      title: "Battle Pass · Allrounder"
       role: "support"
       meta: true
       metaTag: "balanced"
-      metaSummary: "Hohe Ultimate-Energieeffizienz bei aktivem Frontiers-Set."
-      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","1237"]
+      metaSummary: "Hauptempfehlung mit Raid Comet: ausgewogene Mischung aus Schaden, Attributen und ULT-Effizienz."
+      items: ["310","2055","2052","1237"]
       availableFromLevel: 70
-      evaluation: "Standardempfehlung für zuverlässige Ultimates und häufige Combos. Drei Frontiers-Teile plus Eternal Xiranite Heavy Slab."
-    - id: "frontiers-rift"
-      title: "Frontiers · Rift Trekker"
+      evaluation: "Meine Hauptempfehlung für die meisten Spieler. Raid Comet reicht für Kay vollkommen aus. Grenzgebiet-Rüstung S1 und Komposit-RHA verbinden Eigenschaden und Attribute mit der ULT-Effizienz der Handschuhe und des Xiranit-Kits. Das 3er-Grenzgebiet-Set bleibt aktiv."
+    - id: "signature"
+      title: "Signature · Sweet Deal"
       role: "support"
       meta: true
-      metaTag: "balanced"
-      metaSummary: "Alternative mit Rift Trekker Silver Blade für zusätzliche Ultimate-Energie."
-      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","1384"]
+      metaSummary: "Empfehlung mit Sweet Deal, wenn du Kays Signature bereits besitzt."
+      items: ["2057","2055","2052","1237"]
       availableFromLevel: 70
-      evaluation: "Alternative aus den Transkripten. Der Silver Blade ersetzt das letzte Kit; die drei Frontiers-Teile bleiben erhalten."
+      evaluation: "Die schwere Stahlplattenrüstung liefert zusätzliche ULT-Effizienz als Ausgleich für die geringere Energieeffizienz der Signature gegenüber Raid Comet. Sweet Deal ist eine starke Option für Team-Buffs, aber keine Voraussetzung für Kay."
     - id: "frontiers-damage"
-      title: "Frontiers · Eigenschaden"
+      title: "Battle Pass · Schadensfokus"
+      role: "support"
+      meta: true
+      metaTag: "max-dmg"
+      metaSummary: "Mehr Combo-Schaden mit Raid Comet, wenn die Ultimate bereits zuverlässig verfügbar ist."
+      items: ["310","2055","302","1237"]
+      availableFromLevel: 70
+      evaluation: "Die nächste Empfehlung nach Allrounder und Signature. Das Grenzgebiet-Funkgerät ersetzt das Komposit-RHA und erhöht den Kombofertigkeitsschaden. Die ULT-Effizienz der Ausrüstung bleibt gegenüber dem Allrounder gleich; der Wechsel lohnt sich, wenn du mehr Eigenschaden statt zusätzlicher Sekundärattribute brauchst."
+    - id: "frontiers-rift"
+      title: "Battle Pass · Heilungsfokus"
+      role: "support"
+      meta: true
+      metaSummary: "Situative Raid-Comet-Alternative mit mehr Beweglichkeit für Heilung und zuverlässiger Ultimate."
+      items: ["2057","2055","2052","1384"]
+      availableFromLevel: 70
+      evaluation: "Wenn du stärker auf Kays Heilung angewiesen bist, nutze die schwere Stahlplattenrüstung und Rissforscher-Silberklinge. Mehr Beweglichkeit und ULT-Effizienz unterstützen die Heilung und Verfügbarkeit ihrer Ultimate; das Grenzgebiet-Set bleibt aktiv."
+    - id: "aic-transition"
+      title: "Übergangs-Setup · AIK-Einsatz"
       role: "support"
       meta: false
-      items: ["310","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","1237"]
-      availableFromLevel: 70
-      evaluation: "Armor T1 statt Steel Plate, wenn die Ultimate bereits rechtzeitig bereit ist. Energiebedarf zuerst prüfen."
-    - id: "frontiers-double-rha"
-      title: "Frontiers · Doppel-RHA"
-      role: "support"
-      meta: false
-      items: ["v17-frontiers-hvy-steel-plate","v17-frontiers-hvy-gauntlets","v17-frontiers-composite-rha","v17-frontiers-composite-rha"]
-      availableFromLevel: 70
-      evaluation: "Weitere Option für mehr persönliche Attribute, insbesondere bei vorgefüllter Ultimate. Weniger Energieeffizienz als mit einem Energie-Kit."
+      items: ["1117","1123","1120","1120"]
+      availableFromLevel: 60
+      evaluation: "Bis zur Freischaltung der passenden Grenzgebiet-Blaupausen: AIK-Einsatzvollharnisch, Einsatzhandschutz und zweimal Einsatzglimmer. Hohe ULT-Effizienz und der 3er-Setbonus machen das Level-60-Setup zu einer guten Übergangslösung."
   progression:
+    - stage: "late"
+      note: "AIK-Einsatz auf Level 60 bis zur Freischaltung der Grenzgebiet-Blaupausen."
     - stage: "endgame"
-      note: "Frontiers (3 Teile) für häufige Combos, dann so viel Ultimate-Energiegewinn wie die Rotation verlangt."
-  generalNotes: "Zielbuild: Frontiers HVY Steel Plate, HVY Gauntlets, Composite RHA und Eternal Xiranite Heavy Slab. Stärke und Beweglichkeit passen zu Kay; wichtiger als etwas Eigenschaden ist eine rechtzeitig verfügbare Ultimate. Als alternatives Kit kommt Frontiers Analyzer in Frage; bei ausreichender Energie kann Armor T1 die Steel Plate ersetzen. Die neuen v1.7-Ausrüstungsteile sind vorläufig mit Community-Werten hinterlegt. Werte und Freischaltungen stehen bis zum offiziellen SKPORT-Abgleich unter Vorbehalt.\n\nEnergieorientierung für typische Rotationen: bis zu 76,1 % aus Frontiers-Gear, zusammen mit Sweet Deal 104,9 % oder Raid Comet 122,5 % (mit einem anderen Kit 103,6 % bzw. 121,2 %). Bei sechs Battle- und sechs Combo-Skills kann Raid Comet den entscheidenden Breakpoint erreichen; mit sieben Combos oder einem zusätzlichen Battle-Skill kann Sweet Deal genügen. FP-Rückgewinnung und Teamrotation verändern die Schwellen. Priorisiere zuverlässige Energie vor kleinen persönlichen Schadensgewinnen."
+      note: "Battle-Pass-Allrounder als Standard; Signature, Schadens- oder Heilungsfokus je nach Waffe und Situation."
+  generalNotes: "Raid Comet ist meine Hauptempfehlung: Kays Signature ist nicht notwendig. Starte mit dem Battle-Pass-Allrounder; Sweet Deal ist eine starke Alternative, falls bereits vorhanden. Für spezielle Situationen folgen Schadensfokus und Heilungsfokus. Bis zur Freischaltung der Grenzgebiet-Blaupausen nutze das AIK-Einsatz-Übergangssetup. Alle vier Endgame-Varianten behalten den 3er-Grenzgebiet-Setbonus. Die Datafield-Waffenvergleiche beschreiben ein eigenes Modell und ersetzen nicht diese praktischen Build-Empfehlungen."
 potentials:
   entries:
     - level: 1

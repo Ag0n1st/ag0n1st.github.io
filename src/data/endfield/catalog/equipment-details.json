@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "source": {
     "provider": "SKPORT Wiki",
-    "snapshot": "2026-10-27",
-    "description": "Official public item/info widgets + rendered default gear Source; earlier records retain their individual capture dates; 18 verified v1.6 Gear items appended."
+    "snapshot": "2026-12-17",
+    "description": "Official public item/info widgets + rendered default gear Source; earlier records retain their individual capture dates; 18 verified v1.6 Gear items appended.; validated new public v1.7 delta on 2026-12-17"
   },
   "coverage": {
-    "requested": 360,
-    "parsed": 360,
-    "verified": 356,
-    "incomplete": 4,
+    "requested": 377,
+    "parsed": 377,
+    "verified": 377,
+    "incomplete": 0,
     "errors": 0,
-    "weaponCount": 84,
-    "gearCount": 276,
-    "standardRecipesVerified": 276,
+    "weaponCount": 86,
+    "gearCount": 291,
+    "standardRecipesVerified": 291,
     "recipeNeedsReview": 0,
     "recipesNotListed": 0
   },
@@ -47715,16 +47715,597 @@
         "provider": "SKPORT Wiki",
         "itemId": "1280",
         "language": "en",
-        "snapshot": "2026-10-15"
+        "snapshot": "2026-12-17"
       },
       "rarity": "6★",
       "kind": "weapon",
-      "weaponType": "Sword",
-      "status": "incomplete",
-      "attributes": [],
-      "tuning": [],
-      "details": [],
-      "potentials": []
+      "weaponType": "Greatsword",
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Jade Vessel",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "51",
+                    "",
+                    "500",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +20",
+                    "1/3",
+                    "Intellect +156",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/3",
+                    "Cryo DMG Dealt +43.3%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Efficacy: Dabbles of Ink",
+                    "ATK +16.0%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +7.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +25.0%.\nThe two effects apply separately and do not stack with themselves.",
+                    "1/4",
+                    "ATK +44.8%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +21.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +70.0%.\nThe two effects apply separately and do not stack with themselves.",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "51",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +20",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "146",
+                    "",
+                    "146",
+                    "",
+                    "[item:122 x5][item:145 x3][item:642 x2200]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    },
+                    {
+                      "id": "642",
+                      "count": 2200
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +20",
+                    "1/3",
+                    "Intellect +36",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/3",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "247",
+                    "",
+                    "247",
+                    "",
+                    "[item:122 x18][item:142 x5][item:642 x8500]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 8500
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +36",
+                    "2/5",
+                    "Intellect +36",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/4",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "348",
+                    "",
+                    "348",
+                    "",
+                    "[item:124 x20][item:138 x5][item:642 x25000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 25000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +36",
+                    "2/6",
+                    "Intellect +52",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/6",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "449",
+                    "",
+                    "449",
+                    "",
+                    "[item:124 x30][item:1289 x16][item:115 x8][item:642 x90000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "1289",
+                      "count": 16
+                    },
+                    {
+                      "id": "115",
+                      "count": 8
+                    },
+                    {
+                      "id": "642",
+                      "count": 90000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +52",
+                    "3/8",
+                    "Intellect +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/7",
+                    "Cryo DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "500",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Intellect [L]",
+                "Cryo DMG [L]",
+                "Efficacy: Dabbles of Ink"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Intellect +20",
+                    "Cryo DMG Dealt +5.6%",
+                    "ATK +16.0%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +7.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +25.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Intellect +36",
+                    "Cryo DMG Dealt +10.0%",
+                    "ATK +19.2%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +9.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +30.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Intellect +52",
+                    "Cryo DMG Dealt +14.4%",
+                    "ATK +22.4%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +10.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +35.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Intellect +68",
+                    "Cryo DMG Dealt +18.9%",
+                    "ATK +25.6%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +12.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +40.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Intellect +84",
+                    "Cryo DMG Dealt +23.3%",
+                    "ATK +28.8%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +13.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +45.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Intellect +100",
+                    "Cryo DMG Dealt +27.8%",
+                    "ATK +32.0%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +15.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +50.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Intellect +116",
+                    "Cryo DMG Dealt +32.2%",
+                    "ATK +35.2%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +16.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +55.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Intellect +132",
+                    "Cryo DMG Dealt +36.7%",
+                    "ATK +38.4%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +18.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +60.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Intellect +156",
+                    "Cryo DMG Dealt +43.3%",
+                    "ATK +44.8%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +21.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +70.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Efficacy: Dabbles of Ink"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "ATK +16.0%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +7.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +25.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "ATK +19.2%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +9.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +30.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "ATK +22.4%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +10.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +35.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "ATK +25.6%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +12.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +40.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "ATK +28.8%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +13.5% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +45.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "ATK +32.0%.\nWhen the wielder applies Immobilization on the enemy, the target enemy suffers DMG Taken +15.0% for 30s.\nWhen the wielder applies Immobilization on the enemy or after the wielder casts an ultimate, the next combo skill cast within 20s gains DMG Dealt +50.0%.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Efficacy: Dabbles of Ink"
+          ]
+        }
+      ]
     },
     {
       "id": "1281",
@@ -47735,16 +48316,597 @@
         "provider": "SKPORT Wiki",
         "itemId": "1281",
         "language": "en",
-        "snapshot": "2026-10-15"
+        "snapshot": "2026-12-17"
       },
       "rarity": "6★",
       "kind": "weapon",
       "weaponType": "Greatsword",
-      "status": "incomplete",
-      "attributes": [],
-      "tuning": [],
-      "details": [],
-      "potentials": []
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Long Heritage",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "49",
+                    "",
+                    "485",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +20",
+                    "1/3",
+                    "Intellect +156",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/3",
+                    "Cryo DMG Dealt +43.3%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Efficacy: Secret History",
+                    "Main attribute +7.0%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +6.0% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +4.0% for 20s.\nThe two effects apply separately and do not stack with themselves.",
+                    "1/4",
+                    "Main attribute +19.6%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +16.8% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +11.2% for 20s.\nThe two effects apply separately and do not stack with themselves.",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "49",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +20",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "142",
+                    "",
+                    "142",
+                    "",
+                    "[item:122 x5][item:145 x3][item:642 x2200]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    },
+                    {
+                      "id": "642",
+                      "count": 2200
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +20",
+                    "1/3",
+                    "Intellect +36",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/3",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "240",
+                    "",
+                    "240",
+                    "",
+                    "[item:122 x18][item:142 x5][item:642 x8500]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 8500
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +36",
+                    "2/5",
+                    "Intellect +36",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +5.6%",
+                    "1/4",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "338",
+                    "",
+                    "338",
+                    "",
+                    "[item:124 x20][item:138 x5][item:642 x25000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 25000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +36",
+                    "2/6",
+                    "Intellect +52",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/6",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "436",
+                    "",
+                    "436",
+                    "",
+                    "[item:124 x30][item:1289 x16][item:1050 x8][item:642 x90000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "1289",
+                      "count": 16
+                    },
+                    {
+                      "id": "1050",
+                      "count": 8
+                    },
+                    {
+                      "id": "642",
+                      "count": 90000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +52",
+                    "3/8",
+                    "Intellect +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +10.0%",
+                    "2/7",
+                    "Cryo DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "485",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect [L]",
+                    "Intellect +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo DMG [L]",
+                    "Cryo DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Intellect [L]",
+                "Cryo DMG [L]",
+                "Efficacy: Secret History"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Intellect +20",
+                    "Cryo DMG Dealt +5.6%",
+                    "Main attribute +7.0%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +6.0% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +4.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Intellect +36",
+                    "Cryo DMG Dealt +10.0%",
+                    "Main attribute +8.4%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +7.2% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +4.8% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Intellect +52",
+                    "Cryo DMG Dealt +14.4%",
+                    "Main attribute +9.8%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +8.4% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +5.6% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Intellect +68",
+                    "Cryo DMG Dealt +18.9%",
+                    "Main attribute +11.2%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +9.6% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +6.4% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Intellect +84",
+                    "Cryo DMG Dealt +23.3%",
+                    "Main attribute +12.6%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +10.8% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +7.2% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Intellect +100",
+                    "Cryo DMG Dealt +27.8%",
+                    "Main attribute +14.0%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +12.0% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +8.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Intellect +116",
+                    "Cryo DMG Dealt +32.2%",
+                    "Main attribute +15.4%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +13.2% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +8.8% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Intellect +132",
+                    "Cryo DMG Dealt +36.7%",
+                    "Main attribute +16.8%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +14.4% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +9.6% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Intellect +156",
+                    "Cryo DMG Dealt +43.3%",
+                    "Main attribute +19.6%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +16.8% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +11.2% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Efficacy: Secret History"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "Main attribute +7.0%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +6.0% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +4.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "Main attribute +8.4%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +7.2% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +4.8% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "Main attribute +9.8%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +8.4% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +5.6% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "Main attribute +11.2%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +9.6% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +6.4% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "Main attribute +12.6%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +10.8% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +7.2% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "Main attribute +14.0%.\nWhen the wielder's battle skill applies Cryo Infliction or Heat Infliction, the wielder gains Cryo DMG Dealt +12.0% for 20s.\nWhen the wielder grants Arts Amp to another operator in the team, the entire team gains Arts DMG Dealt +8.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Efficacy: Secret History"
+          ]
+        }
+      ]
     },
     {
       "id": "1282",
@@ -47755,16 +48917,597 @@
         "provider": "SKPORT Wiki",
         "itemId": "1282",
         "language": "en",
-        "snapshot": "2026-10-15"
+        "snapshot": "2026-12-17"
       },
       "rarity": "6★",
       "kind": "weapon",
       "weaponType": "Sword",
-      "status": "incomplete",
-      "attributes": [],
-      "tuning": [],
-      "details": [],
-      "potentials": []
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Complexed Industry",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "50",
+                    "",
+                    "490",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +20",
+                    "1/4",
+                    "Will +156",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +5.6%",
+                    "1/4",
+                    "Electric DMG Dealt +43.3%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Detonate: Complexed Advantage",
+                    "ATK +7.0%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +15 and Electric DMG Dealt +8.0% for 15.s\nEffects of the same name cannot stack.",
+                    "1/4",
+                    "ATK +19.6%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +42 and Electric DMG Dealt +22.4% for 15s.\nEffects of the same name cannot stack.",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "50",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +20",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +5.6%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "144",
+                    "",
+                    "144",
+                    "",
+                    "[item:122 x5][item:145 x3][item:642 x2200]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    },
+                    {
+                      "id": "642",
+                      "count": 2200
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +20",
+                    "1/3",
+                    "Will +36",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +5.6%",
+                    "1/3",
+                    "Electric DMG Dealt +5.6%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "243",
+                    "",
+                    "243",
+                    "",
+                    "[item:122 x18][item:142 x5][item:642 x8500]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 8500
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +36",
+                    "2/5",
+                    "Will +36",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +5.6%",
+                    "1/4",
+                    "Electric DMG Dealt +10.0%",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "342",
+                    "",
+                    "342",
+                    "",
+                    "[item:124 x20][item:138 x5][item:642 x25000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 25000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +36",
+                    "2/6",
+                    "Will +52",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +10.0%",
+                    "2/6",
+                    "Electric DMG Dealt +10.0%",
+                    "2/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "441",
+                    "",
+                    "441",
+                    "",
+                    "[item:124 x30][item:103 x16][item:127 x8][item:642 x90000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "103",
+                      "count": 16
+                    },
+                    {
+                      "id": "127",
+                      "count": 8
+                    },
+                    {
+                      "id": "642",
+                      "count": 90000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +52",
+                    "3/8",
+                    "Will +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +10.0%",
+                    "2/7",
+                    "Electric DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "490",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Electric DMG [L]",
+                    "Electric DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Will [L]",
+                "Electric DMG [L]",
+                "Detonate: Complexed Advantage"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Will +20",
+                    "Electric DMG Dealt +5.6%",
+                    "ATK +7.0%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +15 and Electric DMG Dealt +8.0% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Will +36",
+                    "Electric DMG Dealt +10.0%",
+                    "ATK +8.4%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +18 and Electric DMG Dealt +9.6% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Will +52",
+                    "Electric DMG Dealt +14.4%",
+                    "ATK +9.8%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +21 and Electric DMG Dealt +11.2% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Will +68",
+                    "Electric DMG Dealt +18.9%",
+                    "ATK +11.2%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +24 and Electric DMG Dealt +12.8% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Will +84",
+                    "Electric DMG Dealt +23.3%",
+                    "ATK +12.6%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +27 and Electric DMG Dealt +14.4% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Will +100",
+                    "Electric DMG Dealt +27.8%",
+                    "ATK +14.0%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +30 and Electric DMG Dealt +16.0% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Will +116",
+                    "Electric DMG Dealt +32.2%",
+                    "ATK +15.4%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +33 and Electric DMG Dealt +17.6% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Will +132",
+                    "Electric DMG Dealt +36.7%",
+                    "ATK +16.8%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +36 and Electric DMG Dealt +19.2% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Will +156",
+                    "Electric DMG Dealt +43.3%",
+                    "ATK +19.6%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +42 and Electric DMG Dealt +22.4% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Detonate: Complexed Advantage"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "ATK +7.0%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +15 and Electric Damage Dealt +8.0% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "ATK +8.4%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +18 and Electric Damage Dealt +9.6% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "ATK +9.8%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +21 and Electric Damage Dealt +11.2% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "ATK +11.2%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +24 and Electric Damage Dealt +12.8% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "ATK +12.6%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +27 and Electric Damage Dealt +14.4% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "ATK +14.0%\nWhen the wielder's combo skill applies Electric Infliction, the wielder gains Arts Intensity +30 and Electric Damage Dealt +16.0% for 15s.\nEffects of the same name cannot stack."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Detonate: Complexed Advantage"
+          ]
+        }
+      ]
     },
     {
       "id": "1283",
@@ -47775,16 +49518,1799 @@
         "provider": "SKPORT Wiki",
         "itemId": "1283",
         "language": "en",
-        "snapshot": "2026-10-15"
+        "snapshot": "2026-12-17"
       },
       "rarity": "6★",
       "kind": "weapon",
       "weaponType": "Sword",
-      "status": "incomplete",
-      "attributes": [],
-      "tuning": [],
-      "details": [],
-      "potentials": []
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Lunar Calling",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "51",
+                    "",
+                    "505",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +20",
+                    "1/3",
+                    "Will +156",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +5.0%",
+                    "1/3",
+                    "ATK +39.0%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Infliction: Coursing Stars",
+                    "Arts Intensity +30.\nWhen wielder's skill applies Electrification, the entire team gains ATK +7.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +12.0% for 20s.\nThe two effects apply separately and do not stack with themselves",
+                    "1/3",
+                    "Arts Intensity +84.\nWhen wielder's skill applies Electrification, the entire team gains ATK +21.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +33.6% for 20s.\nThe two effects apply separately and do not stack with themselves",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "51",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +20",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +5.0%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "148",
+                    "",
+                    "148",
+                    "",
+                    "[item:642 x2200][item:122 x5][item:145 x3]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "642",
+                      "count": 2200
+                    },
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +20",
+                    "1/3",
+                    "Will +36",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +5.0%",
+                    "1/3",
+                    "ATK +5.0%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "250",
+                    "",
+                    "250",
+                    "",
+                    "[item:642 x8500][item:122 x18][item:142 x5]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "642",
+                      "count": 8500
+                    },
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +36",
+                    "2/5",
+                    "Will +36",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +5.0%",
+                    "1/3",
+                    "ATK +9.0%",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "352",
+                    "",
+                    "352",
+                    "",
+                    "[item:642 x25000][item:124 x20][item:138 x5]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "642",
+                      "count": 25000
+                    },
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +36",
+                    "2/6",
+                    "Will +52",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +9.0%",
+                    "2/6",
+                    "ATK +9.0%",
+                    "3/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "454",
+                    "",
+                    "454",
+                    "",
+                    "[item:642 x90000][item:124 x30][item:1289 x16][item:1050 x8]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "642",
+                      "count": 90000
+                    },
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "1289",
+                      "count": 16
+                    },
+                    {
+                      "id": "1050",
+                      "count": 8
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +52",
+                    "3/8",
+                    "Will +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +9.0%",
+                    "2/7",
+                    "ATK +13.0%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "505",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will [L]",
+                    "Will +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ATK [L]",
+                    "ATK +13.0%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Will [L]",
+                "ATK [L]",
+                "Infliction: Coursing Stars"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Will +20",
+                    "ATK +5.0%",
+                    "Arts Intensity +30.\nWhen wielder's skill applies Electrification, the entire team gains ATK +7.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +12.0% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Will +36",
+                    "ATK +9.0%",
+                    "Arts Intensity +36.\nWhen wielder's skill applies Electrification, the entire team gains ATK +9.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +14.4% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Will +52",
+                    "ATK +13.0%",
+                    "Arts Intensity +42.\nWhen wielder's skill applies Electrification, the entire team gains ATK +10.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +16.8% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Will +68",
+                    "ATK +17.0%",
+                    "Arts Intensity +48.\nWhen wielder's skill applies Electrification, the entire team gains ATK +12.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +19.2% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Will +84",
+                    "ATK +21.0%",
+                    "Arts Intensity +54.\nWhen wielder's skill applies Electrification, the entire team gains ATK +13.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +21.6% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Will +100",
+                    "ATK +25.0%",
+                    "Arts Intensity +60.\nWhen wielder's skill applies Electrification, the entire team gains ATK +15.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +24.0% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Will +116",
+                    "ATK +29.0%",
+                    "Arts Intensity +66.\nWhen wielder's skill applies Electrification, the entire team gains ATK +16.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +26.4% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Will +132",
+                    "ATK +33.0%",
+                    "Arts Intensity +72.\nWhen wielder's skill applies Electrification, the entire team gains ATK +18.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +28.8% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Will +156",
+                    "ATK +39.0%",
+                    "Arts Intensity +84.\nWhen wielder's skill applies Electrification, the entire team gains ATK +21.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +33.6% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Infliction: Coursing Stars"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "Arts Intensity +30.\nWhen wielder's skill applies Electrification, the entire team gains ATK +7.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +12.0% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "Arts Intensity +36.\nWhen wielder's skill applies Electrification, the entire team gains ATK +9.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +14.4% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "Arts Intensity +42.\nWhen wielder's skill applies Electrification, the entire team gains ATK +10.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +16.8% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "Arts Intensity +48.\nWhen wielder's skill applies Electrification, the entire team gains ATK +12.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +19.2% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "Arts Intensity +54.\nWhen wielder's skill applies Electrification, the entire team gains ATK +13.5% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +21.6% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "Arts Intensity +60.\nWhen wielder's skill applies Electrification, the entire team gains ATK +15.0% for 20s.\nWhen the wielder consumes Arts Infliction, the wielder gains Electric DMG Dealt +24.0% for 20s.\nThe two effects apply separately and do not stack with themselves"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Infliction: Coursing Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1995",
+      "name": "Raid Comet",
+      "category": "Weapons",
+      "iconPath": "/images/endfield/weapons/1995.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "1995",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "6★",
+      "kind": "weapon",
+      "weaponType": "Polearm",
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Raid Comet",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "49",
+                    "",
+                    "485",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +20",
+                    "1/3",
+                    "Strength +20",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/3",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Detonate: Skybreaker",
+                    "Nature DMG Dealt +7.0%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +12.0% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.0% for 20s.\nThe two effects apply separately and do not stack with themselves.",
+                    "1/4",
+                    "Nature DMG Dealt +7.0%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +12.0% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.0% for 20s.\nThe two effects apply separately and do not stack with themselves.",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "49",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +20",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "142",
+                    "",
+                    "142",
+                    "",
+                    "[item:122 x5][item:145 x3][item:642 x2200]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    },
+                    {
+                      "id": "642",
+                      "count": 2200
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +20",
+                    "1/3",
+                    "Strength +36",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/3",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "240",
+                    "",
+                    "240",
+                    "",
+                    "[item:122 x18][item:142 x5][item:642 x8500]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 8500
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +36",
+                    "2/5",
+                    "Strength +36",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/4",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "338",
+                    "",
+                    "338",
+                    "",
+                    "[item:124 x20][item:138 x5][item:642 x25000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 25000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +36",
+                    "2/6",
+                    "Strength +52",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "1/6",
+                    "Ultimate Gain Efficiency +10.7%",
+                    "2/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "436",
+                    "",
+                    "436",
+                    "",
+                    "[item:124 x30][item:1289 x16][item:1050 x8][item:642 x90000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "1289",
+                      "count": 16
+                    },
+                    {
+                      "id": "1050",
+                      "count": 8
+                    },
+                    {
+                      "id": "642",
+                      "count": 90000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +52",
+                    "3/8",
+                    "Strength +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +10.7%",
+                    "2/7",
+                    "Ultimate Gain Efficiency +15.5%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "485",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "ULT Efficiency [L]",
+                    "Ultimate Gain Efficiency +15.5%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Strength [L]",
+                "ULT Efficiency [L]",
+                "Detonate: Skybreaker"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Strength +20",
+                    "Ultimate Gain Efficiency +6.0%",
+                    "Nature DMG Dealt +7.0%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +12.0% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Strength +36",
+                    "Ultimate Gain Efficiency +10.7%",
+                    "Nature DMG Dealt +8.4%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +14.4% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.4% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Strength +52",
+                    "Ultimate Gain Efficiency +15.5%",
+                    "Nature DMG Dealt +9.8%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +16.8% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.8% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Strength +68",
+                    "Ultimate Gain Efficiency +20.2%",
+                    "Nature DMG Dealt +11.2%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +19.2% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +3.2% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Strength +84",
+                    "Ultimate Gain Efficiency +25.0%",
+                    "Nature DMG Dealt +12.6%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +21.6% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +3.6% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Strength +100",
+                    "Ultimate Gain Efficiency +29.8%",
+                    "Nature DMG Dealt +14.0%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +24.0% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +4.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Strength +116",
+                    "Ultimate Gain Efficiency +34.5%",
+                    "Nature DMG Dealt +15.4%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +26.4 for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +4.4% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Strength +132",
+                    "Ultimate Gain Efficiency +39.3%",
+                    "Nature DMG Dealt +16.8%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +28.8% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +4.8% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Strength +156",
+                    "Ultimate Gain Efficiency +46.4%",
+                    "Nature DMG Dealt +19.6%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +33.6% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +5.6% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Detonate: Skybreaker"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "Nature DMG Dealt +7.0%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +12.0% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "Nature DMG Dealt +8.4%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +14.4% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.4% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "Nature DMG Dealt +9.8%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +16.8% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +2.8% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "Nature DMG Dealt +11.2%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +19.2% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +3.2% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "Nature DMG Dealt +12.6%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +21.6% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +3.6% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "Nature DMG Dealt +14.0%.\nAfter the wielder applies a Nature Burst, the wielder gains Nature DMG Dealt +24.0% for 20s.\nAfter the wielder's skill recovers SP, the entire team gains Arts DMG Dealt +4.0% for 20s.\nThe two effects apply separately and do not stack with themselves."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "//Weapon Skill Name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1996",
+      "name": "Sweet Deal",
+      "category": "Weapons",
+      "iconPath": "/images/endfield/weapons/1996.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "1996",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "6★",
+      "kind": "weapon",
+      "weaponType": "Polearm",
+      "status": "verified",
+      "attributes": [
+        {
+          "tab": "default",
+          "introName": "Sweet Deal",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Max Attributes (Base/Max)",
+                ""
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "51",
+                    "",
+                    "500",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +20",
+                    "1/3",
+                    "Strength +156",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +5.6%",
+                    "1/3",
+                    "Nature DMG Dealt +43.3%",
+                    "9/9"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Flow: Sweetening Function",
+                    "Ultimate Gain Efficiency +18.0%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.0% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +6.0% for 15s.\nThis effect cannot stack.",
+                    "1/4",
+                    "Ultimate Gain Efficiency +50.4%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +5.6% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +16.8% for 15s.\nThis effect cannot stack.",
+                    "9/9"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "tuning": [
+        {
+          "tab": "tab_1766598266224",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Initial Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "51",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +20",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +5.6%",
+                    "1/3",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598279394",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "146",
+                    "",
+                    "146",
+                    "",
+                    "[item:122 x5][item:145 x3][item:642 x2200]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 5
+                    },
+                    {
+                      "id": "145",
+                      "count": 3
+                    },
+                    {
+                      "id": "642",
+                      "count": 2200
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +20",
+                    "1/3",
+                    "Strength +36",
+                    "2/5",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +5.6%",
+                    "1/3",
+                    "Nature DMG Dealt +5.6%",
+                    "1/4",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598285204",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "247",
+                    "",
+                    "247",
+                    "",
+                    "[item:122 x18][item:142 x5][item:642 x8500]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "122",
+                      "count": 18
+                    },
+                    {
+                      "id": "142",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 8500
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +36",
+                    "2/5",
+                    "Strength +36",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +5.6%",
+                    "1/4",
+                    "Nature DMG Dealt +10.0%",
+                    "2/6",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598287784",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "348",
+                    "",
+                    "348",
+                    "",
+                    "[item:124 x20][item:138 x5][item:642 x25000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 20
+                    },
+                    {
+                      "id": "138",
+                      "count": 5
+                    },
+                    {
+                      "id": "642",
+                      "count": 25000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +36",
+                    "2/6",
+                    "Strength +52",
+                    "3/8",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +10.0%",
+                    "2/6",
+                    "Nature DMG Dealt +10.0%",
+                    "2/7",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598291749",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Before Tune (Base/Max)",
+                "",
+                "After Tune (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "449",
+                    "",
+                    "449",
+                    "",
+                    "[item:124 x30][item:99 x16][item:127 x8][item:642 x90000]"
+                  ],
+                  "costs": [
+                    {
+                      "id": "124",
+                      "count": 30
+                    },
+                    {
+                      "id": "99",
+                      "count": 16
+                    },
+                    {
+                      "id": "127",
+                      "count": 8
+                    },
+                    {
+                      "id": "642",
+                      "count": 90000
+                    }
+                  ]
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +52",
+                    "3/8",
+                    "Strength +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +10.0%",
+                    "2/7",
+                    "Nature DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        },
+        {
+          "tab": "tab_1766598294518",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Max Attributes (Base/Max)",
+                "",
+                "Cost"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Base ATK",
+                    "500",
+                    "",
+                    "None"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength [L]",
+                    "Strength +52",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Nature DMG [L]",
+                    "Nature DMG Dealt +14.4%",
+                    "3/9",
+                    ""
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "details": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Strength [L]",
+                "Nature DMG [L]",
+                "Flow: Sweetening Function"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "RANK 1",
+                    "Strength +20",
+                    "Nature DMG Dealt +5.6%",
+                    "Ultimate Gain Efficiency +18.0%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.0% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +6.0% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 2",
+                    "Strength +36",
+                    "Nature DMG Dealt +10.0%",
+                    "Ultimate Gain Efficiency +2.16%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.4% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +7.2% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 3",
+                    "Strength +52",
+                    "Nature DMG Dealt +14.4%",
+                    "Ultimate Gain Efficiency +25.2%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.8% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +8.4% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 4",
+                    "Strength +68",
+                    "Nature DMG Dealt +18.9%",
+                    "Ultimate Gain Efficiency +28.8%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +3.2% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +9.6% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 5",
+                    "Strength +84",
+                    "Nature DMG Dealt +23.3%",
+                    "Ultimate Gain Efficiency +32.4%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +3.6% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +10.8% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 6",
+                    "Strength +100",
+                    "Nature DMG Dealt +27.8%",
+                    "Ultimate Gain Efficiency +36.0%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +4.0% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +12.0% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 7",
+                    "Strength +116",
+                    "Nature DMG Dealt +32.2%",
+                    "Ultimate Gain Efficiency +39.6%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +4.4% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +13.2% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 8",
+                    "Strength +132",
+                    "Nature DMG Dealt +36.7%",
+                    "Ultimate Gain Efficiency +43.2%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +4.8% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +14.4% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "RANK 9",
+                    "Strength +156",
+                    "Nature DMG Dealt +43.3%",
+                    "Ultimate Gain Efficiency +50.4%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +5.6% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +16.8% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Recommended Essence to infuse",
+            "Essence that contains one of the following stats is recommended:"
+          ]
+        }
+      ],
+      "potentials": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "",
+                "Base/Max",
+                "Flow: Sweetening Function"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Potential 1",
+                    "1/4",
+                    "Ultimate Gain Efficiency +18.0%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.0% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +6.0% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 2",
+                    "2/5",
+                    "Ultimate Gain Efficiency +2.16%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.4% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +7.2% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 3",
+                    "3/6",
+                    "Ultimate Gain Efficiency +25.2%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +2.8% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +8.4% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 4",
+                    "4/7",
+                    "Ultimate Gain Efficiency +28.8%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +3.2% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +9.6% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 5",
+                    "5/8",
+                    "Ultimate Gain Efficiency +32.4%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +3.6% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +10.8% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Potential 6",
+                    "6/9",
+                    "Ultimate Gain Efficiency +36.0%.\nAfter the wielder's skill recovers SP, the entire team gains ATK +4.0% for 30s.\nMax stacks for this effect: 3. Duration of each stack is counted separately. Effect only triggers once every 0.1s.\nAfter the wielder's skill applies an Arts Burst, the entire team gains Arts DMG Dealt +12.0% for 15s.\nThis effect cannot stack."
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": [
+            "Flow: Sweetening Function"
+          ]
+        }
+      ]
     }
   ],
   "gear": [
@@ -81439,6 +84965,2078 @@
         "Game progress reaches the [Wuling] region"
       ],
       "recipeVerifiedAt": "2026-10-30"
+    },
+    {
+      "id": "2048",
+      "name": "AIC Fieldwork Mecha-Gloves",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2048.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2048",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Gloves",
+      "setName": "AIC Fieldwork",
+      "level": 60,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "60"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+36"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Main Attribute",
+                    "+55"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+37"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Critical Rate",
+                    "+7.4%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Main Attribute",
+                    "+55",
+                    "+60",
+                    "+66",
+                    "+71"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+37",
+                    "+40",
+                    "+44",
+                    "+48"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Critical Rate",
+                    "+7.4%",
+                    "+8.1%",
+                    "+8.8%",
+                    "+9.6%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer gains DMG Dealt +20% for all types of DMG, 10% DMG Reduction against all types of DMG, and Ultimate Gain Efficiency +10%.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 3000
+          },
+          {
+            "id": "528",
+            "count": 20
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "[Meeting You in the World o'Shrooms] Version Update",
+        "Game progress reaches the [Wuling] region"
+      ]
+    },
+    {
+      "id": "2049",
+      "name": "AIC Fieldwork Mecha-Armor",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2049.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2049",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Armor",
+      "setName": "AIC Fieldwork",
+      "level": 60,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "60"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+48"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Main Attribute",
+                    "+74"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+49"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Critical Rate",
+                    "+4.4%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Main Attribute",
+                    "+74",
+                    "+81",
+                    "+88",
+                    "+96"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+49",
+                    "+53",
+                    "+58",
+                    "+63"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Critical Rate",
+                    "+4.4%",
+                    "+4.9%",
+                    "+5.3%",
+                    "+5.8%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer gains DMG Dealt +20% for all types of DMG, 10% DMG Reduction against all types of DMG, and Ultimate Gain Efficiency +10%.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 3000
+          },
+          {
+            "id": "528",
+            "count": 20
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "[Meeting You in the World o'Shrooms] Version Update",
+        "Game progress reaches the [Wuling] region"
+      ]
+    },
+    {
+      "id": "2050",
+      "name": "AIC Fieldwork Mecha-Slab",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2050.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2050",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Kit",
+      "setName": "AIC Fieldwork",
+      "level": 60,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "60"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+18"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Main Attribute",
+                    "+27"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+18"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Critical Rate",
+                    "+8.8%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Main Attribute",
+                    "+27",
+                    "+29",
+                    "+32",
+                    "+35"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+18",
+                    "+19",
+                    "+21",
+                    "+23"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Critical Rate",
+                    "+8.8%",
+                    "+9.7%",
+                    "+10.6%",
+                    "+11.5%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer gains DMG Dealt +20% for all types of DMG, 10% DMG Reduction against all types of DMG, and Ultimate Gain Efficiency +10%.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 3000
+          },
+          {
+            "id": "528",
+            "count": 20
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "[Meeting You in the World o'Shrooms] Version Update",
+        "Game progress reaches the [Wuling] region"
+      ]
+    },
+    {
+      "id": "2051",
+      "name": "Eternal Xiranite HVY Gauntlets",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2051.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2051",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Gloves",
+      "setName": "Eternal Xiranite",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+42"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will",
+                    "+65"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+43"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+20.5%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Will",
+                    "+65",
+                    "+71",
+                    "+78",
+                    "+84"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+43",
+                    "+47",
+                    "+51",
+                    "+55"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+20.5%",
+                    "+22.6%",
+                    "+24.6%",
+                    "+26.7%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's HP +1000. After the wearer applies Amp, Protection, Susceptibility, or Weakness, other teammates gain DMG Dealt +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2052",
+      "name": "Frontiers Composite RHA",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2052.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2052",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Kit",
+      "setName": "Frontiers",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+21"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+32"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+21"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+20.7%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Agility",
+                    "+32",
+                    "+35",
+                    "+38",
+                    "+41"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+21",
+                    "+23",
+                    "+25",
+                    "+27"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Secondary Attribute",
+                    "+20.7%",
+                    "+22.8%",
+                    "+24.8%",
+                    "+26.9%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's Combo Skill Cooldown Reduction +15%.\n\nAfter the wearer's skill recovers SP, the team gains DMG +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2053",
+      "name": "Frontiers Compressed Slab",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2053.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2053",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Kit",
+      "setName": "Frontiers",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+21"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will",
+                    "+32"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+21"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Arts Intensity",
+                    "+41.4"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Will",
+                    "+32",
+                    "+35",
+                    "+38",
+                    "+41"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+21",
+                    "+23",
+                    "+25",
+                    "+27"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Arts Intensity",
+                    "+41.4",
+                    "+45.5",
+                    "+49.7",
+                    "+53.8"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's Combo Skill Cooldown Reduction +15%.\n\nAfter the wearer's skill recovers SP, the team gains DMG +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2054",
+      "name": "Frontiers LITE Gloves",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2054.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2054",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Gloves",
+      "setName": "Frontiers",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+42"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will",
+                    "+65"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+43"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+20.5%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Will",
+                    "+65",
+                    "+71",
+                    "+78",
+                    "+84"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+43",
+                    "+47",
+                    "+51",
+                    "+55"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+20.5%",
+                    "+22.6%",
+                    "+24.6%",
+                    "+26.7%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's Combo Skill Cooldown Reduction +15%.\n\nAfter the wearer's skill recovers SP, the team gains DMG +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2055",
+      "name": "Frontiers HVY Gauntlets",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2055.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2055",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Gloves",
+      "setName": "Frontiers",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+42"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+65"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+43"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+20.5%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Agility",
+                    "+65",
+                    "+71",
+                    "+78",
+                    "+84"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+43",
+                    "+47",
+                    "+51",
+                    "+55"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+20.5%",
+                    "+22.6%",
+                    "+24.6%",
+                    "+26.7%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's Combo Skill Cooldown Reduction +15%.\n\nAfter the wearer's skill recovers SP, the team gains DMG +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2056",
+      "name": "Frontiers LITE Armor",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2056.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2056",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Armor",
+      "setName": "Frontiers",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+56"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will",
+                    "+87"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+58"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+12.3%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Will",
+                    "+87",
+                    "+95",
+                    "+104",
+                    "+113"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+58",
+                    "+63",
+                    "+69",
+                    "+75"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+12.3%",
+                    "+13.6%",
+                    "+14.8%",
+                    "+16.0%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's Combo Skill Cooldown Reduction +15%.\r\n\r\nAfter the wearer's skill recovers SP, the team gains DMG +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2057",
+      "name": "Frontiers HVY Steel Plate",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2057.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2057",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Armor",
+      "setName": "Frontiers",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+56"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+87"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+58"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+12.3%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Agility",
+                    "+87",
+                    "+95",
+                    "+104",
+                    "+113"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+58",
+                    "+63",
+                    "+69",
+                    "+75"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate Gain Efficiency",
+                    "+12.3%",
+                    "+13.6%",
+                    "+14.8%",
+                    "+16.0%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Artificing Progress",
+                    "None",
+                    "6",
+                    "12",
+                    "20"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: Wearer's Combo Skill Cooldown Reduction +15%.\n\nAfter the wearer's skill recovers SP, the team gains DMG +16% for 15s. This effect cannot stack.",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Gear Template Crate"
+      ]
+    },
+    {
+      "id": "2058",
+      "name": "Rift Trekker Rock Pick",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2058.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2058",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Kit",
+      "setName": "Non-Set",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+21"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+43"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Battle Skill DMG Bonus",
+                    "+43.2%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Strength",
+                    "+43",
+                    "+47",
+                    "+51",
+                    "+55"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Battle Skill DMG Bonus",
+                    "+43.2%",
+                    "+47.5%",
+                    "+51.8%",
+                    "+56.2%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Special Artificing Progress",
+                    "None",
+                    "12",
+                    "24",
+                    "40"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: No Set Effects",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Talosite",
+        "*1",
+        "Exchange"
+      ]
+    },
+    {
+      "id": "2059",
+      "name": "Rift Trekker HVY Gauntlets",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2059.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2059",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Gloves",
+      "setName": "Non-Set",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+42"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Agility",
+                    "+86"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Heat & Nature DMG",
+                    "+20.0%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Agility",
+                    "+86",
+                    "+94",
+                    "+103",
+                    "+111"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Heat & Nature DMG",
+                    "+20.0%",
+                    "+22.0%",
+                    "+24.0%",
+                    "+26.0%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Special Artificing Progress",
+                    "None",
+                    "12",
+                    "24",
+                    "40"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: No Set Effects",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Talosite",
+        "*1",
+        "Exchange"
+      ]
+    },
+    {
+      "id": "2060",
+      "name": "Rift Trekker LITE Wraps",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2060.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2060",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Gloves",
+      "setName": "Non-Set",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+42"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Intellect",
+                    "+86"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Combo Skill DMG Bonus",
+                    "+36.0%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Intellect",
+                    "+86",
+                    "+94",
+                    "+103",
+                    "+111"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Combo Skill DMG Bonus",
+                    "+36.0%",
+                    "+39.6%",
+                    "+43.2%",
+                    "+46.8%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Special Artificing Progress",
+                    "None",
+                    "12",
+                    "24",
+                    "40"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: No Set Effects",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Talosite",
+        "*1",
+        "Exchange"
+      ]
+    },
+    {
+      "id": "2061",
+      "name": "Rift Trekker HVY Plate",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2061.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2061",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Armor",
+      "setName": "Non-Set",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+56"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Strength",
+                    "+115"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Cryo & Electric DMG",
+                    "+12.0%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "*Stat",
+                    "+115",
+                    "+126",
+                    "+138",
+                    "+149"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "*Stat",
+                    "+12.0%",
+                    "+13.2%",
+                    "+14.4%",
+                    "+15.6%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Special Artificing Progress",
+                    "None",
+                    "12",
+                    "24",
+                    "40"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: No Set Effects",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "Talosite",
+        "*1",
+        "Exchange"
+      ]
+    },
+    {
+      "id": "2062",
+      "name": "Rift Trekker LITE Armor",
+      "category": "Gear",
+      "iconPath": "/images/endfield/gear/2062.webp",
+      "source": {
+        "provider": "SKPORT Wiki",
+        "itemId": "2062",
+        "language": "en",
+        "snapshot": "2026-12-17"
+      },
+      "rarity": "5★",
+      "kind": "gear",
+      "gearSlot": "Armor",
+      "setName": "Non-Set",
+      "level": 70,
+      "status": "verified",
+      "artificingStatus": "available",
+      "stats": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Level",
+                "70"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "Defense",
+                    "+56"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Will",
+                    "+115"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Ultimate DMG Bonus",
+                    "+27.0%"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "artificing": [
+        {
+          "tab": "default",
+          "introName": "",
+          "tables": [
+            {
+              "columns": [
+                "Stats",
+                "Default",
+                "Level 1",
+                "Level 2",
+                "Level 3"
+              ],
+              "rows": [
+                {
+                  "cells": [
+                    "*Stat",
+                    "+115",
+                    "+126",
+                    "+138",
+                    "+149"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "*Stat",
+                    "+27.0%",
+                    "+29.7%",
+                    "+32.4%",
+                    "+35.1%"
+                  ],
+                  "costs": []
+                },
+                {
+                  "cells": [
+                    "Special Artificing Progress",
+                    "None",
+                    "12",
+                    "24",
+                    "40"
+                  ],
+                  "costs": []
+                }
+              ]
+            }
+          ],
+          "texts": []
+        }
+      ],
+      "setEffect": "3-piece set effect: No Set Effects",
+      "standardRecipe": {
+        "id": "official-standard",
+        "materials": [
+          {
+            "id": "602",
+            "count": 360
+          },
+          {
+            "id": "1067",
+            "count": 50
+          }
+        ],
+        "source": "SKPORT Wiki / Source"
+      },
+      "recipeStatus": "verified",
+      "acquisitionNotes": [
+        "*1",
+        "Exchange"
+      ]
     }
   ],
   "review": [

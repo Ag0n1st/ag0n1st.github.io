@@ -22,7 +22,7 @@ test("all 18 v1.6 recipes are independently backed by official structured SKPORT
  assert.equal(evidence.recipes.length,18);
  assert.equal(byRecipe.size,18);
  assert.equal(byReport.size,18);
- assert.equal(details.gear.length,276);
+ assert.equal(details.gear.filter(x=>Number(x.id)<2048).length,276);
  assert.equal(report.latestGearCount,276);
  assert.equal(report.count,18);
  for(const id of ids){
@@ -69,11 +69,11 @@ test("the v1.6 import report and normalized catalogue have no stale recipe revie
   verified:18,needsReview:0
  });
  const gear=details.gear;
- assert.equal(details.coverage.gearCount,276);
+ assert.equal(details.coverage.gearCount,291);
  assert.equal(details.coverage.standardRecipesVerified,gear.filter(x=>x.recipeStatus==="verified").length);
  assert.equal(details.coverage.recipeNeedsReview,gear.filter(x=>x.recipeStatus==="needs-review").length);
  assert.equal(details.coverage.recipesNotListed,gear.filter(x=>x.recipeStatus==="not-listed").length);
- assert.equal(details.coverage.standardRecipesVerified,276);
+ assert.equal(details.coverage.standardRecipesVerified,291);
  assert.equal(details.coverage.recipeNeedsReview,0);
  assert.equal(details.coverage.recipesNotListed,0);
  assert.ok(gear.every(x=>x.standardRecipe?.materials?.length>=2));

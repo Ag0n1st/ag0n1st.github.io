@@ -1,7 +1,7 @@
-name: Refresh public SKPORT v1.7 operator and item data
+name: Refresh public SKPORT v1.7 equipment and item catalogue
 on:
   push:
-    branches: [feat/endfield-skport-v17-kay-argent-guides-20261129]
+    branches: [feat/endfield-skport-v17-equipment-20261217]
     paths:
       - ".github/workflows/sync-skport-v17-public.yml"
 permissions:
@@ -24,10 +24,12 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Fetch public official SKPORT catalogue, new Item Files and v1.7 equipment
         run: node scripts/endfield/sync-skport-v17-public.mjs
-      - name: Import official Argent Flow, Kay and any public upcoming Mimino profile
-        run: node scripts/endfield/import-public-skport-all.mjs --include-announced
       - name: Enforce Endfield 100 MB asset budget
         run: node scripts/endfield/check-budget.mjs
+      - name: Build Astro website
+        run: npm run build
+      - name: Enforce 1 GB deployable GitHub Pages site budget
+        run: node scripts/check-pages-budget.mjs
       - name: Commit only normalised public SKPORT data and capped assets to feature branch
         shell: bash
         run: |
@@ -40,6 +42,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Import verified SKPORT v1.7 public operators and item catalogue"
-          git fetch origin feat/endfield-skport-v17-kay-argent-guides-20261129
-          git rebase origin/feat/endfield-skport-v17-kay-argent-guides-20261129
-          git push origin HEAD:feat/endfield-skport-v17-kay-argent-guides-20261129
+          git fetch origin feat/endfield-skport-v17-equipment-20261217
+          git rebase origin/feat/endfield-skport-v17-equipment-20261217
+          git push origin HEAD:feat/endfield-skport-v17-equipment-20261217

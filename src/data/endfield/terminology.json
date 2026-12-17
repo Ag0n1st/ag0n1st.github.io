@@ -2879,7 +2879,7 @@
     "302": {
       "category": "Gear",
       "en": "Frontiers Comm",
-      "de": "Frontiers Comm"
+      "de": "Grenzgebiet-Funkgerät"
     },
     "303": {
       "category": "Gear",
@@ -2919,7 +2919,7 @@
     "310": {
       "category": "Gear",
       "en": "Frontiers Armor T1",
-      "de": "Frontiers Armor T1"
+      "de": "Grenzgebiet-Rüstung S1"
     },
     "311": {
       "category": "Gear",
@@ -6014,7 +6014,7 @@
     "1117": {
       "category": "Gear",
       "en": "AIC Fieldwork Plate",
-      "de": "AIC Fieldwork Plate"
+      "de": "AIK-Einsatzvollharnisch"
     },
     "1118": {
       "category": "Gear",
@@ -6029,7 +6029,7 @@
     "1120": {
       "category": "Gear",
       "en": "AIC Fieldwork Ember",
-      "de": "AIC Fieldwork Ember"
+      "de": "AIK-Einsatzglimmer"
     },
     "1121": {
       "category": "Gear",
@@ -6044,7 +6044,7 @@
     "1123": {
       "category": "Gear",
       "en": "AIC Fieldwork Hands",
-      "de": "AIC Fieldwork Hands"
+      "de": "AIK-Einsatzhandschutz"
     },
     "1124": {
       "category": "Gear",
@@ -6319,7 +6319,7 @@
     "1237": {
       "category": "Gear",
       "en": "Eternal Xiranite Heavy Slab",
-      "de": "Eternal Xiranite Heavy Slab"
+      "de": "Ewiges-Xiranit-„Schwerer Schutz“"
     },
     "1238": {
       "category": "Gear",
@@ -6974,7 +6974,7 @@
     "1384": {
       "category": "Gear",
       "en": "Rift Trekker Silver Blade",
-      "de": "Rift Trekker Silver Blade"
+      "de": "Rissforscher-Silberklinge"
     },
     "1385": {
       "category": "Gear",
@@ -7361,6 +7361,196 @@
       "en": "Star of Tomorrow",
       "de": "Star of Tomorrow"
     },
+    "2003": {
+      "category": "Item Files",
+      "en": "Loquacious Shroom",
+      "de": "Loquacious Shroom"
+    },
+    "2004": {
+      "category": "Item Files",
+      "en": "Fungal King's Dust",
+      "de": "Fungal King's Dust"
+    },
+    "2005": {
+      "category": "Item Files",
+      "en": "Shiny Mycelial Mass",
+      "de": "Shiny Mycelial Mass"
+    },
+    "2006": {
+      "category": "Item Files",
+      "en": "Equprium Gas",
+      "de": "Equprium Gas"
+    },
+    "2007": {
+      "category": "Item Files",
+      "en": "Equiragen",
+      "de": "Equiragen"
+    },
+    "2008": {
+      "category": "Item Files",
+      "en": "Turbid Lucidolite Gas",
+      "de": "Turbid Lucidolite Gas"
+    },
+    "2009": {
+      "category": "Item Files",
+      "en": "Clean Lucidolite Gas",
+      "de": "Clean Lucidolite Gas"
+    },
+    "2010": {
+      "category": "Item Files",
+      "en": "L-Cuprium",
+      "de": "L-Cuprium"
+    },
+    "2011": {
+      "category": "Item Files",
+      "en": "T-Cuprium",
+      "de": "T-Cuprium"
+    },
+    "2012": {
+      "category": "Item Files",
+      "en": "Equprium",
+      "de": "Equprium"
+    },
+    "2013": {
+      "category": "Item Files",
+      "en": "Lucidolite",
+      "de": "Lucidolite"
+    },
+    "2014": {
+      "category": "Item Files",
+      "en": "Luminarite",
+      "de": "Luminarite"
+    },
+    "2015": {
+      "category": "Item Files",
+      "en": "Turbidarite",
+      "de": "Turbidarite"
+    },
+    "2016": {
+      "category": "Item Files",
+      "en": "Equiranite",
+      "de": "Equiranite"
+    },
+    "2017": {
+      "category": "Item Files",
+      "en": "L-Cuprium Part",
+      "de": "L-Cuprium Part"
+    },
+    "2018": {
+      "category": "Item Files",
+      "en": "T-Cuprium Part",
+      "de": "T-Cuprium Part"
+    },
+    "2019": {
+      "category": "Item Files",
+      "en": "Lucidolite Part",
+      "de": "Lucidolite Part"
+    },
+    "2020": {
+      "category": "Item Files",
+      "en": "HC Wuling Battery",
+      "de": "HC Wuling Battery"
+    },
+    "2021": {
+      "category": "Item Files",
+      "en": "CuPKG Luminarite Component",
+      "de": "CuPKG Luminarite Component"
+    },
+    "2022": {
+      "category": "Item Files",
+      "en": "CuPKG Heavy IC",
+      "de": "CuPKG Heavy IC"
+    },
+    "2023": {
+      "category": "Item Files",
+      "en": "Lucidolite Energy Brick",
+      "de": "Lucidolite Energy Brick"
+    },
+    "2024": {
+      "category": "Item Files",
+      "en": "Usurper's Waffle",
+      "de": "Usurper's Waffle"
+    },
+    "2025": {
+      "category": "Item Files",
+      "en": "Fungal King's Blood",
+      "de": "Fungal King's Blood"
+    },
+    "2026": {
+      "category": "Item Files",
+      "en": "Brooding Mushroom",
+      "de": "Brooding Mushroom"
+    },
+    "2027": {
+      "category": "Item Files",
+      "en": "Angry Mushroom",
+      "de": "Angry Mushroom"
+    },
+    "2028": {
+      "category": "Item Files",
+      "en": "Furious Mushroom",
+      "de": "Furious Mushroom"
+    },
+    "2029": {
+      "category": "Item Files",
+      "en": "WOW-FFLE: Fusion Event",
+      "de": "WOW-FFLE: Fusion Event"
+    },
+    "2030": {
+      "category": "Item Files",
+      "en": "The Unicity",
+      "de": "The Unicity"
+    },
+    "2031": {
+      "category": "Valuables Stash",
+      "en": "Origo-Artificing Fluid Mk Ⅰ",
+      "de": "Origo-Artificing Fluid Mk Ⅰ"
+    },
+    "2032": {
+      "category": "Valuables Stash",
+      "en": "Arsenal Defense Crate α: Wild Roamer",
+      "de": "Arsenal Defense Crate α: Wild Roamer"
+    },
+    "2033": {
+      "category": "Valuables Stash",
+      "en": "Weapon Supply: Shroom World",
+      "de": "Weapon Supply: Shroom World"
+    },
+    "2034": {
+      "category": "Valuables Stash",
+      "en": "Arms OC: Casual Roamer",
+      "de": "Arms OC: Casual Roamer"
+    },
+    "2035": {
+      "category": "Valuables Stash",
+      "en": "Arms OC: Floaty Traveler",
+      "de": "Arms OC: Floaty Traveler"
+    },
+    "2036": {
+      "category": "Valuables Stash",
+      "en": "Roaming Wilderpaw HH Permit",
+      "de": "Roaming Wilderpaw HH Permit"
+    },
+    "2037": {
+      "category": "Valuables Stash",
+      "en": "Test Fertilizer Sample",
+      "de": "Test Fertilizer Sample"
+    },
+    "2038": {
+      "category": "Valuables Stash",
+      "en": "Romantic Mushroom",
+      "de": "Romantic Mushroom"
+    },
+    "2039": {
+      "category": "Valuables Stash",
+      "en": "Kay's Token",
+      "de": "Kay's Token"
+    },
+    "2040": {
+      "category": "Valuables Stash",
+      "en": "Mound of Waffles",
+      "de": "Mound of Waffles"
+    },
     "2041": {
       "category": "Facilities",
       "en": "Rebuilding Supply Port",
@@ -7395,6 +7585,81 @@
       "category": "Facilities",
       "en": "Eukaryotic Prince",
       "de": "Eukaryotic Prince"
+    },
+    "2048": {
+      "category": "Gear",
+      "en": "AIC Fieldwork Mecha-Gloves",
+      "de": "AIC Fieldwork Mecha-Gloves"
+    },
+    "2049": {
+      "category": "Gear",
+      "en": "AIC Fieldwork Mecha-Armor",
+      "de": "AIC Fieldwork Mecha-Armor"
+    },
+    "2050": {
+      "category": "Gear",
+      "en": "AIC Fieldwork Mecha-Slab",
+      "de": "AIC Fieldwork Mecha-Slab"
+    },
+    "2051": {
+      "category": "Gear",
+      "en": "Eternal Xiranite HVY Gauntlets",
+      "de": "Eternal Xiranite HVY Gauntlets"
+    },
+    "2052": {
+      "category": "Gear",
+      "en": "Frontiers Composite RHA",
+      "de": "Grenzgebiet-Komposit-RHA"
+    },
+    "2053": {
+      "category": "Gear",
+      "en": "Frontiers Compressed Slab",
+      "de": "Frontiers Compressed Slab"
+    },
+    "2054": {
+      "category": "Gear",
+      "en": "Frontiers LITE Gloves",
+      "de": "Frontiers LITE Gloves"
+    },
+    "2055": {
+      "category": "Gear",
+      "en": "Frontiers HVY Gauntlets",
+      "de": "Schwere Grenzgebiet-Fingerhandschuhe"
+    },
+    "2056": {
+      "category": "Gear",
+      "en": "Frontiers LITE Armor",
+      "de": "Frontiers LITE Armor"
+    },
+    "2057": {
+      "category": "Gear",
+      "en": "Frontiers HVY Steel Plate",
+      "de": "Schwere Grenzgebiet-Stahlplattenrüstung"
+    },
+    "2058": {
+      "category": "Gear",
+      "en": "Rift Trekker Rock Pick",
+      "de": "Rift Trekker Rock Pick"
+    },
+    "2059": {
+      "category": "Gear",
+      "en": "Rift Trekker HVY Gauntlets",
+      "de": "Rift Trekker HVY Gauntlets"
+    },
+    "2060": {
+      "category": "Gear",
+      "en": "Rift Trekker LITE Wraps",
+      "de": "Rift Trekker LITE Wraps"
+    },
+    "2061": {
+      "category": "Gear",
+      "en": "Rift Trekker HVY Plate",
+      "de": "Rift Trekker HVY Plate"
+    },
+    "2062": {
+      "category": "Gear",
+      "en": "Rift Trekker LITE Armor",
+      "de": "Rift Trekker LITE Armor"
     },
     "aic-fieldwork-cqb-armor": {
       "category": "Gear (v1.6 preview)",
