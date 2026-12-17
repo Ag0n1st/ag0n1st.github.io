@@ -2959,6 +2959,21 @@
       "equipment": {
         "builds": [
           {
+            "id": "signature",
+            "title": "Signature · Sweet Deal",
+            "role": "support",
+            "meta": true,
+            "metaSummary": "Recommended with Sweet Deal if you already own Kay's signature.",
+            "items": [
+              "2057",
+              "2055",
+              "2052",
+              "1237"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "The heavy steel plate adds Ultimate Gain Efficiency to compensate for the signature's lower energy efficiency compared with Raid Comet. Sweet Deal offers strong team buffs, but is not a requirement for Kay."
+          },
+          {
             "id": "frontiers-energy",
             "title": "Battle Pass · All-rounder",
             "role": "support",
@@ -2973,21 +2988,6 @@
             ],
             "availableFromLevel": 70,
             "evaluation": "My main recommendation for most players. Raid Comet is all Kay needs. Frontiers Armor T1 and Composite RHA balance personal damage and attributes with Ultimate Gain Efficiency from the gloves and Xiranite kit. The three-piece Frontiers bonus remains active."
-          },
-          {
-            "id": "signature",
-            "title": "Signature · Sweet Deal",
-            "role": "support",
-            "meta": true,
-            "metaSummary": "Recommended with Sweet Deal if you already own Kay's signature.",
-            "items": [
-              "2057",
-              "2055",
-              "2052",
-              "1237"
-            ],
-            "availableFromLevel": 70,
-            "evaluation": "The heavy steel plate adds Ultimate Gain Efficiency to compensate for the signature's lower energy efficiency compared with Raid Comet. Sweet Deal offers strong team buffs, but is not a requirement for Kay."
           },
           {
             "id": "frontiers-damage",

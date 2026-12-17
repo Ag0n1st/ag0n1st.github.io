@@ -6,12 +6,12 @@ import manifest from "../../src/data/endfield/catalog/operator-official-artwork.
 import report from "../../src/data/endfield/catalog/operator-public-import-report.json" with {type:"json"};
 
 const json=path=>JSON.parse(readFileSync(path,"utf8"));
-const fresh=roster.operators.filter(x=>x.id!=="mimino");
+const fresh=roster.operators;
 const source=slug=>"src/data/endfield/operators/"+slug;
 const asset=path=>"public"+path;
-test("35 SKPORT item/info capture pairs, preserving prerelease gate on Mimino",()=>{
+test("36 SKPORT item/info capture pairs including released Mimino",()=>{
  assert.equal(roster.operators.length,36);
- assert.equal(fresh.length,35);
+ assert.equal(fresh.length,36);
  for(const op of fresh){
   const main=json(source(op.id)+".json"),extra=json(source(op.id)+".extra.json");
   assert.equal(main.source.provider,"SKPORT Wiki",op.id);
@@ -31,7 +31,7 @@ test("35 SKPORT item/info capture pairs, preserving prerelease gate on Mimino",(
  assert.equal(roster.operators.find(x=>x.id==="argent-flow").availableFrom,"2026-11-05");
  assert.ok(existsSync(source("argent-flow")+".json"));
  assert.equal(roster.operators.find(x=>x.id==="mimino").availableFrom,"2026-12-16");
- assert.ok(!existsSync(source("mimino")+".json"));
+ assert.ok(existsSync(source("mimino")+".json"));
 });
 test("Endministrator undisclosed potentials are not inferred; Arcane preserves both official spell arrays",()=>{
  const endmin=json(source("endministrator")+".extra.json");
@@ -42,7 +42,7 @@ test("Endministrator undisclosed potentials are not inferred; Arcane preserves b
  assert.deepEqual(arcane.skillVariants.will.map(x=>x.slot),["battle","combo","ultimate"]);
  assert.ok(arcane.skillVariants.will.every(x=>x.upgradeCosts.length===12));
 });
-test("35 real public SKPORT illustrations and covers registered in the same official art manifest",()=>{
+test("36 real public SKPORT illustrations and covers registered in the same official art manifest",()=>{
  let refs=0;
  for(const op of fresh){
   const official=manifest.items.find(x=>x.slug===op.id)||(op.id==="endministrator"
@@ -67,7 +67,7 @@ test("35 real public SKPORT illustrations and covers registered in the same offi
     refs++;
   }
  }
- assert.equal(refs,210);
+ assert.equal(refs,216);
  const arcane=manifest.items.find(x=>x.slug==="arcane");
  for(const slot of ["battle","combo","ultimate"]){
   const record=arcane.assets["skport-skill-"+slot+"-will"];

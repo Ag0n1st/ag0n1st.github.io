@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.111 (Kay: BiS-Waffe zuerst, Battle Pass besonders empfohlen)**. [PR #123](https://github.com/Ag0n1st/ag0n1st.github.io/pull/123) gemergt; CI #50118228488 und [Pages-Deploy #50118873755](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50118873755) erfolgreich.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.113 (Mimino: offizieller Datenimport)**. Kay PR #124 live; Mimino-Profil und Star of Tomorrow erfolgreich aus SKPORT importiert, PR-CI/Deploy noch offen.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge PR #123 (`1678a9f294256965d39ef87782997f03ed35e61c`).
+> **Hauptbranch:** `main`; letzter Feature-Merge PR #124 (`119c8c71ec0e49be081e3647c658ff67c24b2e46`).
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.111:** Kay-Waffenreihenfolge korrigiert und live; offenen Quellenkonflikt Gear 1237 sowie Star of Tomorrow und Mimino-Profildaten separat verifizieren. Fabrik aktiv. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.113:** Mimino-Import validieren und veröffentlichen. Redaktionellen Mimino-Guide erst nach den Empfehlungen des Nutzers erstellen; Quellenkonflikt Gear 1237 separat. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3714,3 +3714,13 @@ Vier Endgame-Setups behalten 3er-Grenzgebiet; Allrounder und Schadensfokus zeige
 Nutzerkorrektur: Die Hauptempfehlung Raid Comet rechtfertigt keine eigenmächtige Umsortierung der Waffen. Ursprüngliche Reihenfolge Sweet Deal (Best in Slot), Raid Comet (Battle Pass), Blessing of Lustrous Carmine, Chimeric Justice wiederhergestellt. Nur Raid Comet erhält optionalen, datengetriebenen Zusatz-Chip „Besonders empfohlen“ / „Especially recommended“ im bestehenden dezenten Cyan-Stil; kein neues Layout und keine weiteren Operatoren markiert. Bestehende fünf Ausrüstungs-Builds, deren Reihenfolge, Datafield-Vergleiche und übrige Waffen unverändert. DE/EN, Schema, Model, Waffenkomponente, Unit-/Browser-Regressionsprüfungen. Keine neuen Assets. CI, beide Budgets, Merge und Pages-Deploy noch zu bestätigen.
 
 **Abschluss §18.111:** CI #50118228488 erfolgreich, 307/307 Tests; spezifische Waffenreihenfolge und exklusiver Raid-Comet-Chip in DE/EN bei 1440/390 px bestätigt. Endfield 48.147.969 / 100.000.000 Byte, dist 51.096.618 / 1.000.000.000 Byte. PR #123 per Squash in main gemergt (`1678a9f294256965d39ef87782997f03ed35e61c`); Pages-Deploy #50118873755 mit erfolgreichen Build- und Deploy-Jobs bestätigt. Keine neuen Assets oder offenen Fehler aus dieser Korrektur.
+
+### 18.112 Kay: Signature-Gear zuerst; Mimino-Datenimport (17.12.2026)
+
+Nutzerkorrektur: Signature-Ausrüstungssetup zuerst, danach Battle Pass Allrounder (Balanced), Schadensfokus (Max. DMG), Heilungsfokus und Übergangssetup. Alle IDs, Texte, Meta-Tags, persönliche Hauptempfehlung/featuredBuildId frontiers-energy und Waffenreihenfolge unverändert. DE/EN, Regressionstests und Browser-QA. Mimino (Release 16.12.2026) und kostenlose Waffe Star of Tomorrow offiziell in die gemeinsame Datenbank aufnehmen, ausdrücklich noch keinen redaktionellen Guide anlegen; Team-/Ausrüstungsempfehlungen folgen vom Nutzer. Getrennte Branches zur unabhängigen Veröffentlichung von Kay. CI/Deploy noch offen.
+
+**Abschluss Kay §18.112:** PR #124 gemergt, Commit 119c8c71ec0e49be081e3647c658ff67c24b2e46. CI #50123070791 vollständig erfolgreich: 307/307 Tests, Reihenfolge Signature zuerst und unveränderte BP-Tags in DE/EN bei 1440/390 px bestätigt. Endfield 48.148.879 / 100.000.000 Byte, dist 51.096.618 / 1.000.000.000 Byte. Pages-Deploy #50123823187 anhand beider erfolgreicher Jobs bestätigt. Mimino separat auf Branch feat/endfield-mimino-skport-20261217: erster Lauf #50123359483 importierte vollständiges Profil und sechs WebPs, stoppte vor Datencommit an abweichender Fraktionsbezeichnung. Wiederholung #50123758936 nach Trennung der offiziellen Profilangaben von kuratierter Endfieldle-Fraktionsklassifikation läuft; noch nicht veröffentlicht.
+
+### 18.113 Mimino: offizieller SKPORT-Datenimport (17.12.2026)
+
+Nutzerauftrag ausschließlich Datenbank, kein Guide. Workflow #50123758936 vollständig erfolgreich, Datencommit 5b2b3d2ff001ede3b7dbf006379e685b260b5a1d. Mimino ID 1994 (5★, Physical Supporter, Handcannon), vier Fertigkeiten mit jeweils 12 Stufen einschließlich M3, fünf Talente, fünf Potenziale, sieben Promotionseinträge, Attribute, Materialien und Kosten in mimino.json/.extra.json; sechs offizielle SKPORT-WebPs (Cover, Illustration, vier Skill-Icons) mit Provenienz im Artwork-Manifest. Offizielles Basic Information: Feline, Female, UWST; der bestehende Endfieldle-Fraktionsname United Workers' Syndicates of Talos II mit Code uwst bleibt als ausgeschriebene Klassifikation erhalten, offizielle Kurzform UWST im Profil unverändert. Kein neuer Banner ohne offizielle Quelle. Vollständige Star of Tomorrow (ID 1997, 5★ Handcannon) Attribute, Tuning, Details und Potenziale aus öffentlichem item/info importiert, bestehendes Icon wiederverwendet. Katalog 1.270 IDs unverändert, alle 87 Waffen- und 291 Gear-Detaildatensätze verifiziert (378). 36/36 Operator-Profile erfasst, Endministrator weiterhin zwei nicht offengelegte Potenziale. Historische Importreports erhalten, separate Mimino-Provenienz und v1.7-Report fortgeschrieben. Import-Gates erfolgreich: Endfield 48.548.059 / 100.000.000 Byte, dist 51.422.453 / 1.000.000.000 Byte (vor finalen Tests). Kay-Korrektur aus main übernommen; historische Coverage-Assertions auf tatsächlichen neuen Stand gebracht, neue Regression für Mimino/Star of Tomorrow und kein Guide. Vollständige CI/Merge/Deploy noch zu bestätigen. Nutzer liefert Team-/Rüstungs-/Waffenempfehlungen vor redaktioneller Guide-Erstellung; keine eigenmächtigen Empfehlungen zu Fluorite oder anderen Operatoren veröffentlicht.

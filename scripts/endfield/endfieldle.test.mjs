@@ -14,17 +14,17 @@ test("exactly seven approved Endfieldle trivia categories, no rarity or traits",
 test("all 36 operator identities match the official catalogue and locally available art",()=>{
  const approvedIds=new Set(items.items.filter(x=>x.categories.includes("Operators")).map(x=>x.id));
  assert.equal(roster.operators.length,36);
- assert.equal(artwork.items.length,36);
+ assert.equal(artwork.items.length,37);
  assert.equal(roster.operators.filter(x=>x.name==="Endministrator").length,1);
- assert.deepEqual(roster.operators.filter(x=>x.sourceQuality==="skport-import").map(x=>x.id).sort(),["kay","liino","si","typhoeus"]);
+ assert.deepEqual(roster.operators.filter(x=>x.sourceQuality==="skport-import").map(x=>x.id).sort(),["kay","liino","mimino","si","typhoeus"]);
  for(const row of roster.operators){
   assert.ok(approvedIds.has(row.itemId),row.name+" missing official catalog identity");
   for(const field of ["icon","portrait"])assert.ok(existsSync("public"+row.assets[field]),row.name+" missing "+field);
   if(row.assets.banner)assert.ok(existsSync("public"+row.assets.banner),row.name+" missing banner");
  }
  assert.equal(roster.operators.filter(x=>x.assets.banner).length,35);
- assert.equal(roster.operators.filter(x=>x.assets.splash).length,35);
- assert.deepEqual(roster.operators.filter(x=>x.assets.splash).map(x=>x.id).sort(),roster.operators.filter(x=>x.id!=="mimino").map(x=>x.id).sort());
+ assert.equal(roster.operators.filter(x=>x.assets.splash).length,36);
+ assert.deepEqual(roster.operators.filter(x=>x.assets.splash).map(x=>x.id).sort(),roster.operators.map(x=>x.id).sort());
  for(const row of roster.operators)if(row.assets.splash){
    assert.ok(existsSync("public"+row.assets.splash),row.id+" missing SKPORT illustration");
    assert.ok(existsSync("public"+row.assets.cover),row.id+" missing SKPORT cover");
