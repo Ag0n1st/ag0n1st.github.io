@@ -1,0 +1,40 @@
+name: Import released Mimino public SKPORT data
+on:
+  push:
+    branches: [feat/endfield-mimino-skport-20261217]
+    paths: [".github/workflows/sync-mimino-skport.yml"]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser and image encoder
+        run: |
+          npm ci
+          npm install --no-save --package-lock=false playwright sharp
+          npx playwright install --with-deps chromium
+      - name: Import official released Mimino profile and images
+        run: node scripts/endfield/import-public-skport-all.mjs --include-announced
+      - name: Validate provenance and retry Star of Tomorrow public details
+        run: node scripts/endfield/finalize-mimino-skport.mjs
+      - name: Endfield budget
+        run: node scripts/endfield/check-budget.mjs
+      - name: Astro build and Pages budget
+        run: |
+          npm run build
+          node scripts/check-pages-budget.mjs
+      - name: Commit verified source data to isolated branch
+        run: |
+          git add src/data/endfield/catalog/ src/data/endfield/operators/mimino.json src/data/endfield/operators/mimino.extra.json src/data/endfield/endfieldle-roster.json public/images/endfield/operators/mimino/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import official released Mimino profile and public weapon details"
+          git fetch origin feat/endfield-mimino-skport-20261217
+          git rebase origin/feat/endfield-mimino-skport-20261217
+          git push origin HEAD:feat/endfield-mimino-skport-20261217
