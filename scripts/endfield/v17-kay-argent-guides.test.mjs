@@ -199,7 +199,7 @@ test("Mimino guide preserves approved priorities, 5-star build and seven teams",
  assert.equal(g.skills.priority.targetLevels.basic,"1");
  assert.deepEqual(g.overview.ratings,{difficulty:1,flexibility:3,accessibility:3});
  assert.equal(g.overview.accessibilityOverride,true);
- assert.deepEqual(g.equipment.builds[0].items,["1134","2051","1136","1136"]);
+ assert.deepEqual(g.equipment.builds[0].items,["1134","2051","1136","1388"]);
  assert.equal(g.weapons.recommendations[0].weaponId,"1997");
  assert.equal(g.teams.meta.length,4);assert.equal(g.teams.more.length,3);
  assert.deepEqual(g.teams.meta.filter(x=>x.tags.includes("f2p")).map(x=>x.id),["endmin-pog","endmin-lifeng"]);
@@ -207,6 +207,13 @@ test("Mimino guide preserves approved priorities, 5-star build and seven teams",
  const de=read("src/content/operator-guides/mimino.md");
  assert.match(de,/status: published/);assert.match(de,/releaseDate: 2026-12-16/);
  assert.ok(de.includes("600 Wille")&&de.includes("24,2 %"));
+  assert.ok(de.includes('"items":["1134","2051","1136","1388"]'));
+  const gear=json("src/data/endfield/catalog/equipment-details.json").gear;
+  const pieces=g.equipment.builds[0].items.map(id=>gear.find(x=>x.id===id));
+  assert.equal(pieces.slice(0,3).filter(x=>x.setName==="Eternal Xiranite").length,3);
+  assert.equal(pieces[3].name,"Pulser Labs Armor Slab");
+  assert.equal(pieces[3].gearSlot,"Kit");
+  assert.deepEqual(pieces[3].stats[0].tables[0].rows.slice(1).map(x=>x.cells[0]),["Will","Strength","ULT Efficiency"]);
  for(const row of [...g.teams.meta,...g.teams.more]) for(const slug of row.members) assert.ok(roster.operators.some(x=>x.id===slug),slug);
 });
 
