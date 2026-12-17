@@ -155,7 +155,11 @@ try{
   }
  }
  const known=Array.from(byId.values()).map(x=>({id:x.id,name:x.name}));
- const newEquipment=missing.filter(x=>x.group==="Weapons"||x.group==="Gear");
+ const verifiedDetailIds=new Set([...details.weapons,...details.gear].filter(x=>x.status==="verified").map(x=>String(x.id)));
+ // Existing catalogue IDs can acquire official detail pages in a later patch.
+ const newEquipment=observed.filter(g=>g.name==="Weapons"||g.name==="Gear")
+  .flatMap(g=>g.items.filter(x=>!verifiedDetailIds.has(x.id))
+   .map(x=>({item:byId.get(x.id),group:g.name})));
  const parsed=[],notReady=[];
  for(const {item,group} of newEquipment){
   const subtype=group==="Weapons"?"2":"4";
@@ -173,6 +177,9 @@ try{
    parsed.push(detail);
   }catch(error){notReady.push({id:item.id,name:item.name,reason:String(error).slice(0,155)})}
  }
+ const refreshedIds=new Set(parsed.map(x=>String(x.id)));
+ details.weapons=details.weapons.filter(x=>!refreshedIds.has(String(x.id)));
+ details.gear=details.gear.filter(x=>!refreshedIds.has(String(x.id)));
  details.weapons.push(...parsed.filter(x=>x.kind==="weapon"));
  details.gear.push(...parsed.filter(x=>x.kind==="gear"));
  for(const bucket of [details.weapons,details.gear])bucket.sort((a,b)=>Number(a.id)-Number(b.id));
