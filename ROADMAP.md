@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.114 (Mimino-Guide)**. PR #125 live; Mimino-Guide DE/EN auf Featurebranch, Artwork-Abruf und CI/Deploy noch offen.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.114 (Mimino-Guide)**. [PR #126](https://github.com/Ag0n1st/ag0n1st.github.io/pull/126) gemergt; CI #50140550468 und [Pages-Deploy #50141267785](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50141267785) erfolgreich.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge PR #125 (`86d06388c4796566cbb111b8440e1b826045292b`).
+> **Hauptbranch:** `main`; letzter Feature-Merge PR #126 (`6d980f574a14d40084c1388d10481f2f7a6cad3a`).
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.114:** Mimino-Guide DE/EN prüfen und veröffentlichen. Übergangsset erst nach Nutzervorgabe; Quellenkonflikt Gear 1237 separat. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.114:** Mimino-Guide DE/EN live; konkretes Übergangsset, bestätigte deutsche Fertigkeitsnamen und eigener Videolink bei Nutzervorgabe ergänzen. Quellenkonflikt Gear 1237 separat. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3734,3 +3734,5 @@ Nutzerfreigabe für vollständigen Guide DE/EN. Erste 5★-Guide-Darstellung (Go
 Artwork-Lauf #50138201463 erfolgreich: offizielles Mimino-Icon (120×120) und vertikales Portrait (303×386) aus der offiziellen GRYPHLINE-Operatorseite, horizontales Banner (900×352) von Endfield Talos Wiki, jeweils lokale WebPs und Provenienz; SKPORT-Splash und Skill-Icons bleiben. Kein eigener Videolink verifiziert.
 
 Deutsche Beschreibungen/Metric-Labels und Potenzial-/Talent-Übersetzung ergänzt, offizielle englische Namen bis zur Bestätigung der deutschen Ingame-Namen erhalten. Fehlende eingebettete Statusbegriffe im normalisierten englischen SKPORT-Text anhand öffentlich verifizierter Prydwen-/Icy-Veins-Effekttexte wiederhergestellt, ursprüngliche Textstellen und Quelle separat in JSON dokumentiert, alle Zahlen unverändert.
+
+**Abschluss §18.114:** PR #126 in main gemergt (`6d980f574a14d40084c1388d10481f2f7a6cad3a`). CI #50140550468 erfolgreich: 311/311 Tests, Browser-QA bei 1440/390 px in DE/EN mit 5★-Darstellung, F2P-Tags, sieben Teams, freigegebenem Build, verifiziertem Banner und 5/3/3-Rating. Budget Endfield 48.739.497 / 100.000.000 Byte, GitHub Pages dist 52.087.718 / 1.000.000.000 Byte. Produktionslauf #50141267785: Build und Deployment erfolgreich bestätigt. Keine offenen Implementierungsfehler; Übergangsset, deutsche Ingame-Namen und eigener Videolink bleiben bis zur Bestätigung offen.
