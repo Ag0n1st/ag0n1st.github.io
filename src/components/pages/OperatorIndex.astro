@@ -41,7 +41,7 @@ const l=(de:string,en:string)=>isEn?en:de;
           <div class="op-card-info">
             <h2>{isEn?operator.name:operator.nameDe}</h2>
             <div class="op-chip-row">
-              <span class="op-chip is-pink">{operator.game ? operator.game.rarity + "★" : l("[Seltenheit]","[Rarity]")}</span>
+              <span class:list={{"op-chip":true,"is-five-star":operator.game?.rarity===5,"is-pink":operator.game?.rarity!==5}}>{operator.game ? operator.game.rarity + "★" : l("[Seltenheit]","[Rarity]")}</span>
               <span class="op-chip">{gameTerm(operator.game?.class,lang) || l("[Klasse]","[Class]")}</span>
               <span class="op-chip op-element-chip" data-element={operator.game?.element?.toLowerCase()}>{gameTerm(operator.game?.element,lang) || l("[Element]","[Element]")}</span>
               <span class="op-chip">{gameTerm(operator.game?.weaponType,lang) || l("[Waffentyp]","[Weapon type]")}</span>

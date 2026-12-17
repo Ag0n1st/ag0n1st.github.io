@@ -3172,6 +3172,287 @@
         ]
       },
       "guideVideo": {}
+    },
+    "mimino": {
+      "overview": {
+        "summary": "Mimino is a 5-star Supporter for Physical teams. She combines Physical Amp, Susceptibility, Protection and Vulnerability stacks with an exceptionally useful support handcannon. Both she and Star of Tomorrow are available at P5 from the giveaway event starting 16 December 2026.",
+        "traits": [
+          "Amp",
+          "Physical Susceptibility",
+          "Protect",
+          "Lift"
+        ],
+        "strengths": [
+          "Both Mimino and her signature weapon can be claimed at P5 for free during the giveaway.",
+          "Physical Amp, Susceptibility, Protection and additional Vulnerability stacks in one slot.",
+          "Combo detonation costs effectively only 50 SP and reliably activates the weapon and Xiranite team buffs.",
+          "Easy to learn and strong synergy with Endministrator, Chen and Mi Fu; the weapon is useful on other operators too."
+        ],
+        "weaknesses": [
+          "Primarily designed for Physical damage; her own Amp and Susceptibility lose value outside that role.",
+          "The large DEF-Zone needs an appropriate status trigger, and the Combo Skill still has a 19s cooldown at P3/M3.",
+          "High Ultimate energy demand and low personal stagger; mobile enemies and short buff windows require timing."
+        ],
+        "ratings": {
+          "difficulty": 1,
+          "flexibility": 3,
+          "accessibility": 3
+        },
+        "accessibilityOverride": true,
+        "accessibilityNote": "Both operator and weapon are free at P5 during the giveaway. The Meta setup requires level-70 gear and unlocked blueprints, but simpler Will/Ultimate Gain Efficiency pieces can work in the meantime. Overall accessibility is 3/5; a specific transitional build will follow.",
+        "featuredBuildId": "xiranite-support",
+        "partners": [
+          "endministrator",
+          "chen-qianyu",
+          "pogranichnik",
+          "lifeng",
+          "mi-fu"
+        ]
+      },
+      "operatorKit": {
+        "playstyle": "Mimino attaches a Portable Defender to an enemy. Her first Battle Skill costs 100 SP, returns 50 SP and unlocks the second cast. Manual detonation costs another 50 SP. Prefer triggering the Combo Skill by applying Lift, Knock Down, Solidification or Immobilization to the marked enemy. The enhanced detonation follows after 1.5s, creates a larger zone for 10s and adds Vulnerability. Manual detonation produces a small 3s zone. Both zones grant Protection and Physical Amp. Keep your carry inside the zone and set up buffs before a major Crush. Her Ultimate forcibly Lifts and applies Physical Susceptibility for 12s. The scaling caps at 600 Will. Her zones also support stamina recovery; SP refunds help long fights but can reduce Ultimate energy generation."
+      },
+      "skills": {
+        "priority": {
+          "order": [
+            "combo",
+            "battle",
+            "ultimate",
+            "basic"
+          ],
+          "comparisons": [
+            ">",
+            "=",
+            ">"
+          ],
+          "targetLevels": {
+            "combo": "M3",
+            "battle": "M3",
+            "ultimate": "M3",
+            "basic": "1"
+          }
+        },
+        "active": {
+          "basic": "Leave at level 1. Mimino supports off-field; Basic Attack levels do not increase her team buffs. The Final Strike adds 16 stagger and ranged attacks can occasionally help against mobile enemies.",
+          "battle": "M3 maximises the base Physical Amp and Protection values. Marking costs 100 SP and refunds 50. Prefer the enhanced Combo detonation: a 10s rather than 3s zone, with 10% Physical Amp at M3 instead of 7%. The Vulnerability stack prepares the next Crush. Detonate manually only if a trigger is unavailable or immediate detonation is needed.",
+          "combo": "Top priority: M3 reduces cooldown to 21s and P3 brings it to 19s. Lift, Knock Down, Solidification or Immobilization on a marked target triggers it. Without a forced status, the first Vulnerability stack does not automatically count as Lift. The Combo enhances the Defender, whose detonation after 1.5s creates the large DEF-Zone. Keep this skill available as often as possible.",
+          "ultimate": "M3 is equally important as Battle Skill. Costs 130 Energy, or 117 with P4; 12s Susceptibility and forced Lift. The 10% base value gains 0.02 percentage points per Will, capped at another 12% at 600 Will. That means 22% before P5 and 24.2% at P5. Use before the damage window, not after Crush."
+        },
+        "combatTalents": [
+          {
+            "talentId": "pre-ops-mobilization",
+            "evaluation": "Up to 30% stamina regeneration inside the zone including P1. Useful in movement-heavy rotations, but not a damage buff."
+          },
+          {
+            "talentId": "expertise-honing",
+            "evaluation": "Extra Protection and up to 1s persistence after leaving the zone; improves survivability but does not replace healing."
+          }
+        ],
+        "shipTalents": []
+      },
+      "weapons": {
+        "recommendations": [
+          {
+            "weaponId": "1997",
+            "category": "bis",
+            "evaluation": "Best in Slot and free at P5 from the giveaway. Strength, Ultimate Gain Efficiency and the Secondary Attribute bonus help Mimino reach 600 Will and use her Ultimate reliably. At maximum weapon rank: 37.1% Ultimate Gain Efficiency, 14% Secondary Attribute and up to 18.2% Physical and Arts DMG for the entire team for 20s after Vulnerability or Arts Infliction. The effect does not stack."
+          }
+        ],
+        "comparisons": [],
+        "generalNotes": "Star of Tomorrow is one of the most valuable support handcannons in the game: the team bonus is not restricted to Physical damage. Fluorite can activate it with Nature Infliction and benefit from its stats as well. Choose which operator carries the available weapon depending on your team. There is currently little reason to invest in an alternative for Mimino. Free availability is tied to the giveaway, not guaranteed indefinitely."
+      },
+      "equipment": {
+        "builds": [
+          {
+            "id": "xiranite-support",
+            "title": "Eternal Xiranite · Support",
+            "role": "support",
+            "meta": true,
+            "metaTag": "max-buffs",
+            "metaSummary": "My main recommendation: four Eternal Xiranite pieces, 600+ Will and high Ultimate Gain Efficiency without investing in unnecessary personal damage.",
+            "items": [
+              "1134",
+              "2051",
+              "1136",
+              "1136"
+            ],
+            "availableFromLevel": 70,
+            "evaluation": "Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets and two Eternal Xiranite Bracing Slabs. Prioritise artificing for Will, Secondary Attribute and Ultimate Gain Efficiency. A later test reached 602 Will before fully upgrading the weapon; the earlier screenshots show 582. Exact stats depend on operator level, weapon rank and artificing. Aim for at least 600 Will to cap her Ultimate's Susceptibility. More Will beyond that is unnecessary for this effect."
+          }
+        ],
+        "progression": [
+          {
+            "stage": "late",
+            "note": "Until the blueprints are available, use existing Will and Ultimate Gain Efficiency pieces; no fixed transitional set yet."
+          },
+          {
+            "stage": "endgame",
+            "note": "Secure 600 Will, then prioritise Ultimate Gain Efficiency for reliable buff windows."
+          }
+        ],
+        "generalNotes": "Eternal Xiranite grants 1,000 HP and 16% DMG to other teammates for 15s when Mimino applies Amp, Protection, Susceptibility or Weakness. It does not stack; three pieces are sufficient, while four make sense here because of their individual stats. In most recommended teams I would give the set to Mimino, even if Lifeng could also carry it. If 600 Will is already secure without the second Bracing Slab and her Ultimate arrives late, try a Pulser Labs Armor Slab as a situational kit swap. This is not an equally tested main recommendation and must not drop Will below 600. Before the Meta set is unlocked, prioritise Will and Ultimate Gain Efficiency on available gear; a specific transitional setup will follow."
+      },
+      "potentials": {
+        "entries": [
+          {
+            "level": 1,
+            "evaluation": "An extra 5 percentage points of stamina regeneration in the zone; useful but not a major damage gain."
+          },
+          {
+            "level": 2,
+            "evaluation": "15 Strength and 8% personal Physical DMG. Less relevant for her support role; no additional Will."
+          },
+          {
+            "level": 3,
+            "evaluation": "Very important: Combo cooldown −2s (21 → 19s at M3), enhanced detonation and large-zone Protection ×1.25."
+          },
+          {
+            "level": 4,
+            "evaluation": "Very important for rotations: Ultimate cost 130 → 117 Energy. Makes regular buff windows easier to reach."
+          },
+          {
+            "level": 5,
+            "evaluation": "Ultimate damage and Physical Susceptibility ×1.1. At M3 and 600 Will, Susceptibility reaches 24.2%. All potentials are free during the giveaway."
+          }
+        ],
+        "comparisons": []
+      },
+      "teams": {
+        "introduction": "Mimino primarily fits Physical teams. Two variants with no banner-limited operators apart from the free Mimino stand out: Pogranichnik for comfortable SP rotations, and Lifeng for stronger burst windows. Mi Fu can replace Endmin if you own her. The three experimental teams are listed separately.",
+        "roles": [
+          "support"
+        ],
+        "meta": [
+          {
+            "id": "endmin-pog",
+            "title": "Endmin · Casual",
+            "role": "support",
+            "members": [
+              "endministrator",
+              "chen-qianyu",
+              "mimino",
+              "pogranichnik"
+            ],
+            "tags": [
+              "f2p",
+              "casual"
+            ],
+            "evaluation": "Fully F2P all-rounder without limited banner operators. Chen and Mimino build Vulnerability; Endmin converts it into powerful Crush damage with crystallisation. Pogranichnik restores SP and makes long fights comfortable, at the cost of another offensive buffer. The aim is consistency rather than the fastest clears."
+          },
+          {
+            "id": "endmin-lifeng",
+            "title": "Endmin · Damage focus",
+            "role": "support",
+            "members": [
+              "endministrator",
+              "chen-qianyu",
+              "mimino",
+              "lifeng"
+            ],
+            "tags": [
+              "f2p",
+              "damage-focus"
+            ],
+            "evaluation": "My F2P option for high damage. Lifeng adds Vulnerability stacks and Susceptibility. His Link effect boosts Endmin's decisive Battle Skill; together with crystallisation, Mimino's buffs and a strong Crush, this creates high burst damage. SP management and buff timing matter more than with Pogranichnik."
+          },
+          {
+            "id": "mifu-pog",
+            "title": "Mi Fu · Casual",
+            "role": "support",
+            "members": [
+              "mi-fu",
+              "chen-qianyu",
+              "mimino",
+              "pogranichnik"
+            ],
+            "tags": [
+              "casual"
+            ],
+            "evaluation": "Mi Fu replaces Endmin as the Physical carry. Her strong Final Strikes help build stagger; Chen and Mimino support Vulnerability mechanics while Pogranichnik supplies SP. Only one limited event operator makes it relatively accessible, but it is not a fully F2P team."
+          },
+          {
+            "id": "mifu-lifeng",
+            "title": "Mi Fu · Damage focus",
+            "role": "support",
+            "members": [
+              "mi-fu",
+              "chen-qianyu",
+              "mimino",
+              "lifeng"
+            ],
+            "tags": [
+              "damage-focus"
+            ],
+            "evaluation": "The more offensive Mi Fu variant. Lifeng adds Vulnerability, Susceptibility and Link; apply buffs before Mi Fu's key skills. Less SP comfort than Pogranichnik. Only one limited event operator."
+          }
+        ],
+        "more": [
+          {
+            "id": "shatter",
+            "title": "Shatter · Experimental",
+            "role": "support",
+            "members": [
+              "mimino",
+              "endministrator",
+              "alesh",
+              "estella"
+            ],
+            "tags": [
+              "experimental"
+            ],
+            "note": "Community suggestion, not personally tested yet. Alesh and Estella support Cryo/Solidification and Lift, Mimino supplies Physical buffs and Vulnerability, and Endmin exploits the status mechanics. Solidification plus a Physical status can trigger Shatter. Test whether Combo, Shatter and buff windows align reliably."
+          },
+          {
+            "id": "mifu-rossi-si",
+            "title": "Mi Fu · Rossi & Si",
+            "role": "support",
+            "members": [
+              "mi-fu",
+              "rossi",
+              "mimino",
+              "si"
+            ],
+            "tags": [
+              "experimental"
+            ],
+            "note": "Playable experimental combination: Si can provide Immobilization for Mimino's Combo, while Rossi and Mi Fu exploit Physical damage windows. I generally prefer these operators in more specialised teams; not a primary Meta recommendation."
+          },
+          {
+            "id": "argent-flow",
+            "title": "Argent Flow · Experimental",
+            "role": "support",
+            "members": [
+              "mimino",
+              "argent-flow",
+              "gilberta",
+              "pogranichnik"
+            ],
+            "tags": [
+              "experimental"
+            ],
+            "note": "Community suggestion without personal testing. Argent Flow can combine Physical status mechanics with Arts gameplay, Gilberta supplies Nature and forced Lift, and Pogranichnik restores SP. Mimino's Physical buffs only benefit the relevant damage portions; her weapon buff also benefits Arts damage. Whether this beats other team options remains open."
+          }
+        ]
+      },
+      "gameplay": {
+        "pending": false,
+        "explanation": "1. Mark the enemy with Mimino's Battle Skill. 2. Use Chen to apply an actual Lift or another valid status and trigger Mimino's Combo. 3. Allow for the 1.5s enhanced detonation delay, build Vulnerability and stay inside the large DEF-Zone. 4. Use Mimino's Ultimate before the burst; mark first if its forced Lift should trigger the Combo. 5. Prepare Endmin's crystallisation and execute Crush with sufficient stacks inside the buff window. With Lifeng, time Link for the decisive Battle Skill; with Pogranichnik, use SP recovery for repeated rotations. Adapt the sequence to cooldowns, stagger and enemy movement. High SP recovery does not automatically mean sufficient Ultimate energy.",
+        "showcases": []
+      },
+      "conclusion": {
+        "verdict": "Mimino is one of the most valuable free additions for Physical teams. Her effects are clear, her gameplay is straightforward and the F2P team around Endmin and Chen is already compelling. Star of Tomorrow is even more remarkable: a free support weapon that remains interesting beyond her own teams.",
+        "recommendation": "recommended",
+        "pullAdvice": "Complete the giveaway event and claim both rewards at P5; no pulls required.",
+        "recommendedFor": [
+          "Anyone with Physical teams, especially Endmin and Mi Fu.",
+          "F2P players and anyone seeking a strong support handcannon for Mimino or Fluorite."
+        ],
+        "skipIf": [
+          "Players using exclusively Arts teams do not need to build Mimino immediately. Still claim the free weapon and operator."
+        ],
+        "closingNote": "No additional pulls are necessary. Her biggest value comes from the right team and a reliable Ultimate, not personal damage."
+      },
+      "guideVideo": {}
     }
   }
 }

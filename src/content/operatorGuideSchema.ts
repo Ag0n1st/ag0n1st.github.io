@@ -112,6 +112,7 @@ const team = z.object({
   title: z.string().trim().min(1),
   role: role,
   // Endfield-Teams: exakt vier Operatoren inkl. des Guide-Operators.
+  tags: z.array(z.enum(["f2p","casual","damage-focus","experimental"])).max(4).default([]),
   members: operatorParty.refine(members => new Set(members).size === 4, "Ein Team benötigt vier unterschiedliche Operatoren."),
   buildId: identifier.optional(),
   note: text.optional(),
@@ -226,6 +227,7 @@ export const operatorGuideSchema = z.object({
       accessibility: z.number().int().min(1).max(5).optional(),
     }).default({}),
     featuredBuildId: identifier.optional(),
+    accessibilityOverride: z.boolean().default(false),
     accessibilityNote: text.optional(),
     partners: z.array(identifier).default([]),
   }).default({}),

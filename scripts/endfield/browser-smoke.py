@@ -737,7 +737,7 @@ def smoke_i18n(page, base_url, width):
         verify(cards.count()==3,label+": "+locale+" homepage contains three newest guides")
         hrefs=cards.locator("a.guide-teaser-link").evaluate_all("(els)=>els.map(el=>new URL(el.href).pathname)")
         expected=([prefix+"/endfield/operatoren/" if locale=="de" else prefix+"/endfield/operators/"])
-        expected=[expected[0]+slug+"/" for slug in (["kay","minghe","si"] if locale=="de" else ["kay","argent-flow","si"])]
+        expected=[expected[0]+slug+"/" for slug in (["mimino","kay","minghe"] if locale=="de" else ["mimino","kay","argent-flow"])]
         verify(hrefs==expected,label+": "+locale+" latest guides in order with direct localized links")
         verify(cards.locator(".guide-teaser-category").count()==3,
                label+": every latest guide has right-side category tile")
@@ -757,7 +757,7 @@ def smoke_i18n(page, base_url, width):
         guide_cards=page.locator(".endfield-guide-teasers .guide-teaser-card")
         verify(guide_cards.count()==3,label+": "+locale+" Endfield overview lists three guides")
         verify(guide_cards.locator("a").first.get_attribute("href")==expected[0],
-               label+": "+locale+" Endfield overview newest Kay card opens same-locale guide")
+               label+": "+locale+" Endfield overview newest Mimino card opens same-locale guide")
         page.goto(base_url+expected[0])
         verify(page.locator("#ausruestung h2").first.inner_text()==
                ("Ausrüstung" if locale=="de" else "Gear"),
@@ -923,11 +923,21 @@ def smoke_i18n(page, base_url, width):
         }""")
         verify(colors.get("electric",colors.get("electro"))=="rgb(255, 233, 133)" and heat_color=="rgb(255, 154, 159)",
                label+": "+lang+" Electro yellow and Heat red before hover")
-        verify(page.locator(".op-grid .op-card").count()==5 and
-               page.locator(".op-grid .op-card").nth(0).locator("h2").inner_text()=="Kay" and
-               page.locator(".op-grid .op-card").nth(1).locator("h2").inner_text()==("Silberfluss" if lang=="de" else "Argent Flow") and
-               page.locator(".op-grid .op-card").nth(1).get_attribute("href")==prefix+("/endfield/operatoren/minghe/" if lang=="de" else "/endfield/operators/argent-flow/"),
-               label+": "+lang+" newest Kay and Argent Flow guides have correct release order and localized slug")
+        verify(page.locator(".op-grid .op-card").count()==6 and
+               page.locator(".op-grid .op-card").nth(0).locator("h2").inner_text()=="Mimino" and
+               page.locator(".op-grid .op-card").nth(0).locator(".op-chip.is-five-star").inner_text()=="5★" and
+               page.locator(".op-grid .op-card").nth(1).locator("h2").inner_text()=="Kay" and
+               page.locator(".op-grid .op-card").nth(2).locator("h2").inner_text()==("Silberfluss" if lang=="de" else "Argent Flow") and
+               page.locator(".op-grid .op-card").nth(2).get_attribute("href")==prefix+("/endfield/operatoren/minghe/" if lang=="de" else "/endfield/operators/argent-flow/"),
+               label+": "+lang+" newest Mimino, Kay and Argent Flow guides have correct release order and localized slug")
+        page.goto(base_url+prefix+("/endfield/operatoren/mimino/" if lang=="de" else "/endfield/operators/mimino/"))
+        verify(page.locator("#uebersicht .op-chip.is-five-star").inner_text()=="5★" and
+               page.locator("#teams [data-team-tag='f2p']").count()==2 and
+               page.locator("#teams [data-team-tag='experimental']").count()==3 and
+               page.locator("#ausruestung .op-meta-build-card").count()==1 and
+               page.locator("#waffen .op-two").first.locator('[data-endfield-item-id="1997"]').count()==1,
+               label+": "+lang+" Mimino 5-star, F2P tags, seven teams and approved build")
+        check_overflow(page,label+" "+lang+" Mimino complete guide")
         for slug,name in [("kay","Kay"),("minghe" if lang=="de" else "argent-flow","Silberfluss" if lang=="de" else "Argent Flow")]:
             url=prefix+("/endfield/operatoren/" if lang=="de" else "/endfield/operators/")+slug+"/"
             response=page.goto(base_url+url)
