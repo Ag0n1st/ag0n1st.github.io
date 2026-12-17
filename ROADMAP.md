@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 6. Dezember 2026; aktueller Übergabepunkt **§18.108 (TYRANNY: Schokohase – Nefarith)**. [PR #114](https://github.com/Ag0n1st/ag0n1st.github.io/pull/114) gemergt; [CI #47688198409](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688198409) erfolgreich (293/293 Tests, Browser-QA DE/EN Desktop/Mobil und beide Budget-Gates). [Pages-Deploy #47688503255](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/47688503255) erfolgreich bestätigt.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.109 (Projektabgleich und SKPORT-Ausrüstungsimport)**. [Pages-Deploy #49987884220](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/49987884220) erfolgreich, 307/307 Tests und beide Budget-Gates. Separater [SKPORT-Import #50033274237](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50033274237) gestartet, Ergebnis noch offen.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge **PR #114**, Squash-Commit `00316ec890f0db0032acfd96157a6c07724a6535`.
+> **Hauptbranch:** `main`; letzter Feature-Merge PR #121 (`93bcfbea640ef51314b08357006b668c56de60a5`), danach Leaderboard-Commit `d963db7f44833a2ac47a9b98874cbedccb294236` (vor aktuellem Dokumentationsnachtrag).
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **Stand §18.98:** PR #114 gemergt, TYRANNY ausschließlich im bestehenden Event Leaderboard; offizielle v1.7-Gear-/Waffen-IDs, Frontiers-Icons und Mimino nach Verfügbarkeit ergänzen. Fabrik bleibt pausiert. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.109:** Offiziellen SKPORT-Ausrüstungsimport auf Featurebranch auswerten, verifizierte Frontiers-IDs/Icons in Kay-Guide DE/EN übernehmen; Nutzer liefert persönliche Builds anschließend. Mimino-Profil separat ergänzen. Fabrik ist seit PR #117 aktiv. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3682,3 +3682,13 @@ Nutzerfreigabe: Floating-Launcher auf Mobilgeräten auf 80 % der bisherigen visu
 ### 18.108 TYRANNY: Schokohase – Nefarith (15.12.2026)
 
 Discord-Einreichung vom 11.12.2026, Aufnahme auf ausdrücklichen Betreiberwunsch. Schokohase, DE, Nefarith v1.7, gemeldet 04:44.35, gemäß bestehender MM:SS-Wertung 04:44 (Hundertstel im YAML-Kommentar erhalten). Team: Mi Fu P2, Argent Flow P0, Chen Qianyu P5, Pogranichnik P1; Video https://www.youtube.com/watch?v=UC80LFfbCk0. Zuordnung zum laufenden TYRANNY-Event (Phase VIII als Eventvorgabe, nicht separat anhand des Videos verifiziert), ausschließlich Event-Rangliste, kein Standard-Boss-Run, eligibleForCommunity false. Gemeinsamer Markdown-Datensatz src/content/leaderboard-runs/events/tyranny/schokohase-nefarith-0444.md für DE/EN; keine Assets, keine Regel- oder UI-Änderung. Deployment-Prüfung ausstehend.
+
+**Abschluss §18.108:** Der gemeinsame Run-Datensatz ist auf main vorhanden (Commit d963db7f44833a2ac47a9b98874cbedccb294236). Push-Deploy #49501661423 und der jüngste geprüfte Schedule-Deploy #49987884220 erfolgreich (Build und Deployment). Letzterer bestätigt 307/307 Tests, Endfield 46.973.080 / 100.000.000 Byte und Pages dist 49.075.085 / 1.000.000.000 Byte.
+
+### 18.109 Projektübernahme und offizieller SKPORT-Ausrüstungsimport (17.12.2026)
+
+GitHub-Lese-/Schreib-/Adminrechte bestätigt; main vor diesem Nachtrag d963db7f44833a2ac47a9b98874cbedccb294236, keine offenen PRs. Aktuelle Daten geprüft: 1.217 Katalog-IDs einschließlich 121 Facilities; 276 Gear-Einträge, 84 Waffen mit Detaildatensätzen bei 87 katalogisierten Waffen, drei v1.7-Waffendetails (1995–1997) fehlen weiterhin. Kay verwendet noch drei vorläufige Frontiers-Slugs, offizielle neue IDs und Icons fehlen. Nutzer berichtete im vorangegangenen Entwicklungsdialog, dass die offizielle SKPORT-Wiki Ausrüstung ergänzt hat; direkter Webabruf der offiziellen Gear-Seite in dieser Sitzung nicht auswertbar, daher keine neuen Werte/IDs behauptet. Nutzer möchte persönliche Kay-Builds erst nach Datenimport liefern.
+
+Fortsetzung über den bestehenden anonymen Browser-Import auf isoliertem Branch `feat/endfield-skport-v17-equipment-20261217`. Importer-Commit 2061a0f58e5bc3a14bd629cb105bdf2f2892eeab: auch bereits katalogisierte, aber noch nicht verifizierte Waffendetails/Gear erneut prüfen; ausschließlich bei erfolgreicher Verifikation alte unvollständige Einträge ersetzen, keine doppelten Detail-IDs. Workflow-Commit e3971c8fc02da015c75b717a2e687ec190967369 startet [Importlauf #50033274237](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50033274237), bei Abgleich queued. Vor Featurebranch-Datencommit Endfield-Budget, Astro-Build und Pages-Budget; keine Veröffentlichung oder Änderung an main außer diesem Dokumentationsnachtrag. Mimino-Profil separat, kein Operator-Vollimport im Ausrüstungsworkflow. Nächster Schritt: tatsächlichen Lauf/Datendiff und offizielle Detailwerte, Rezepte und lokale WebP-Icons prüfen; historische fixierte Testzahlen auf belegte Daten erweitern (nicht blind lockern), Frontiers-Zuordnung eindeutig belegen und DE/EN-Guide/Finder-Parität prüfen, vor Merge vollständige CI und Browser-QA, anschließend Pages-Deploy verifizieren. Keine neuen persönlichen Builds ohne Nutzervorgabe. Aktuelle Importeränderung noch nicht per CI validiert; kein Merge/PR/Importabschluss behauptet.
+
+Bekräftigte Vorgaben: rein textbasierter, möglichst knapper Entwicklungsdialog; jeden Fortschritt in ROADMAP.md dokumentieren; beide Budget-Gates dauerhaft, vollständige DE/EN-Parität; direkte authentische redaktionelle Sprache ohne externe Erzählerperspektive; bei GitHub-Zugriffsproblemen zuerst Nutzer fragen; konsistentes responsives Webdesign nach etablierten Konzepten, keine ungefragten strukturellen Erweiterungen. Die Schnellorientierung und Kopfzeile wurden auf tatsächlichen Stand gebracht; ältere Chronologie bleibt historisch erhalten.
