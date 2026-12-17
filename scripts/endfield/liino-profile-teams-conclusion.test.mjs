@@ -55,7 +55,7 @@ test("two showcased meta teams and three additional teams, all with Liino as sup
  assert.doesNotMatch(section,/role: main-dps|role: hybrid|roles: \[main-dps/);
  assert.match(model,/const displayTeamMember = \(slug:string\)/);
  assert.match(model,/getImportedOperator\(slug\)\?\.operator\.name/);
- assert.match(teamsView,/<div class="op-meta-team-labels"><span class="op-chip is-accent">Meta<\/span><span class="op-chip">\{roleLabels\[team\.role\]\}<\/span>\{team\.tags\?\.map/);
+ assert.match(teamsView,/<div class="op-meta-team-labels">\{team\.tags\?\.includes\("f2p"\) \? <span class="op-chip is-accent" data-team-tag="f2p">F2P<\/span> : <span class="op-chip is-accent">Meta<\/span>\}<span class="op-chip">\{roleLabels\[team\.role\]\}<\/span>\{team\.tags\?\.filter\(tag=>tag!=="f2p"\)\.map/);
  assert.equal((teamsView.match(/displayTeamMember\(member\)/g)||[]).length,2);
 });
 

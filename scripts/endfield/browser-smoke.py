@@ -937,6 +937,12 @@ def smoke_i18n(page, base_url, width):
                page.locator("#ausruestung .op-meta-build-card").count()==1 and
                page.locator("#waffen .op-two").first.locator('[data-endfield-item-id="1997"]').count()==1,
                label+": "+lang+" Mimino 5-star, F2P tags, seven teams and approved build")
+        parts=page.locator("#ausruestung .op-meta-build-card .op-meta-build-part small").all_inner_texts()
+        verify(len(parts)==4 and parts[-1]==("Pulser-Labs-Rüstungsteil" if lang=="de" else "Pulser Labs Armor Slab"),
+               label+": "+lang+" Mimino Pulser Labs off-piece in fourth slot")
+        labels=page.locator("#teams .op-meta-team-labels").all()
+        verify(len(labels)==4 and all(row.locator(".op-chip").first.inner_text()=="F2P" and "Meta" not in row.locator(".op-chip").all_inner_texts() for row in labels[:2]) and all(row.locator(".op-chip").first.inner_text()=="Meta" for row in labels[2:]),
+               label+": "+lang+" first two teams have leading F2P instead of Meta; remaining teams unchanged")
         verify(page.locator("#uebersicht .op-profile-art img").get_attribute("src")=="/images/endfield/operators/mimino/banner.webp" and
                [x.locator("span").last.inner_text() for x in page.locator("#uebersicht .op-rating-header").all()]==["5 / 5","3 / 5","3 / 5"],
                label+": "+lang+" Mimino verified banner and 5/3/3 rating")

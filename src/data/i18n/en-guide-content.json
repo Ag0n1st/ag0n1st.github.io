@@ -3269,15 +3269,15 @@
             "role": "support",
             "meta": true,
             "metaTag": "max-buffs",
-            "metaSummary": "My main recommendation: four Eternal Xiranite pieces, 600+ Will and high Ultimate Gain Efficiency without investing in unnecessary personal damage.",
+            "metaSummary": "My main recommendation: three Eternal Xiranite pieces and one Pulser Labs Armor Slab for over 600 Will with sufficient investment and additional Ultimate Gain Efficiency.",
             "items": [
               "1134",
               "2051",
               "1136",
-              "1136"
+              "1388"
             ],
             "availableFromLevel": 70,
-            "evaluation": "Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets and two Eternal Xiranite Bracing Slabs. Prioritise artificing for Will, Secondary Attribute and Ultimate Gain Efficiency. In my test with the weapon at P4, I reached 602 Will. Exact stats depend on operator level, weapon rank and artificing. Aim for at least 600 Will to cap her Ultimate's Susceptibility. More Will beyond that is unnecessary for this effect."
+            "evaluation": "Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, one Eternal Xiranite Bracing Slab and one Pulser Labs Armor Slab. The off-piece provides Will, Strength and additional Ultimate Gain Efficiency without sacrificing the Xiranite set bonus. With sufficient investment, over 600 Will is achievable; exact stats depend on operator level, weapon rank and artificing. First secure at least 600 Will for the full Ultimate Susceptibility effect, then prioritise Ultimate Gain Efficiency."
           }
         ],
         "progression": [
@@ -3290,7 +3290,7 @@
             "note": "Secure 600 Will, then prioritise Ultimate Gain Efficiency for reliable buff windows."
           }
         ],
-        "generalNotes": "Eternal Xiranite grants 1,000 HP and 16% DMG to other teammates for 15s when Mimino applies Amp, Protection, Susceptibility or Weakness. It does not stack; three pieces are sufficient, while four make sense here because of their individual stats. In most recommended teams I would give the set to Mimino, even if Lifeng could also carry it. If 600 Will is already secure without the second Bracing Slab and her Ultimate arrives late, try a Pulser Labs Armor Slab as a situational kit swap. This is not an equally tested main recommendation and must not drop Will below 600. Before the Meta set is unlocked, prioritise Will and Ultimate Gain Efficiency on available gear; a specific transitional setup will follow."
+        "generalNotes": "Eternal Xiranite grants 1,000 HP and 16% DMG to other teammates for 15s when Mimino applies Amp, Protection, Susceptibility or Weakness. The effect does not stack and is fully active with three pieces. The Pulser Labs Armor Slab is therefore the better fourth piece: it adds Ultimate Gain Efficiency while retaining the 600 Will threshold and the team buff. In most recommended teams I would give the set to Mimino, even if Lifeng could also carry it. Before the Meta set is unlocked, prioritise Will and Ultimate Gain Efficiency on available gear; a specific transitional setup will follow."
       },
       "potentials": {
         "entries": [
