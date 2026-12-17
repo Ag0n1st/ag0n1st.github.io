@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.113 (Mimino: offizieller Datenimport)**. Kay PR #124 live; Mimino-Profil und Star of Tomorrow erfolgreich aus SKPORT importiert, PR-CI/Deploy noch offen.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.113 (Mimino: offizieller Datenimport)**. [PR #125](https://github.com/Ag0n1st/ag0n1st.github.io/pull/125) gemergt; CI #50124508236 und [Pages-Deploy #50125159045](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50125159045) erfolgreich. Kay PR #124 live.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge PR #124 (`119c8c71ec0e49be081e3647c658ff67c24b2e46`).
+> **Hauptbranch:** `main`; letzter Feature-Merge PR #125 (`86d06388c4796566cbb111b8440e1b826045292b`).
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.113:** Mimino-Import validieren und veröffentlichen. Redaktionellen Mimino-Guide erst nach den Empfehlungen des Nutzers erstellen; Quellenkonflikt Gear 1237 separat. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.113:** Mimino und Star of Tomorrow vollständig importiert und live; redaktionellen Mimino-Guide erst nach den Empfehlungen des Nutzers erstellen. Quellenkonflikt Gear 1237 separat. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3724,3 +3724,5 @@ Nutzerkorrektur: Signature-Ausrüstungssetup zuerst, danach Battle Pass Allround
 ### 18.113 Mimino: offizieller SKPORT-Datenimport (17.12.2026)
 
 Nutzerauftrag ausschließlich Datenbank, kein Guide. Workflow #50123758936 vollständig erfolgreich, Datencommit 5b2b3d2ff001ede3b7dbf006379e685b260b5a1d. Mimino ID 1994 (5★, Physical Supporter, Handcannon), vier Fertigkeiten mit jeweils 12 Stufen einschließlich M3, fünf Talente, fünf Potenziale, sieben Promotionseinträge, Attribute, Materialien und Kosten in mimino.json/.extra.json; sechs offizielle SKPORT-WebPs (Cover, Illustration, vier Skill-Icons) mit Provenienz im Artwork-Manifest. Offizielles Basic Information: Feline, Female, UWST; der bestehende Endfieldle-Fraktionsname United Workers' Syndicates of Talos II mit Code uwst bleibt als ausgeschriebene Klassifikation erhalten, offizielle Kurzform UWST im Profil unverändert. Kein neuer Banner ohne offizielle Quelle. Vollständige Star of Tomorrow (ID 1997, 5★ Handcannon) Attribute, Tuning, Details und Potenziale aus öffentlichem item/info importiert, bestehendes Icon wiederverwendet. Katalog 1.270 IDs unverändert, alle 87 Waffen- und 291 Gear-Detaildatensätze verifiziert (378). 36/36 Operator-Profile erfasst, Endministrator weiterhin zwei nicht offengelegte Potenziale. Historische Importreports erhalten, separate Mimino-Provenienz und v1.7-Report fortgeschrieben. Import-Gates erfolgreich: Endfield 48.548.059 / 100.000.000 Byte, dist 51.422.453 / 1.000.000.000 Byte (vor finalen Tests). Kay-Korrektur aus main übernommen; historische Coverage-Assertions auf tatsächlichen neuen Stand gebracht, neue Regression für Mimino/Star of Tomorrow und kein Guide. Vollständige CI/Merge/Deploy noch zu bestätigen. Nutzer liefert Team-/Rüstungs-/Waffenempfehlungen vor redaktioneller Guide-Erstellung; keine eigenmächtigen Empfehlungen zu Fluorite oder anderen Operatoren veröffentlicht.
+
+**Abschluss §18.113:** PR #125 in main gemergt (`86d06388c4796566cbb111b8440e1b826045292b`). CI #50124508236 erfolgreich: 308/308 Tests inklusive neuer vollständiger Mimino-/Star-of-Tomorrow-Regressionsprüfung, Browser-QA DE/EN und beide Budget-Gates. Endfield 48.550.636 / 100.000.000 Byte, dist 51.422.453 / 1.000.000.000 Byte. Pages-Deploy #50125159045 mit erfolgreichen Build- und Deploy-Jobs bestätigt. Kein Mimino-Guide erstellt; nächster redaktioneller Schritt erst auf Nutzerauftrag. Keine offenen Importfehler.
