@@ -1,11 +1,11 @@
 # AG0N1ST.COM – PROJEKT-ROADMAP, ENTWICKLUNGSSTAND & KI-ÜBERGABE
 
 > **Zentrale Projektdokumentation / Single Point of Entry.**  
-> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.112 (Kay: Signature-Gear zuerst; Mimino-Datenimport)**. PR #123 live; Kay-Korrektur in Prüfung, Mimino-Import separat vorgesehen.
+> **Stand:** 17. Dezember 2026; aktueller Übergabepunkt **§18.112 (Kay: Signature-Gear zuerst; Mimino-Datenimport)**. [PR #124](https://github.com/Ag0n1st/ag0n1st.github.io/pull/124) gemergt, CI #50123070791 und [Pages-Deploy #50123823187](https://github.com/Ag0n1st/ag0n1st.github.io/actions/runs/50123823187) erfolgreich; Mimino-Import separat in Arbeit.
 > **Projekt:** Ag0n1st – deutschsprachiges Gaming-/Guide-Portal.  
 > **Repository:** https://github.com/Ag0n1st/ag0n1st.github.io  
 > **Produktionswebsite:** https://ag0n1st.com (eigene Domain), alternativ https://ag0n1st.github.io  
-> **Hauptbranch:** `main`; letzter Feature-Merge PR #123 (`1678a9f294256965d39ef87782997f03ed35e61c`).
+> **Hauptbranch:** `main`; letzter Feature-Merge PR #124 (`119c8c71ec0e49be081e3647c658ff67c24b2e46`).
 > **Diese Dokumentation und die Autoritätslevel-Grenze 60:** [Pull Request #13](https://github.com/Ag0n1st/ag0n1st.github.io/pull/13).  
 > **Wichtig:** Bei jeder folgenden Entwicklungsphase diese Datei und das tatsächliche Repository **gemeinsam** prüfen. GitHub-Code und erfolgreiche CI-Läufe sind der Nachweis für Implementierungen; die Roadmap ist die verbindliche Sammlung von Anforderungen, Entscheidungen, Aufgaben und Übergabehinweisen.
 
@@ -31,7 +31,7 @@
 | Wo liegen persönliche Guide-Texte? | `src/content/operator-guides/<slug>.md`; Vorlage `_template.md`. |
 | Wie heißt der zentrale UI-Bereich? | `src/components/operator/sections/OperatorEquipment.astro`; Browserinteraktionen in `src/components/operator/OperatorGuide.astro`. |
 | Welche Tests? | `npm run test:endfield`, `node scripts/endfield/check-budget.mjs`, `npm run build`. |
-| Was ist aktuell als Nächstes sinnvoll? | **§18.112:** Kay-Ausrüstungsreihenfolge abschließen; Mimino inklusive Star of Tomorrow offiziell importieren, noch keinen Guide veröffentlichen. |
+| Was ist aktuell als Nächstes sinnvoll? | **§18.112:** Kay-Ausrüstungsreihenfolge live; Mimino inklusive Star of Tomorrow offiziell importieren, noch keinen Guide veröffentlichen. |
 | Stand Authority? | Obergrenze **60**, inklusive HTML-Feld, gespeicherten Eingaben und Auswertelogik; bei künftiger Erhöhung zentral anpassen. |
 
 **Diese Datei ist kein Ersatz für die Dateien im Repository.** Wo der Code und die Roadmap abweichen, nicht stillschweigend „korrigieren“: Diskrepanz feststellen, Ursache prüfen, dem Nutzer erläutern, dann dokumentiert ändern.
@@ -3718,3 +3718,5 @@ Nutzerkorrektur: Die Hauptempfehlung Raid Comet rechtfertigt keine eigenmächtig
 ### 18.112 Kay: Signature-Gear zuerst; Mimino-Datenimport (17.12.2026)
 
 Nutzerkorrektur: Signature-Ausrüstungssetup zuerst, danach Battle Pass Allrounder (Balanced), Schadensfokus (Max. DMG), Heilungsfokus und Übergangssetup. Alle IDs, Texte, Meta-Tags, persönliche Hauptempfehlung/featuredBuildId frontiers-energy und Waffenreihenfolge unverändert. DE/EN, Regressionstests und Browser-QA. Mimino (Release 16.12.2026) und kostenlose Waffe Star of Tomorrow offiziell in die gemeinsame Datenbank aufnehmen, ausdrücklich noch keinen redaktionellen Guide anlegen; Team-/Ausrüstungsempfehlungen folgen vom Nutzer. Getrennte Branches zur unabhängigen Veröffentlichung von Kay. CI/Deploy noch offen.
+
+**Abschluss Kay §18.112:** PR #124 gemergt, Commit 119c8c71ec0e49be081e3647c658ff67c24b2e46. CI #50123070791 vollständig erfolgreich: 307/307 Tests, Reihenfolge Signature zuerst und unveränderte BP-Tags in DE/EN bei 1440/390 px bestätigt. Endfield 48.148.879 / 100.000.000 Byte, dist 51.096.618 / 1.000.000.000 Byte. Pages-Deploy #50123823187 anhand beider erfolgreicher Jobs bestätigt. Mimino separat auf Branch feat/endfield-mimino-skport-20261217: erster Lauf #50123359483 importierte vollständiges Profil und sechs WebPs, stoppte vor Datencommit an abweichender Fraktionsbezeichnung. Wiederholung #50123758936 nach Trennung der offiziellen Profilangaben von kuratierter Endfieldle-Fraktionsklassifikation läuft; noch nicht veröffentlicht.
