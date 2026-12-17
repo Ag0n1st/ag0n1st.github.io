@@ -14,19 +14,19 @@ const byId=new Map(catalog.items.map(x=>[x.id,x]));
 
 test("2026-11-29 official SKPORT incremental catalog preserves the original five categories and all new items",()=>{
  assert.equal(catalog.source.provider,"SKPORT Wiki");
- assert.equal(catalog.source.snapshot,"2026-11-29");
- assert.equal(catalog.items.filter(x=>!x.categories.includes("Facilities")).length,1096);
+ assert.equal(catalog.source.snapshot,"2026-12-17");
+ assert.equal(catalog.items.filter(x=>!x.categories.includes("Facilities")).length,1149);
  assert.equal(byId.size,catalog.items.length,"no numeric ID duplicated");
  assert.deepEqual(report.officialCategoryTotals,{
-  Operators:37,Weapons:87,Gear:276,"Item Files":404,"Valuables Stash":292
+  Operators:37,Weapons:87,Gear:291,"Item Files":432,"Valuables Stash":302
  });
- assert.equal(report.added.length,138);
+ assert.equal(report.added.length,191);
  assert.deepEqual(report.added.filter(x=>x.category==="Operators").map(x=>x.name).sort(),["Kay","Mimino"]);
  assert.deepEqual(report.added.filter(x=>x.category==="Weapons").map(x=>x.name).sort(),
   ["Raid Comet","Star of Tomorrow","Sweet Deal"]);
- assert.equal(report.added.filter(x=>x.category==="Gear").length,0,"v1.7 Gear still absent from official SKPORT");
- assert.equal(report.added.filter(x=>x.category==="Item Files").length,64);
- assert.equal(report.added.filter(x=>x.category==="Valuables Stash").length,69);
+ assert.equal(report.added.filter(x=>x.category==="Gear").length,15,"15 officially imported v1.7 gear pieces");
+ assert.equal(report.added.filter(x=>x.category==="Item Files").length,92);
+ assert.equal(report.added.filter(x=>x.category==="Valuables Stash").length,79);
  for(const [id,name,cat] of [["1993","Kay","Operators"],["1994","Mimino","Operators"],
    ["1995","Raid Comet","Weapons"],["1996","Sweet Deal","Weapons"],["1997","Star of Tomorrow","Weapons"]]){
   const item=byId.get(id);
@@ -34,8 +34,9 @@ test("2026-11-29 official SKPORT incremental catalog preserves the original five
   assert.ok(item.categories.includes(cat));
   assert.ok(item.iconPath&&existsSync("public"+item.iconPath),"verified local SKPORT icon "+id);
  }
- assert.equal(report.addedEquipment.length,0,"never invent unverified deep weapon or gear stats");
- assert.equal(report.equipmentNotYetPublished.length,3);
+ assert.equal(report.addedEquipment.length,21);
+ assert.deepEqual(report.addedEquipment.filter(x=>x.kind==="gear").map(x=>Number(x.id)).sort((a,b)=>a-b),Array.from({length:15},(_,i)=>2048+i));
+ assert.deepEqual(report.equipmentNotYetPublished.map(x=>x.id),["1997"]);
  assert.equal(imported.confirmedNew.length,2);
  assert.deepEqual(imported.confirmedNew.map(x=>x.slug).sort(),["argent-flow","kay"]);
  assert.deepEqual(imported.pending.map(x=>x.slug),["mimino"]);
@@ -90,12 +91,20 @@ test("both new operator guides provide nine complete sections and bilingual sour
  const flow=read("src/content/operator-guides/argent-flow.md");
  for(const id of ["1996","1995","1032","93"])assert.ok(kay.includes('weaponId: "'+id+'"'));
  for(const id of ["1283","1282","48"])assert.ok(flow.includes('weaponId: "'+id+'"'));
- assert.ok(kay.includes("v17-frontiers-hvy-steel-plate"),"provisional gear uses distinct slug identities");
+ assert.ok(!kay.includes("v17-frontiers-"),"Kay uses official numeric identities");
  const provisional=json("src/data/endfield/catalog/v17-provisional-gear.json");
  assert.equal(provisional.items.length,3);
  assert.ok(provisional.items.every(x=>x.officialNumericId===null&&x.identityStatus==="official-numeric-id-unverified"&&x.rows.length>0));
  assert.ok(!provisional.items.some(x=>byId.has(x.id)));
- assert.equal(en.kay.equipment.builds.length,4);
+ assert.equal(en.kay.equipment.builds.length,5);
+ const expectedBuilds=[["310","2055","2052","1237"],["2057","2055","2052","1237"],["310","2055","302","1237"],["2057","2055","2052","1384"],["1117","1123","1120","1120"]];
+ assert.deepEqual(en.kay.equipment.builds.map(x=>x.items),expectedBuilds);
+ assert.deepEqual([...kay.matchAll(/items: (\[[^\n]+\])/g)].slice(0,5).map(x=>JSON.parse(x[1])),expectedBuilds);
+ assert.equal(en.kay.overview.featuredBuildId,"frontiers-energy");
+ assert.equal(en.kay.weapons.recommendations[0].weaponId,"1995");
+ assert.ok(kay.indexOf('weaponId: "1995"')<kay.indexOf('weaponId: "1996"'));
+ const equipment=json("src/data/endfield/catalog/equipment-details.json");
+ for(const ids of expectedBuilds) for(const id of ids){const row=equipment.gear.find(x=>x.id===id);assert.equal(row?.status,"verified");assert.equal(row.recipeStatus,"verified");assert.ok(existsSync("public"+byId.get(id).iconPath));}
  assert.ok(flow.includes('items: ["1389", "1390", "338", "365"]'),"confirmed Pulser Labs setup");
  assert.equal((flow.match(/sourcePageType: character-profile/g)||[]).length,2);
  assert.equal((kay.match(/sourcePageType: character-profile/g)||[]).length,1);

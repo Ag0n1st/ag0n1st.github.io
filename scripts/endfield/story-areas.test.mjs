@@ -25,7 +25,7 @@ test("classify every official SKPORT gear acquisition without assigning invented
    assert.equal(source.areaId,null,"False blueprint location for "+item.id);
    assert.equal(source.blueprintLocationStatus,"unverified");
  }
- assert.ok(gearData.gear.length===258||gearData.gear.length===276);
+ assert.ok([258,276,291].includes(gearData.gear.length));
  assert.deepEqual(totals,{
    unknown:12,"authority-level-reward":86,"template-crate":125,
    "regional-stock-redistribution":20,"region-story-progress":15
